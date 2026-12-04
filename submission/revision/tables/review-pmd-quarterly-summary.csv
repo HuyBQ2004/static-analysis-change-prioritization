@@ -1,0 +1,49 @@
+project,fraction,method,snapshots,recall
+commons-codec,0.05,Git count,14,0.057640225095574274
+commons-codec,0.1,Git count,14,0.12487007564690837
+commons-codec,0.2,Git count,14,0.2453364727742034
+commons-codec,0.05,PMD count,14,0.057768003479655175
+commons-codec,0.1,PMD count,14,0.1287054127575068
+commons-codec,0.2,PMD count,14,0.22359115596279017
+commons-codec,0.05,Git logistic,14,0.055162090984787096
+commons-codec,0.1,Git logistic,14,0.12093421558859933
+commons-codec,0.2,Git logistic,14,0.23775629784708968
+commons-codec,0.05,Git + PMD,14,0.08003145431453458
+commons-codec,0.1,Git + PMD,14,0.13949899497966045
+commons-codec,0.2,Git + PMD,14,0.2495856024865156
+commons-dbutils,0.05,Git count,10,0.0
+commons-dbutils,0.1,Git count,10,0.06797979797979799
+commons-dbutils,0.2,Git count,10,0.20139169472502805
+commons-dbutils,0.05,PMD count,10,0.0
+commons-dbutils,0.1,PMD count,10,0.14297979797979798
+commons-dbutils,0.2,PMD count,10,0.33595959595959596
+commons-dbutils,0.05,Git logistic,10,0.0
+commons-dbutils,0.1,Git logistic,10,0.06797979797979799
+commons-dbutils,0.2,Git logistic,10,0.20139169472502805
+commons-dbutils,0.05,Git + PMD,10,0.0
+commons-dbutils,0.1,Git + PMD,10,0.0938131313131313
+commons-dbutils,0.2,Git + PMD,10,0.1992929292929293
+jfreechart,0.05,Git count,2,0.0488997555012225
+jfreechart,0.1,Git count,2,0.097799511002445
+jfreechart,0.2,Git count,2,0.1980440097799511
+jfreechart,0.05,PMD count,2,0.5
+jfreechart,0.1,PMD count,2,0.5
+jfreechart,0.2,PMD count,2,0.5
+jfreechart,0.05,Git logistic,2,0.0488997555012225
+jfreechart,0.1,Git logistic,2,0.097799511002445
+jfreechart,0.2,Git logistic,2,0.1980440097799511
+jfreechart,0.05,Git + PMD,2,0.5
+jfreechart,0.1,Git + PMD,2,0.5
+jfreechart,0.2,Git + PMD,2,0.5
+jsoup,0.05,Git count,12,0.08336339710525291
+jsoup,0.1,Git count,12,0.14444532529987808
+jsoup,0.2,Git count,12,0.28246864956625933
+jsoup,0.05,PMD count,12,0.06784236926571327
+jsoup,0.1,PMD count,12,0.15682569011765904
+jsoup,0.2,PMD count,12,0.3081592894412256
+jsoup,0.05,Git logistic,12,0.08336339710525291
+jsoup,0.1,Git logistic,12,0.14444532529987808
+jsoup,0.2,Git logistic,12,0.28246864956625933
+jsoup,0.05,Git + PMD,12,0.07895348037682438
+jsoup,0.1,Git + PMD,12,0.14426411421369184
+jsoup,0.2,Git + PMD,12,0.2958211049648833

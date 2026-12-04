@@ -1,0 +1,272 @@
+[
+  {
+    "validation": "cross-project-temporal",
+    "project": "org.apache:dbutils",
+    "method": "severity",
+    "snapshots": 8,
+    "meanRecall": 0.14999323593073594,
+    "meanPrecision": 0.421875,
+    "meanTouchShare": 0.16654453848847234
+  },
+  {
+    "validation": "cross-project-temporal",
+    "project": "org.apache:dbutils",
+    "method": "debtCount",
+    "snapshots": 8,
+    "meanRecall": 0.10592532467532467,
+    "meanPrecision": 0.375,
+    "meanTouchShare": 0.09845871040723983
+  },
+  {
+    "validation": "cross-project-temporal",
+    "project": "org.apache:dbutils",
+    "method": "history",
+    "snapshots": 8,
+    "meanRecall": 0.0906594486294338,
+    "meanPrecision": 0.3322474061264822,
+    "meanTouchShare": 0.10431801321547166
+  },
+  {
+    "validation": "cross-project-temporal",
+    "project": "org.apache:dbutils",
+    "method": "historyModel",
+    "snapshots": 8,
+    "meanRecall": 0.0906594486294338,
+    "meanPrecision": 0.3322474061264822,
+    "meanTouchShare": 0.10431801321547166
+  },
+  {
+    "validation": "cross-project-temporal",
+    "project": "org.apache:dbutils",
+    "method": "combined",
+    "snapshots": 8,
+    "meanRecall": 0.10308441558441558,
+    "meanPrecision": 0.25,
+    "meanTouchShare": 0.1383878070458953
+  },
+  {
+    "validation": "temporal",
+    "project": "org.apache:dbutils",
+    "method": "severity",
+    "snapshots": 6,
+    "meanRecall": 0.13559704184704183,
+    "meanPrecision": 0.4166666666666667,
+    "meanTouchShare": 0.15695521798462977
+  },
+  {
+    "validation": "temporal",
+    "project": "org.apache:dbutils",
+    "method": "debtCount",
+    "snapshots": 6,
+    "meanRecall": 0.1260822510822511,
+    "meanPrecision": 0.4166666666666667,
+    "meanTouchShare": 0.1104449472096531
+  },
+  {
+    "validation": "temporal",
+    "project": "org.apache:dbutils",
+    "method": "history",
+    "snapshots": 6,
+    "meanRecall": 0.09884069734613214,
+    "meanPrecision": 0.32178442028985504,
+    "meanTouchShare": 0.11162856307517433
+  },
+  {
+    "validation": "temporal",
+    "project": "org.apache:dbutils",
+    "method": "historyModel",
+    "snapshots": 6,
+    "meanRecall": 0.0836637174632699,
+    "meanPrecision": 0.2589459515690334,
+    "meanTouchShare": 0.08013074524517656
+  },
+  {
+    "validation": "temporal",
+    "project": "org.apache:dbutils",
+    "method": "combined",
+    "snapshots": 6,
+    "meanRecall": 0.05681818181818182,
+    "meanPrecision": 0.16666666666666666,
+    "meanTouchShare": 0.052941176470588235
+  },
+  {
+    "validation": "cross-project-temporal",
+    "project": "org.apache:commons-fileupload",
+    "method": "severity",
+    "snapshots": 11,
+    "meanRecall": 0.17654369784804572,
+    "meanPrecision": 0.4222222222222223,
+    "meanTouchShare": 0.16911985346716749
+  },
+  {
+    "validation": "cross-project-temporal",
+    "project": "org.apache:commons-fileupload",
+    "method": "debtCount",
+    "snapshots": 11,
+    "meanRecall": 0.10638998682476943,
+    "meanPrecision": 0.3181818181818182,
+    "meanTouchShare": 0.07759959075145885
+  },
+  {
+    "validation": "cross-project-temporal",
+    "project": "org.apache:commons-fileupload",
+    "method": "history",
+    "snapshots": 11,
+    "meanRecall": 0.23092998955067917,
+    "meanPrecision": 0.4631661442006269,
+    "meanTouchShare": 0.2722252955518676
+  },
+  {
+    "validation": "cross-project-temporal",
+    "project": "org.apache:commons-fileupload",
+    "method": "historyModel",
+    "snapshots": 11,
+    "meanRecall": 0.23092998955067917,
+    "meanPrecision": 0.4631661442006269,
+    "meanTouchShare": 0.2722252955518676
+  },
+  {
+    "validation": "cross-project-temporal",
+    "project": "org.apache:commons-fileupload",
+    "method": "combined",
+    "snapshots": 11,
+    "meanRecall": 0.14696969696969694,
+    "meanPrecision": 0.22727272727272727,
+    "meanTouchShare": 0.12201426024955436
+  },
+  {
+    "validation": "temporal",
+    "project": "org.apache:commons-fileupload",
+    "method": "severity",
+    "snapshots": 10,
+    "meanRecall": 0.19419806763285027,
+    "meanPrecision": 0.4644444444444445,
+    "meanTouchShare": 0.18603183881388424
+  },
+  {
+    "validation": "temporal",
+    "project": "org.apache:commons-fileupload",
+    "method": "debtCount",
+    "snapshots": 10,
+    "meanRecall": 0.11702898550724636,
+    "meanPrecision": 0.35,
+    "meanTouchShare": 0.08535954982660474
+  },
+  {
+    "validation": "temporal",
+    "project": "org.apache:commons-fileupload",
+    "method": "history",
+    "snapshots": 10,
+    "meanRecall": 0.2540229885057471,
+    "meanPrecision": 0.5094827586206896,
+    "meanTouchShare": 0.29944782510705437
+  },
+  {
+    "validation": "temporal",
+    "project": "org.apache:commons-fileupload",
+    "method": "historyModel",
+    "snapshots": 10,
+    "meanRecall": 0.11147538975610234,
+    "meanPrecision": 0.32592208797562006,
+    "meanTouchShare": 0.11691880895384679
+  },
+  {
+    "validation": "temporal",
+    "project": "org.apache:commons-fileupload",
+    "method": "combined",
+    "snapshots": 10,
+    "meanRecall": 0.08333333333333333,
+    "meanPrecision": 0.2,
+    "meanTouchShare": 0.07779569892473118
+  },
+  {
+    "validation": "temporal",
+    "project": "org.apache:commons-exec",
+    "method": "severity",
+    "snapshots": 25,
+    "meanRecall": 0.21931377551020406,
+    "meanPrecision": 0.44738095238095243,
+    "meanTouchShare": 0.27355786354151024
+  },
+  {
+    "validation": "temporal",
+    "project": "org.apache:commons-exec",
+    "method": "debtCount",
+    "snapshots": 25,
+    "meanRecall": 0.32245238095238093,
+    "meanPrecision": 0.6066666666666669,
+    "meanTouchShare": 0.38422882642912887
+  },
+  {
+    "validation": "temporal",
+    "project": "org.apache:commons-exec",
+    "method": "history",
+    "snapshots": 25,
+    "meanRecall": 0.135760577206545,
+    "meanPrecision": 0.42021369669756764,
+    "meanTouchShare": 0.1715813097266678
+  },
+  {
+    "validation": "temporal",
+    "project": "org.apache:commons-exec",
+    "method": "historyModel",
+    "snapshots": 25,
+    "meanRecall": 0.135760577206545,
+    "meanPrecision": 0.42021369669756764,
+    "meanTouchShare": 0.1715813097266678
+  },
+  {
+    "validation": "temporal",
+    "project": "org.apache:commons-exec",
+    "method": "combined",
+    "snapshots": 25,
+    "meanRecall": 0.29723015873015873,
+    "meanPrecision": 0.46666666666666673,
+    "meanTouchShare": 0.3433687612745404
+  },
+  {
+    "validation": "cross-project-temporal",
+    "project": "org.apache:commons-exec",
+    "method": "severity",
+    "snapshots": 7,
+    "meanRecall": 0.09088010204081631,
+    "meanPrecision": 0.3492063492063492,
+    "meanTouchShare": 0.11251857684581937
+  },
+  {
+    "validation": "cross-project-temporal",
+    "project": "org.apache:commons-exec",
+    "method": "debtCount",
+    "snapshots": 7,
+    "meanRecall": 0.219812925170068,
+    "meanPrecision": 0.42857142857142855,
+    "meanTouchShare": 0.23934528004295447
+  },
+  {
+    "validation": "cross-project-temporal",
+    "project": "org.apache:commons-exec",
+    "method": "history",
+    "snapshots": 7,
+    "meanRecall": 0.07869734432234432,
+    "meanPrecision": 0.3171550671550672,
+    "meanTouchShare": 0.08186487930673977
+  },
+  {
+    "validation": "cross-project-temporal",
+    "project": "org.apache:commons-exec",
+    "method": "historyModel",
+    "snapshots": 7,
+    "meanRecall": 0.0755635477002472,
+    "meanPrecision": 0.2659587265498596,
+    "meanTouchShare": 0.07539418079915272
+  },
+  {
+    "validation": "cross-project-temporal",
+    "project": "org.apache:commons-exec",
+    "method": "combined",
+    "snapshots": 7,
+    "meanRecall": 0.020833333333333332,
+    "meanPrecision": 0.19047619047619047,
+    "meanTouchShare": 0.014466928420416792
+  }
+]

@@ -1,0 +1,1754 @@
+{
+  "panel_sha256": "5a5f3773d276c0f86119ef51ee83b5369166b53ee8c195cfa0f2fc498d91463e",
+  "budget": 0.1,
+  "held_out": [
+    "org.apache:archiva",
+    "org.apache:httpcore",
+    "org.apache:zookeeper"
+  ],
+  "training_project_allowlist": [
+    "org.apache:commons-exec",
+    "org.apache:commons-fileupload",
+    "org.apache:dbutils"
+  ],
+  "summary": [
+    {
+      "project": "org.apache:archiva",
+      "split": "cross-project-temporal",
+      "snapshots": 25,
+      "meanRecall": {
+        "debtCount": 0.1508140433077002,
+        "recentChanges": 0.19973233734198148,
+        "severity": 0.14410264325903774,
+        "history": 0.19973233734198148,
+        "historyCount": 0.20277973346672892,
+        "historySeverity": 0.20004822740288436,
+        "historyAge": 0.2059432182907501,
+        "sonarOnly": 0.16755406439111234,
+        "all": 0.19593033943043298
+      },
+      "meanDeltaFromCount": {
+        "history": 0.048918294034281266,
+        "historyCount": 0.051965690159028716,
+        "historySeverity": 0.04923418409518413,
+        "historyAge": 0.055129174983049894,
+        "sonarOnly": 0.016740021083412115,
+        "all": 0.045116296122732755
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "split": "cross-project-temporal",
+      "snapshots": 43,
+      "meanRecall": {
+        "debtCount": 0.09270409152198122,
+        "recentChanges": 0.1631560168040952,
+        "severity": 0.08990342667673736,
+        "history": 0.1631560168040952,
+        "historyCount": 0.15221850884665566,
+        "historySeverity": 0.15622654218819096,
+        "historyAge": 0.1555411642809139,
+        "sonarOnly": 0.09620903939923303,
+        "all": 0.1270511661394266
+      },
+      "meanDeltaFromCount": {
+        "history": 0.07045192528211398,
+        "historyCount": 0.05951441732467445,
+        "historySeverity": 0.06352245066620973,
+        "historyAge": 0.0628370727589327,
+        "sonarOnly": 0.0035049478772518215,
+        "all": 0.034347074617445385
+      }
+    },
+    {
+      "project": "org.apache:zookeeper",
+      "split": "cross-project-temporal",
+      "snapshots": 9,
+      "meanRecall": {
+        "debtCount": 0.3094344441006701,
+        "recentChanges": 0.1879541198518776,
+        "severity": 0.1691795752946134,
+        "history": 0.1879541198518776,
+        "historyCount": 0.07285443516581122,
+        "historySeverity": 0.05623056959018497,
+        "historyAge": 0.18619765998371873,
+        "sonarOnly": 0.33132113366746546,
+        "all": 0.3001616319197284
+      },
+      "meanDeltaFromCount": {
+        "history": -0.12148032424879253,
+        "historyCount": -0.23658000893485892,
+        "historySeverity": -0.25320387451048515,
+        "historyAge": -0.12323678411695141,
+        "sonarOnly": 0.02188668956679531,
+        "all": -0.009272812180941725
+      }
+    }
+  ],
+  "records": [
+    {
+      "project": "org.apache:archiva",
+      "date": "2006-02-28",
+      "split": "cross-project-temporal",
+      "trainRows": 24,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2005-11-04",
+      "recall": {
+        "debtCount": 0.15625,
+        "recentChanges": 0.15625,
+        "severity": 0.18509615384615383,
+        "history": 0.15625,
+        "historyCount": 0.0625,
+        "historySeverity": 0.15625,
+        "historyAge": 0.15625,
+        "sonarOnly": 0.03125,
+        "all": 0.0625
+      }
+    },
+    {
+      "project": "org.apache:archiva",
+      "date": "2006-05-29",
+      "split": "cross-project-temporal",
+      "trainRows": 49,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2006-02-02",
+      "recall": {
+        "debtCount": 0.09722222222222222,
+        "recentChanges": 0.09722222222222222,
+        "severity": 0.09722222222222222,
+        "history": 0.09722222222222222,
+        "historyCount": 0.09722222222222222,
+        "historySeverity": 0.09722222222222222,
+        "historyAge": 0.09722222222222222,
+        "sonarOnly": 0.09722222222222222,
+        "all": 0.09722222222222222
+      }
+    },
+    {
+      "project": "org.apache:archiva",
+      "date": "2006-08-27",
+      "split": "cross-project-temporal",
+      "trainRows": 75,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2006-05-03",
+      "recall": {
+        "debtCount": 0.11494252873563218,
+        "recentChanges": 0.1206896551724138,
+        "severity": 0.14942528735632185,
+        "history": 0.1206896551724138,
+        "historyCount": 0.13793103448275862,
+        "historySeverity": 0.1235632183908046,
+        "historyAge": 0.10344827586206896,
+        "sonarOnly": 0.11494252873563218,
+        "all": 0.10344827586206896
+      }
+    },
+    {
+      "project": "org.apache:archiva",
+      "date": "2006-11-25",
+      "split": "cross-project-temporal",
+      "trainRows": 103,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2006-08-01",
+      "recall": {
+        "debtCount": 0.09933774834437085,
+        "recentChanges": 0.09933774834437085,
+        "severity": 0.09933774834437085,
+        "history": 0.09933774834437085,
+        "historyCount": 0.09933774834437085,
+        "historySeverity": 0.09933774834437085,
+        "historyAge": 0.09933774834437085,
+        "sonarOnly": 0.09933774834437085,
+        "all": 0.09933774834437085
+      }
+    },
+    {
+      "project": "org.apache:archiva",
+      "date": "2007-02-23",
+      "split": "cross-project-temporal",
+      "trainRows": 131,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2006-10-30",
+      "recall": {
+        "debtCount": 0.0970873786407767,
+        "recentChanges": 0.0970873786407767,
+        "severity": 0.0970873786407767,
+        "history": 0.0970873786407767,
+        "historyCount": 0.0970873786407767,
+        "historySeverity": 0.0970873786407767,
+        "historyAge": 0.0970873786407767,
+        "sonarOnly": 0.0970873786407767,
+        "all": 0.0970873786407767
+      }
+    },
+    {
+      "project": "org.apache:archiva",
+      "date": "2007-05-24",
+      "split": "cross-project-temporal",
+      "trainRows": 159,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2007-01-28",
+      "recall": {
+        "debtCount": 0.11267605633802817,
+        "recentChanges": 0.1056338028169014,
+        "severity": 0.1046911389597427,
+        "history": 0.1056338028169014,
+        "historyCount": 0.10422535211267606,
+        "historySeverity": 0.1056338028169014,
+        "historyAge": 0.11267605633802817,
+        "sonarOnly": 0.11267605633802817,
+        "all": 0.1056338028169014
+      }
+    },
+    {
+      "project": "org.apache:archiva",
+      "date": "2007-08-22",
+      "split": "cross-project-temporal",
+      "trainRows": 187,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2007-04-28",
+      "recall": {
+        "debtCount": 0.12878787878787878,
+        "recentChanges": 0.1240530303030303,
+        "severity": 0.13739669421487605,
+        "history": 0.1240530303030303,
+        "historyCount": 0.09090909090909091,
+        "historySeverity": 0.11363636363636363,
+        "historyAge": 0.12878787878787878,
+        "sonarOnly": 0.12878787878787878,
+        "all": 0.12878787878787878
+      }
+    },
+    {
+      "project": "org.apache:archiva",
+      "date": "2007-11-20",
+      "split": "cross-project-temporal",
+      "trainRows": 215,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2007-07-27",
+      "recall": {
+        "debtCount": 0.13333333333333333,
+        "recentChanges": 0.2,
+        "severity": 0.08172043010752689,
+        "history": 0.2,
+        "historyCount": 0.2,
+        "historySeverity": 0.3,
+        "historyAge": 0.3333333333333333,
+        "sonarOnly": 0.26666666666666666,
+        "all": 0.3333333333333333
+      }
+    },
+    {
+      "project": "org.apache:archiva",
+      "date": "2008-02-18",
+      "split": "cross-project-temporal",
+      "trainRows": 243,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2007-10-25",
+      "recall": {
+        "debtCount": 0.08955223880597014,
+        "recentChanges": 0.08955223880597014,
+        "severity": 0.08955223880597014,
+        "history": 0.08955223880597014,
+        "historyCount": 0.08955223880597014,
+        "historySeverity": 0.08955223880597014,
+        "historyAge": 0.08955223880597014,
+        "sonarOnly": 0.08955223880597014,
+        "all": 0.08955223880597014
+      }
+    },
+    {
+      "project": "org.apache:archiva",
+      "date": "2008-05-18",
+      "split": "cross-project-temporal",
+      "trainRows": 273,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2008-01-23",
+      "recall": {
+        "debtCount": 0.07142857142857142,
+        "recentChanges": 0.3634920634920635,
+        "severity": 0.23099273607748186,
+        "history": 0.3634920634920635,
+        "historyCount": 0.3380952380952381,
+        "historySeverity": 0.3706043956043956,
+        "historyAge": 0.32857142857142857,
+        "sonarOnly": 0.12857142857142856,
+        "all": 0.2857142857142857
+      }
+    },
+    {
+      "project": "org.apache:archiva",
+      "date": "2008-08-16",
+      "split": "cross-project-temporal",
+      "trainRows": 304,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2008-04-22",
+      "recall": {
+        "debtCount": 0.09009009009009009,
+        "recentChanges": 0.22444183313748534,
+        "severity": 0.1693388303557795,
+        "history": 0.22444183313748534,
+        "historyCount": 0.21621621621621623,
+        "historySeverity": 0.2265122265122265,
+        "historyAge": 0.23423423423423423,
+        "sonarOnly": 0.0990990990990991,
+        "all": 0.15315315315315314
+      }
+    },
+    {
+      "project": "org.apache:archiva",
+      "date": "2008-11-14",
+      "split": "cross-project-temporal",
+      "trainRows": 335,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2008-07-21",
+      "recall": {
+        "debtCount": 0.0967741935483871,
+        "recentChanges": 0.096661403113016,
+        "severity": 0.10593344037366807,
+        "history": 0.096661403113016,
+        "historyCount": 0.09815274331403365,
+        "historySeverity": 0.09575244489855494,
+        "historyAge": 0.08684863523573201,
+        "sonarOnly": 0.08933002481389578,
+        "all": 0.08436724565756824
+      }
+    },
+    {
+      "project": "org.apache:archiva",
+      "date": "2009-02-12",
+      "split": "cross-project-temporal",
+      "trainRows": 366,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2008-10-19",
+      "recall": {
+        "debtCount": 0.13043478260869565,
+        "recentChanges": 0.1381559220389805,
+        "severity": 0.14195270785659803,
+        "history": 0.1381559220389805,
+        "historyCount": 0.15217391304347827,
+        "historySeverity": 0.12502937720329024,
+        "historyAge": 0.13043478260869565,
+        "sonarOnly": 0.13043478260869565,
+        "all": 0.13478260869565217
+      }
+    },
+    {
+      "project": "org.apache:archiva",
+      "date": "2009-05-13",
+      "split": "cross-project-temporal",
+      "trainRows": 398,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2009-01-17",
+      "recall": {
+        "debtCount": 0.3333333333333333,
+        "recentChanges": 0.33151927437641726,
+        "severity": 0.20753295668549906,
+        "history": 0.33151927437641726,
+        "historyCount": 0.4444444444444444,
+        "historySeverity": 0.24444444444444444,
+        "historyAge": 0.4,
+        "sonarOnly": 0.3333333333333333,
+        "all": 0.4
+      }
+    },
+    {
+      "project": "org.apache:archiva",
+      "date": "2009-08-11",
+      "split": "cross-project-temporal",
+      "trainRows": 430,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2009-04-17",
+      "recall": {
+        "debtCount": 0.17073170731707318,
+        "recentChanges": 0.3564459930313589,
+        "severity": 0.1573170731707317,
+        "history": 0.3564459930313589,
+        "historyCount": 0.25609756097560976,
+        "historySeverity": 0.3408826945412311,
+        "historyAge": 0.3902439024390244,
+        "sonarOnly": 0.1951219512195122,
+        "all": 0.23170731707317074
+      }
+    },
+    {
+      "project": "org.apache:archiva",
+      "date": "2009-11-09",
+      "split": "cross-project-temporal",
+      "trainRows": 463,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2009-07-16",
+      "recall": {
+        "debtCount": 0.14942528735632185,
+        "recentChanges": 0.1197956577266922,
+        "severity": 0.11709770114942529,
+        "history": 0.1197956577266922,
+        "historyCount": 0.13026819923371646,
+        "historySeverity": 0.11825148032044584,
+        "historyAge": 0.12260536398467432,
+        "sonarOnly": 0.14942528735632185,
+        "all": 0.13793103448275862
+      }
+    },
+    {
+      "project": "org.apache:archiva",
+      "date": "2010-02-07",
+      "split": "cross-project-temporal",
+      "trainRows": 496,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2009-10-14",
+      "recall": {
+        "debtCount": 0.16952380952380952,
+        "recentChanges": 0.2787301587301587,
+        "severity": 0.17192982456140352,
+        "history": 0.2787301587301587,
+        "historyCount": 0.2761904761904762,
+        "historySeverity": 0.2761904761904762,
+        "historyAge": 0.3047619047619048,
+        "sonarOnly": 0.2571428571428571,
+        "all": 0.2761904761904762
+      }
+    },
+    {
+      "project": "org.apache:archiva",
+      "date": "2010-05-08",
+      "split": "cross-project-temporal",
+      "trainRows": 529,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2010-01-12",
+      "recall": {
+        "debtCount": 0.4375,
+        "recentChanges": 0.5446428571428571,
+        "severity": 0.175,
+        "history": 0.5446428571428571,
+        "historyCount": 0.625,
+        "historySeverity": 0.5703125,
+        "historyAge": 0.4375,
+        "sonarOnly": 0.5625,
+        "all": 0.6875
+      }
+    },
+    {
+      "project": "org.apache:archiva",
+      "date": "2010-08-06",
+      "split": "cross-project-temporal",
+      "trainRows": 562,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2010-04-12",
+      "recall": {
+        "debtCount": 0.2857142857142857,
+        "recentChanges": 0.1781701444622793,
+        "severity": 0.3,
+        "history": 0.1781701444622793,
+        "historyCount": 0.2698412698412699,
+        "historySeverity": 0.19047619047619047,
+        "historyAge": 0.23809523809523808,
+        "sonarOnly": 0.3333333333333333,
+        "all": 0.2857142857142857
+      }
+    },
+    {
+      "project": "org.apache:archiva",
+      "date": "2010-11-04",
+      "split": "cross-project-temporal",
+      "trainRows": 595,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2010-07-11",
+      "recall": {
+        "debtCount": 0.15625,
+        "recentChanges": 0.22172053231939162,
+        "severity": 0.13998983739837398,
+        "history": 0.22172053231939162,
+        "historyCount": 0.22916666666666666,
+        "historySeverity": 0.2222222222222222,
+        "historyAge": 0.22916666666666666,
+        "sonarOnly": 0.14583333333333334,
+        "all": 0.17708333333333334
+      }
+    },
+    {
+      "project": "org.apache:archiva",
+      "date": "2011-02-02",
+      "split": "cross-project-temporal",
+      "trainRows": 630,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2010-10-09",
+      "recall": {
+        "debtCount": 0.16666666666666666,
+        "recentChanges": 0.4125,
+        "severity": 0.1573643410852713,
+        "history": 0.4125,
+        "historyCount": 0.4,
+        "historySeverity": 0.4031746031746032,
+        "historyAge": 0.36666666666666664,
+        "sonarOnly": 0.2,
+        "all": 0.3333333333333333
+      }
+    },
+    {
+      "project": "org.apache:archiva",
+      "date": "2011-05-03",
+      "split": "cross-project-temporal",
+      "trainRows": 666,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2011-01-07",
+      "recall": {
+        "debtCount": 0.09950248756218906,
+        "recentChanges": 0.12528267752148348,
+        "severity": 0.12710258232646293,
+        "history": 0.12528267752148348,
+        "historyCount": 0.12603648424543945,
+        "historySeverity": 0.12437810945273632,
+        "historyAge": 0.12437810945273632,
+        "sonarOnly": 0.09950248756218906,
+        "all": 0.1044776119402985
+      }
+    },
+    {
+      "project": "org.apache:archiva",
+      "date": "2011-08-01",
+      "split": "cross-project-temporal",
+      "trainRows": 702,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2011-04-07",
+      "recall": {
+        "debtCount": 0.09523809523809525,
+        "recentChanges": 0.1229427254772877,
+        "severity": 0.1075268817204301,
+        "history": 0.1229427254772877,
+        "historyCount": 0.11981566820276497,
+        "historySeverity": 0.1184990125082291,
+        "historyAge": 0.11981566820276497,
+        "sonarOnly": 0.08755760368663594,
+        "all": 0.1152073732718894
+      }
+    },
+    {
+      "project": "org.apache:archiva",
+      "date": "2011-10-30",
+      "split": "cross-project-temporal",
+      "trainRows": 738,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2011-07-06",
+      "recall": {
+        "debtCount": 0.1135483870967742,
+        "recentChanges": 0.19762308998302208,
+        "severity": 0.12091212458286986,
+        "history": 0.19762308998302208,
+        "historyCount": 0.2064516129032258,
+        "historySeverity": 0.20762463343108503,
+        "historyAge": 0.2064516129032258,
+        "sonarOnly": 0.12903225806451613,
+        "all": 0.17419354838709677
+      }
+    },
+    {
+      "project": "org.apache:archiva",
+      "date": "2012-01-28",
+      "split": "cross-project-temporal",
+      "trainRows": 774,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2011-10-04",
+      "recall": {
+        "debtCount": 0.175,
+        "recentChanges": 0.19135802469135801,
+        "severity": 0.13104575163398693,
+        "history": 0.19135802469135801,
+        "historyCount": 0.20277777777777778,
+        "historySeverity": 0.1845679012345679,
+        "historyAge": 0.2111111111111111,
+        "sonarOnly": 0.2111111111111111,
+        "all": 0.2
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2006-02-15",
+      "split": "cross-project-temporal",
+      "trainRows": 24,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2005-11-04",
+      "recall": {
+        "debtCount": 0.05714285714285714,
+        "recentChanges": 0.11428571428571428,
+        "severity": 0.08163265306122448,
+        "history": 0.11428571428571428,
+        "historyCount": 0.11428571428571428,
+        "historySeverity": 0.11428571428571428,
+        "historyAge": 0.11428571428571428,
+        "sonarOnly": 0.05714285714285714,
+        "all": 0.11428571428571428
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2006-08-14",
+      "split": "cross-project-temporal",
+      "trainRows": 75,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2006-05-03",
+      "recall": {
+        "debtCount": 0.03333333333333333,
+        "recentChanges": 0.18859649122807018,
+        "severity": 0.08888888888888888,
+        "history": 0.18859649122807018,
+        "historyCount": 0.18172043010752686,
+        "historySeverity": 0.2,
+        "historyAge": 0.26666666666666666,
+        "sonarOnly": 0.13333333333333333,
+        "all": 0.26666666666666666
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2006-11-12",
+      "split": "cross-project-temporal",
+      "trainRows": 103,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2006-08-01",
+      "recall": {
+        "debtCount": 0.1,
+        "recentChanges": 0.1,
+        "severity": 0.1,
+        "history": 0.1,
+        "historyCount": 0.1,
+        "historySeverity": 0.1,
+        "historyAge": 0.1,
+        "sonarOnly": 0.1,
+        "all": 0.1
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2007-02-10",
+      "split": "cross-project-temporal",
+      "trainRows": 131,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2006-10-30",
+      "recall": {
+        "debtCount": 0.09433962264150944,
+        "recentChanges": 0.16981132075471697,
+        "severity": 0.11812961443806398,
+        "history": 0.16981132075471697,
+        "historyCount": 0.1792452830188679,
+        "historySeverity": 0.16981132075471697,
+        "historyAge": 0.16981132075471697,
+        "sonarOnly": 0.1320754716981132,
+        "all": 0.16981132075471697
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2007-05-11",
+      "split": "cross-project-temporal",
+      "trainRows": 159,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2007-01-28",
+      "recall": {
+        "debtCount": 0.07228915662650602,
+        "recentChanges": 0.14759036144578314,
+        "severity": 0.0963855421686747,
+        "history": 0.14759036144578314,
+        "historyCount": 0.14457831325301204,
+        "historySeverity": 0.13253012048192772,
+        "historyAge": 0.14457831325301204,
+        "sonarOnly": 0.10843373493975904,
+        "all": 0.14457831325301204
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2007-08-09",
+      "split": "cross-project-temporal",
+      "trainRows": 187,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2007-04-28",
+      "recall": {
+        "debtCount": 0.1836734693877551,
+        "recentChanges": 0.1795918367346939,
+        "severity": 0.1740064446831364,
+        "history": 0.1795918367346939,
+        "historyCount": 0.1683673469387755,
+        "historySeverity": 0.1768707482993197,
+        "historyAge": 0.1836734693877551,
+        "sonarOnly": 0.16326530612244897,
+        "all": 0.1836734693877551
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2007-11-07",
+      "split": "cross-project-temporal",
+      "trainRows": 215,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2007-07-27",
+      "recall": {
+        "debtCount": 0.09,
+        "recentChanges": 0.15333333333333335,
+        "severity": 0.09777777777777778,
+        "history": 0.15333333333333335,
+        "historyCount": 0.14,
+        "historySeverity": 0.16,
+        "historyAge": 0.06,
+        "sonarOnly": 0.06,
+        "all": 0.06
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2008-02-05",
+      "split": "cross-project-temporal",
+      "trainRows": 243,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2007-10-25",
+      "recall": {
+        "debtCount": 0.20833333333333334,
+        "recentChanges": 0.20833333333333334,
+        "severity": 0.15384615384615385,
+        "history": 0.20833333333333334,
+        "historyCount": 0.20833333333333334,
+        "historySeverity": 0.20833333333333334,
+        "historyAge": 0.125,
+        "sonarOnly": 0.08333333333333333,
+        "all": 0.125
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2008-05-05",
+      "split": "cross-project-temporal",
+      "trainRows": 273,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2008-01-23",
+      "recall": {
+        "debtCount": 0.16,
+        "recentChanges": 0.3,
+        "severity": 0.11428571428571428,
+        "history": 0.3,
+        "historyCount": 0.3,
+        "historySeverity": 0.3,
+        "historyAge": 0.2,
+        "sonarOnly": 0.1,
+        "all": 0.2
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2008-08-03",
+      "split": "cross-project-temporal",
+      "trainRows": 304,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2008-04-22",
+      "recall": {
+        "debtCount": 0.008333333333333333,
+        "recentChanges": 0.07317073170731707,
+        "severity": 0.06,
+        "history": 0.07317073170731707,
+        "historyCount": 0.05,
+        "historySeverity": 0.084,
+        "historyAge": 0.05,
+        "sonarOnly": 0.0,
+        "all": 0.05
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2008-11-01",
+      "split": "cross-project-temporal",
+      "trainRows": 335,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2008-07-21",
+      "recall": {
+        "debtCount": 0.0,
+        "recentChanges": 0.23333333333333334,
+        "severity": 0.11428571428571428,
+        "history": 0.23333333333333334,
+        "historyCount": 0.2,
+        "historySeverity": 0.2,
+        "historyAge": 0.2,
+        "sonarOnly": 0.0,
+        "all": 0.2
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2009-01-30",
+      "split": "cross-project-temporal",
+      "trainRows": 366,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2008-10-19",
+      "recall": {
+        "debtCount": 0.08695652173913043,
+        "recentChanges": 0.08695652173913043,
+        "severity": 0.08695652173913043,
+        "history": 0.08695652173913043,
+        "historyCount": 0.08695652173913043,
+        "historySeverity": 0.08695652173913043,
+        "historyAge": 0.08695652173913043,
+        "sonarOnly": 0.08695652173913043,
+        "all": 0.08695652173913043
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2009-04-30",
+      "split": "cross-project-temporal",
+      "trainRows": 398,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2009-01-17",
+      "recall": {
+        "debtCount": 0.1,
+        "recentChanges": 0.1,
+        "severity": 0.09814814814814814,
+        "history": 0.1,
+        "historyCount": 0.1,
+        "historySeverity": 0.1,
+        "historyAge": 0.09583333333333334,
+        "sonarOnly": 0.09583333333333334,
+        "all": 0.09583333333333334
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2009-07-29",
+      "split": "cross-project-temporal",
+      "trainRows": 430,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2009-04-17",
+      "recall": {
+        "debtCount": 0.08333333333333333,
+        "recentChanges": 0.16666666666666666,
+        "severity": 0.10714285714285714,
+        "history": 0.16666666666666666,
+        "historyCount": 0.08333333333333333,
+        "historySeverity": 0.16666666666666666,
+        "historyAge": 0.16666666666666666,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2009-10-27",
+      "split": "cross-project-temporal",
+      "trainRows": 463,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2009-07-16",
+      "recall": {
+        "debtCount": 0.14814814814814814,
+        "recentChanges": 0.08727858293075685,
+        "severity": 0.1292929292929293,
+        "history": 0.08727858293075685,
+        "historyCount": 0.1111111111111111,
+        "historySeverity": 0.04309764309764309,
+        "historyAge": 0.14814814814814814,
+        "sonarOnly": 0.14814814814814814,
+        "all": 0.14814814814814814
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2010-01-25",
+      "split": "cross-project-temporal",
+      "trainRows": 496,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2009-10-14",
+      "recall": {
+        "debtCount": 0.08296943231441048,
+        "recentChanges": 0.10480349344978165,
+        "severity": 0.09377154677085726,
+        "history": 0.10480349344978165,
+        "historyCount": 0.10480349344978165,
+        "historySeverity": 0.10480349344978165,
+        "historyAge": 0.10480349344978165,
+        "sonarOnly": 0.08296943231441048,
+        "all": 0.08733624454148471
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2010-04-25",
+      "split": "cross-project-temporal",
+      "trainRows": 529,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2010-01-12",
+      "recall": {
+        "debtCount": 0.16585365853658537,
+        "recentChanges": 0.14398111723052714,
+        "severity": 0.19752099160335862,
+        "history": 0.14398111723052714,
+        "historyCount": 0.17073170731707318,
+        "historySeverity": 0.1116816431322208,
+        "historyAge": 0.14634146341463414,
+        "sonarOnly": 0.12195121951219512,
+        "all": 0.17073170731707318
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2010-07-24",
+      "split": "cross-project-temporal",
+      "trainRows": 562,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2010-04-12",
+      "recall": {
+        "debtCount": 0.023529411764705882,
+        "recentChanges": 0.10084033613445377,
+        "severity": 0.02507232401157184,
+        "history": 0.10084033613445377,
+        "historyCount": 0.058823529411764705,
+        "historySeverity": 0.17647058823529413,
+        "historyAge": 0.058823529411764705,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2010-10-22",
+      "split": "cross-project-temporal",
+      "trainRows": 595,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2010-07-11",
+      "recall": {
+        "debtCount": 0.049999999999999996,
+        "recentChanges": 0.17447306791569087,
+        "severity": 0.03044496487119438,
+        "history": 0.17447306791569087,
+        "historyCount": 0.14285714285714285,
+        "historySeverity": 0.14285714285714285,
+        "historyAge": 0.21428571428571427,
+        "sonarOnly": 0.03571428571428571,
+        "all": 0.07142857142857142
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2011-01-20",
+      "split": "cross-project-temporal",
+      "trainRows": 630,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2010-10-09",
+      "recall": {
+        "debtCount": 0.0,
+        "recentChanges": 0.23529411764705882,
+        "severity": 0.0,
+        "history": 0.23529411764705882,
+        "historyCount": 0.25,
+        "historySeverity": 0.23958333333333331,
+        "historyAge": 0.25,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2011-04-20",
+      "split": "cross-project-temporal",
+      "trainRows": 666,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2011-01-07",
+      "recall": {
+        "debtCount": 0.0891089108910891,
+        "recentChanges": 0.10333424646812507,
+        "severity": 0.09495211816263593,
+        "history": 0.10333424646812507,
+        "historyCount": 0.08663366336633663,
+        "historySeverity": 0.09844946758826827,
+        "historyAge": 0.07425742574257425,
+        "sonarOnly": 0.07920792079207921,
+        "all": 0.08415841584158416
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2011-07-19",
+      "split": "cross-project-temporal",
+      "trainRows": 702,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2011-04-07",
+      "recall": {
+        "debtCount": 0.2054054054054054,
+        "recentChanges": 0.12525987525987528,
+        "severity": 0.16703588834736374,
+        "history": 0.12525987525987528,
+        "historyCount": 0.12162162162162163,
+        "historySeverity": 0.14414414414414414,
+        "historyAge": 0.12837837837837837,
+        "sonarOnly": 0.1891891891891892,
+        "all": 0.16216216216216217
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2011-10-17",
+      "split": "cross-project-temporal",
+      "trainRows": 738,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2011-07-06",
+      "recall": {
+        "debtCount": 0.16666666666666666,
+        "recentChanges": 0.31891025641025644,
+        "severity": 0.12431693989071037,
+        "history": 0.31891025641025644,
+        "historyCount": 0.3125,
+        "historySeverity": 0.3125,
+        "historyAge": 0.3333333333333333,
+        "sonarOnly": 0.14583333333333334,
+        "all": 0.2916666666666667
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2012-01-15",
+      "split": "cross-project-temporal",
+      "trainRows": 774,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2011-10-04",
+      "recall": {
+        "debtCount": 0.05555555555555555,
+        "recentChanges": 0.2962962962962963,
+        "severity": 0.09471766848816028,
+        "history": 0.2962962962962963,
+        "historyCount": 0.2777777777777778,
+        "historySeverity": 0.3148148148148148,
+        "historyAge": 0.2777777777777778,
+        "sonarOnly": 0.05555555555555555,
+        "all": 0.05555555555555555
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2012-04-14",
+      "split": "cross-project-temporal",
+      "trainRows": 810,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2012-01-02",
+      "recall": {
+        "debtCount": 0.0896551724137931,
+        "recentChanges": 0.1329643820065276,
+        "severity": 0.07838703599020161,
+        "history": 0.1329643820065276,
+        "historyCount": 0.1360395751491343,
+        "historySeverity": 0.14431673052362706,
+        "historyAge": 0.13793103448275862,
+        "sonarOnly": 0.09195402298850575,
+        "all": 0.12643678160919541
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2012-07-13",
+      "split": "cross-project-temporal",
+      "trainRows": 846,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2012-04-01",
+      "recall": {
+        "debtCount": 0.09875,
+        "recentChanges": 0.1369642857142857,
+        "severity": 0.0985655737704918,
+        "history": 0.1369642857142857,
+        "historyCount": 0.1315,
+        "historySeverity": 0.12095588235294116,
+        "historyAge": 0.13571428571428573,
+        "sonarOnly": 0.1,
+        "all": 0.1125
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2012-10-11",
+      "split": "cross-project-temporal",
+      "trainRows": 882,
+      "trainingProjects": [
+        "org.apache:commons-exec"
+      ],
+      "lastTrainingDate": "2012-06-30",
+      "recall": {
+        "debtCount": 0.15056179775280898,
+        "recentChanges": 0.24157303370786518,
+        "severity": 0.09578191195431938,
+        "history": 0.24157303370786518,
+        "historyCount": 0.23595505617977527,
+        "historySeverity": 0.23595505617977527,
+        "historyAge": 0.24719101123595505,
+        "sonarOnly": 0.1348314606741573,
+        "all": 0.23595505617977527
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2013-01-09",
+      "split": "cross-project-temporal",
+      "trainRows": 939,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2012-09-28",
+      "recall": {
+        "debtCount": 0.08114285714285714,
+        "recentChanges": 0.11785714285714285,
+        "severity": 0.08524590163934426,
+        "history": 0.11785714285714285,
+        "historyCount": 0.12,
+        "historySeverity": 0.1219047619047619,
+        "historyAge": 0.11428571428571428,
+        "sonarOnly": 0.07428571428571429,
+        "all": 0.10285714285714286
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2013-04-09",
+      "split": "cross-project-temporal",
+      "trainRows": 998,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2012-12-27",
+      "recall": {
+        "debtCount": 0.07157894736842105,
+        "recentChanges": 0.20842105263157895,
+        "severity": 0.07627264883520275,
+        "history": 0.20842105263157895,
+        "historyCount": 0.2023391812865497,
+        "historySeverity": 0.20210526315789473,
+        "historyAge": 0.22105263157894736,
+        "sonarOnly": 0.07368421052631578,
+        "all": 0.1368421052631579
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2013-07-08",
+      "split": "cross-project-temporal",
+      "trainRows": 1057,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2013-03-27",
+      "recall": {
+        "debtCount": 0.09152542372881356,
+        "recentChanges": 0.11994784876140809,
+        "severity": 0.07224228952486801,
+        "history": 0.11994784876140809,
+        "historyCount": 0.11864406779661017,
+        "historySeverity": 0.1440677966101695,
+        "historyAge": 0.1016949152542373,
+        "sonarOnly": 0.06779661016949153,
+        "all": 0.0847457627118644
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2013-10-06",
+      "split": "cross-project-temporal",
+      "trainRows": 1145,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:commons-fileupload",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2013-06-25",
+      "recall": {
+        "debtCount": 0.0,
+        "recentChanges": 0.07606490872210954,
+        "severity": 0.0,
+        "history": 0.07606490872210954,
+        "historyCount": 0.08627450980392158,
+        "historySeverity": 0.021390374331550804,
+        "historyAge": 0.0,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2014-01-04",
+      "split": "cross-project-temporal",
+      "trainRows": 1233,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:commons-fileupload",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2013-09-23",
+      "recall": {
+        "debtCount": 0.07640449438202247,
+        "recentChanges": 0.22072919055262555,
+        "severity": 0.07662552956345552,
+        "history": 0.22072919055262555,
+        "historyCount": 0.21895328208160852,
+        "historySeverity": 0.19101123595505617,
+        "historyAge": 0.19101123595505617,
+        "sonarOnly": 0.0898876404494382,
+        "all": 0.11235955056179775
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2014-04-04",
+      "split": "cross-project-temporal",
+      "trainRows": 1321,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:commons-fileupload",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2013-12-22",
+      "recall": {
+        "debtCount": 0.19999999999999998,
+        "recentChanges": 0.1813380281690141,
+        "severity": 0.08879781420765026,
+        "history": 0.1813380281690141,
+        "historyCount": 0.125,
+        "historySeverity": 0.17129629629629628,
+        "historyAge": 0.16666666666666666,
+        "sonarOnly": 0.25,
+        "all": 0.2916666666666667
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2014-07-03",
+      "split": "cross-project-temporal",
+      "trainRows": 1409,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:commons-fileupload",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2014-03-22",
+      "recall": {
+        "debtCount": 0.07619047619047618,
+        "recentChanges": 0.22875816993464052,
+        "severity": 0.040593286494925836,
+        "history": 0.22875816993464052,
+        "historyCount": 0.19007936507936507,
+        "historySeverity": 0.09643605870020965,
+        "historyAge": 0.2222222222222222,
+        "sonarOnly": 0.09523809523809523,
+        "all": 0.07936507936507936
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2014-10-01",
+      "split": "cross-project-temporal",
+      "trainRows": 1497,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:commons-fileupload",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2014-06-20",
+      "recall": {
+        "debtCount": 0.09333333333333334,
+        "recentChanges": 0.20376984126984127,
+        "severity": 0.08524590163934426,
+        "history": 0.20376984126984127,
+        "historyCount": 0.23809523809523808,
+        "historySeverity": 0.1619047619047619,
+        "historyAge": 0.20952380952380953,
+        "sonarOnly": 0.08571428571428572,
+        "all": 0.10476190476190476
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2014-12-30",
+      "split": "cross-project-temporal",
+      "trainRows": 1586,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:commons-fileupload",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2014-09-18",
+      "recall": {
+        "debtCount": 0.038461538461538464,
+        "recentChanges": 0.14903846153846154,
+        "severity": 0.02403846153846154,
+        "history": 0.14903846153846154,
+        "historyCount": 0.12237762237762237,
+        "historySeverity": 0.06410256410256411,
+        "historyAge": 0.14102564102564102,
+        "sonarOnly": 0.11538461538461539,
+        "all": 0.11538461538461539
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2015-03-30",
+      "split": "cross-project-temporal",
+      "trainRows": 1675,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:commons-fileupload",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2014-12-17",
+      "recall": {
+        "debtCount": 0.07894736842105263,
+        "recentChanges": 0.07894736842105263,
+        "severity": 0.07518796992481203,
+        "history": 0.07894736842105263,
+        "historyCount": 0.05263157894736842,
+        "historySeverity": 0.07894736842105263,
+        "historyAge": 0.061403508771929814,
+        "sonarOnly": 0.05263157894736842,
+        "all": 0.05263157894736842
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2015-06-28",
+      "split": "cross-project-temporal",
+      "trainRows": 1764,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:commons-fileupload",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2015-03-17",
+      "recall": {
+        "debtCount": 0.0,
+        "recentChanges": 0.1,
+        "severity": 0.0,
+        "history": 0.1,
+        "historyCount": 0.1,
+        "historySeverity": 0.2,
+        "historyAge": 0.1,
+        "sonarOnly": 0.1,
+        "all": 0.1
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2016-03-24",
+      "split": "cross-project-temporal",
+      "trainRows": 2055,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:commons-fileupload",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2015-12-12",
+      "recall": {
+        "debtCount": 0.06836734693877551,
+        "recentChanges": 0.10701530612244897,
+        "severity": 0.0686456400742115,
+        "history": 0.10701530612244897,
+        "historyCount": 0.12310730743910467,
+        "historySeverity": 0.10773155416012557,
+        "historyAge": 0.11904761904761904,
+        "sonarOnly": 0.12755102040816327,
+        "all": 0.11734693877551021
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2016-06-22",
+      "split": "cross-project-temporal",
+      "trainRows": 2155,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:commons-fileupload",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2016-03-11",
+      "recall": {
+        "debtCount": 0.11602209944751381,
+        "recentChanges": 0.15682107947301316,
+        "severity": 0.09273375760542696,
+        "history": 0.15682107947301316,
+        "historyCount": 0.11990443482156189,
+        "historySeverity": 0.14732965009208104,
+        "historyAge": 0.15837937384898712,
+        "sonarOnly": 0.1289134438305709,
+        "all": 0.14917127071823205
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2016-09-20",
+      "split": "cross-project-temporal",
+      "trainRows": 2255,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:commons-fileupload",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2016-06-09",
+      "recall": {
+        "debtCount": 0.1301460823373174,
+        "recentChanges": 0.13464784928084275,
+        "severity": 0.11210852791366181,
+        "history": 0.13464784928084275,
+        "historyCount": 0.13655721939826898,
+        "historySeverity": 0.12024628757696486,
+        "historyAge": 0.13147410358565736,
+        "sonarOnly": 0.13147410358565736,
+        "all": 0.12749003984063745
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2016-12-19",
+      "split": "cross-project-temporal",
+      "trainRows": 2355,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:commons-fileupload",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2016-09-07",
+      "recall": {
+        "debtCount": 0.12385321100917432,
+        "recentChanges": 0.266594711279007,
+        "severity": 0.10902496266268402,
+        "history": 0.266594711279007,
+        "historyCount": 0.17347789824854046,
+        "historySeverity": 0.27522935779816515,
+        "historyAge": 0.30275229357798167,
+        "sonarOnly": 0.25688073394495414,
+        "all": 0.3119266055045872
+      }
+    },
+    {
+      "project": "org.apache:httpcore",
+      "date": "2017-03-19",
+      "split": "cross-project-temporal",
+      "trainRows": 2455,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:commons-fileupload",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2016-12-06",
+      "recall": {
+        "debtCount": 0.13636363636363635,
+        "recentChanges": 0.24211502782931354,
+        "severity": 0.13773873185637892,
+        "history": 0.24211502782931354,
+        "historyCount": 0.22077922077922077,
+        "historySeverity": 0.22495361781076068,
+        "historyAge": 0.22727272727272727,
+        "sonarOnly": 0.18181818181818182,
+        "all": 0.23376623376623376
+      }
+    },
+    {
+      "project": "org.apache:zookeeper",
+      "date": "2014-10-22",
+      "split": "cross-project-temporal",
+      "trainRows": 1497,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:commons-fileupload",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2014-06-20",
+      "recall": {
+        "debtCount": 0.4166666666666667,
+        "recentChanges": 0.4336021505376344,
+        "severity": 0.24931129476584024,
+        "history": 0.4336021505376344,
+        "historyCount": 0.051666666666666666,
+        "historySeverity": 0.04891304347826087,
+        "historyAge": 0.4336021505376344,
+        "sonarOnly": 0.5,
+        "all": 0.4166666666666667
+      }
+    },
+    {
+      "project": "org.apache:zookeeper",
+      "date": "2015-01-20",
+      "split": "cross-project-temporal",
+      "trainRows": 1586,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:commons-fileupload",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2014-09-18",
+      "recall": {
+        "debtCount": 0.2510822510822511,
+        "recentChanges": 0.12660321045414213,
+        "severity": 0.17054845980465816,
+        "history": 0.12660321045414213,
+        "historyCount": 0.06493506493506493,
+        "historySeverity": 0.05471124620060791,
+        "historyAge": 0.11838944754305256,
+        "sonarOnly": 0.24675324675324675,
+        "all": 0.24675324675324675
+      }
+    },
+    {
+      "project": "org.apache:zookeeper",
+      "date": "2015-04-20",
+      "split": "cross-project-temporal",
+      "trainRows": 1675,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:commons-fileupload",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2014-12-17",
+      "recall": {
+        "debtCount": 0.21348314606741572,
+        "recentChanges": 0.18380010062049304,
+        "severity": 0.1301344630687051,
+        "history": 0.18380010062049304,
+        "historyCount": 0.05031753786028333,
+        "historySeverity": 0.05727596601808715,
+        "historyAge": 0.17577604265854124,
+        "sonarOnly": 0.20224719101123595,
+        "all": 0.20224719101123595
+      }
+    },
+    {
+      "project": "org.apache:zookeeper",
+      "date": "2015-07-19",
+      "split": "cross-project-temporal",
+      "trainRows": 1764,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:commons-fileupload",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2015-03-17",
+      "recall": {
+        "debtCount": 0.5714285714285714,
+        "recentChanges": 0.1961904761904762,
+        "severity": 0.28922716627634665,
+        "history": 0.1961904761904762,
+        "historyCount": 0.0,
+        "historySeverity": 0.0,
+        "historyAge": 0.14285714285714285,
+        "sonarOnly": 0.5714285714285714,
+        "all": 0.5714285714285714
+      }
+    },
+    {
+      "project": "org.apache:zookeeper",
+      "date": "2015-10-17",
+      "split": "cross-project-temporal",
+      "trainRows": 1861,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:commons-fileupload",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2015-06-15",
+      "recall": {
+        "debtCount": 0.27450980392156865,
+        "recentChanges": 0.10841313269493845,
+        "severity": 0.1673095467695275,
+        "history": 0.10841313269493845,
+        "historyCount": 0.0,
+        "historySeverity": 0.021739130434782608,
+        "historyAge": 0.04154411764705883,
+        "sonarOnly": 0.23529411764705882,
+        "all": 0.20588235294117646
+      }
+    },
+    {
+      "project": "org.apache:zookeeper",
+      "date": "2016-01-15",
+      "split": "cross-project-temporal",
+      "trainRows": 1958,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:commons-fileupload",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2015-09-13",
+      "recall": {
+        "debtCount": 0.3333333333333333,
+        "recentChanges": 0.23966942148760328,
+        "severity": 0.07390983000739099,
+        "history": 0.23966942148760328,
+        "historyCount": 0.274442538593482,
+        "historySeverity": 0.1515151515151515,
+        "historyAge": 0.237012987012987,
+        "sonarOnly": 0.5454545454545454,
+        "all": 0.36363636363636365
+      }
+    },
+    {
+      "project": "org.apache:zookeeper",
+      "date": "2016-04-14",
+      "split": "cross-project-temporal",
+      "trainRows": 2055,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:commons-fileupload",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2015-12-12",
+      "recall": {
+        "debtCount": 0.26666666666666666,
+        "recentChanges": 0.16017441860465115,
+        "severity": 0.19146341463414634,
+        "history": 0.16017441860465115,
+        "historyCount": 0.13942307692307693,
+        "historySeverity": 0.13111111111111112,
+        "historyAge": 0.275,
+        "sonarOnly": 0.25,
+        "all": 0.3
+      }
+    },
+    {
+      "project": "org.apache:zookeeper",
+      "date": "2016-07-13",
+      "split": "cross-project-temporal",
+      "trainRows": 2155,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:commons-fileupload",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2016-03-11",
+      "recall": {
+        "debtCount": 0.14864864864864866,
+        "recentChanges": 0.08819345661450924,
+        "severity": 0.1340453356582389,
+        "history": 0.08819345661450924,
+        "historyCount": 0.04435957696827262,
+        "historySeverity": 0.031112507856693904,
+        "historyAge": 0.07432432432432433,
+        "sonarOnly": 0.12162162162162163,
+        "all": 0.06756756756756757
+      }
+    },
+    {
+      "project": "org.apache:zookeeper",
+      "date": "2016-10-11",
+      "split": "cross-project-temporal",
+      "trainRows": 2255,
+      "trainingProjects": [
+        "org.apache:commons-exec",
+        "org.apache:commons-fileupload",
+        "org.apache:dbutils"
+      ],
+      "lastTrainingDate": "2016-06-09",
+      "recall": {
+        "debtCount": 0.3090909090909091,
+        "recentChanges": 0.15494071146245056,
+        "severity": 0.11666666666666667,
+        "history": 0.15494071146245056,
+        "historyCount": 0.03054545454545455,
+        "historySeverity": 0.009696969696969697,
+        "historyAge": 0.17727272727272728,
+        "sonarOnly": 0.3090909090909091,
+        "all": 0.32727272727272727
+      }
+    }
+  ]
+}

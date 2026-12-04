@@ -1,0 +1,11 @@
+{
+  "dbutils": "a7b29b8e8e0da5a563aa7d4cedf04659ce37121a",
+  "commons-fileupload": "954a18337be17507fe55029cb62fceb87b2a776a",
+  "commons-exec": "8775ed2d9e465481334bfa7f5c79b83178284fe0",
+  "commons-io": "31b8dc066f1756b99279690c3312654a12453ef3",
+  "bcel": "fd10f0f0dd3fa254de90880a4b82e82ac06a6d9e",
+  "collections": "b3c34b230c79c485c37bfa491bb2239286194bad",
+  "commons-jexl": "afcf2b2368414375558f943ac1225b9faa545095",
+  "commons-cli": "ef1162e8ff788607cb23cb907824f9ec6f45c98c",
+  "net": "f07f79e4c03e305138e9fac19fc570aaa5b31d79"
+}

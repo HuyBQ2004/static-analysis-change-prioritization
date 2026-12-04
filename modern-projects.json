@@ -1,0 +1,23 @@
+{
+  "pmd_version": "7.21.0",
+  "cutoffs": [
+    "2022-01-01",
+    "2022-07-01",
+    "2023-01-01",
+    "2023-07-01",
+    "2024-01-01",
+    "2024-07-01",
+    "2025-01-01",
+    "2025-07-01"
+  ],
+  "projects": {
+    "jsoup": {
+      "repo": "data/repos/jsoup",
+      "head": "d90d57521d931db7bf7ee464a4c0a1a9293db088"
+    },
+    "jfreechart": {
+      "repo": "data/repos/jfreechart",
+      "head": "98d9c90b6e0a1e553a506497daaf64a5704a4413"
+    }
+  }
+}

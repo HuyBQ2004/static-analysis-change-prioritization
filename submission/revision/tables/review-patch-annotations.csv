@@ -1,0 +1,9 @@
+﻿project,date,case,classification,assessment
+archiva,2011-02-02,without_matched_closure,test maintenance,Changes the test base class during a Struts upgrade.
+archiva,2008-11-14,matched_closure,test maintenance and refactoring,Extracts a repeated repository string while changing repository-aware test fixtures. The duplicated-block closure cannot be attributed to a specific hunk.
+codec,2006-10-26,without_matched_closure,header comments,Replaces the copyright and license header.
+codec,2017-08-29,matched_closure,warning-consistent code change,Replaces the locally constructed Random with ThreadLocalRandom at the recorded warning region and updates documentation.
+httpcore,2008-02-05,matched_closure,test exception handling,Changes exception handling and failure reporting. The hidden-field closure cannot be attributed to a specific hunk.
+httpcore,2009-04-30,without_matched_closure,header comments,Removes version-control keyword comments.
+zookeeper,2016-07-13,without_matched_closure,functional bug fix,Adds a running-status check and shutdown path for leader failure.
+zookeeper,2015-04-20,matched_closure,functional change and refactoring,Changes address handling and reconfiguration. The warning closure cannot be attributed to a specific hunk.

@@ -1,0 +1,9 @@
+{
+  "archiva": "2beaf864901abb337b263662800b3373326bcfd4",
+  "codec": "86ba0b00528508cd214f5b422ee2829e5aaf7575",
+  "dbutils": "a7b29b8e8e0da5a563aa7d4cedf04659ce37121a",
+  "httpcore": "d4d92e7eae14d46185586697f9c0e7b41faf1c7c",
+  "zookeeper": "2b86687b0b11b8e38e6dbbd3a031b894d4ff5d84",
+  "commons-exec": "8775ed2d9e465481334bfa7f5c79b83178284fe0",
+  "commons-fileupload": "954a18337be17507fe55029cb62fceb87b2a776a"
+}

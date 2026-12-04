@@ -1,0 +1,830 @@
+{
+  "panel_sha256": "34300eb59777ef15d905e3c61b385ec50ca3f422a37fb42d11f1a80631edbe68",
+  "budget": 0.1,
+  "summary": [
+    {
+      "project": "org.apache:commons-exec",
+      "split": "cross-project-temporal",
+      "snapshots": 7,
+      "meanRecall": {
+        "debtCount": 0.21981292517006804,
+        "history": 0.0755635477002472,
+        "historyCount": 0.04501488095238095,
+        "historySeverity": 0.0349005981703026,
+        "historyAge": 0.17341624149659865,
+        "sonarOnly": 0.020833333333333332,
+        "all": 0.020833333333333332
+      },
+      "meanDeltaFromCount": {
+        "history": -0.1442493774698208,
+        "historyCount": -0.17479804421768708,
+        "historySeverity": -0.18491232699976543,
+        "historyAge": -0.046396683673469385,
+        "sonarOnly": -0.1989795918367347,
+        "all": -0.1989795918367347
+      }
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "split": "temporal",
+      "snapshots": 7,
+      "meanRecall": {
+        "debtCount": 0.21981292517006804,
+        "history": 0.07869734432234432,
+        "historyCount": 0.044642857142857144,
+        "historySeverity": 0.04308512197982641,
+        "historyAge": 0.17341624149659865,
+        "sonarOnly": 0.31802721088435376,
+        "all": 0.2976190476190476
+      },
+      "meanDeltaFromCount": {
+        "history": -0.1411155808477237,
+        "historyCount": -0.17517006802721088,
+        "historySeverity": -0.17672780319024162,
+        "historyAge": -0.046396683673469385,
+        "sonarOnly": 0.09821428571428571,
+        "all": 0.0778061224489796
+      }
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "split": "cross-project-temporal",
+      "snapshots": 10,
+      "meanRecall": {
+        "debtCount": 0.11702898550724637,
+        "history": 0.2540229885057471,
+        "historyCount": 0.19948369565217391,
+        "historySeverity": 0.0978623188405797,
+        "historyAge": 0.18666666666666668,
+        "sonarOnly": 0.075,
+        "all": 0.16166666666666668
+      },
+      "meanDeltaFromCount": {
+        "history": 0.13699400299850073,
+        "historyCount": 0.08245471014492754,
+        "historySeverity": -0.019166666666666665,
+        "historyAge": 0.06963768115942029,
+        "sonarOnly": -0.042028985507246375,
+        "all": 0.044637681159420295
+      }
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "split": "temporal",
+      "snapshots": 10,
+      "meanRecall": {
+        "debtCount": 0.11702898550724637,
+        "history": 0.11147538975610234,
+        "historyCount": 0.05240036231884058,
+        "historySeverity": 0.031195652173913044,
+        "historyAge": 0.05,
+        "sonarOnly": 0.05,
+        "all": 0.08333333333333333
+      },
+      "meanDeltaFromCount": {
+        "history": -0.005553595751144039,
+        "historyCount": -0.0646286231884058,
+        "historySeverity": -0.08583333333333333,
+        "historyAge": -0.06702898550724637,
+        "sonarOnly": -0.06702898550724637,
+        "all": -0.03369565217391304
+      }
+    },
+    {
+      "project": "org.apache:dbutils",
+      "split": "cross-project-temporal",
+      "snapshots": 6,
+      "meanRecall": {
+        "debtCount": 0.12608225108225107,
+        "history": 0.09884069734613213,
+        "historyCount": 0.06130952380952381,
+        "historySeverity": 0.09577922077922078,
+        "historyAge": 0.0882034632034632,
+        "sonarOnly": 0.11363636363636363,
+        "all": 0.12229437229437229
+      },
+      "meanDeltaFromCount": {
+        "history": -0.027241553736118956,
+        "historyCount": -0.06477272727272727,
+        "historySeverity": -0.0303030303030303,
+        "historyAge": -0.03787878787878788,
+        "sonarOnly": -0.01244588744588744,
+        "all": -0.0037878787878787845
+      }
+    },
+    {
+      "project": "org.apache:dbutils",
+      "split": "temporal",
+      "snapshots": 6,
+      "meanRecall": {
+        "debtCount": 0.12608225108225107,
+        "history": 0.0836637174632699,
+        "historyCount": 0.08273809523809525,
+        "historySeverity": 0.1328162578162578,
+        "historyAge": 0.056818181818181816,
+        "sonarOnly": 0.056818181818181816,
+        "all": 0.056818181818181816
+      },
+      "meanDeltaFromCount": {
+        "history": -0.04241853361898119,
+        "historyCount": -0.04334415584415583,
+        "historySeverity": 0.0067340067340067354,
+        "historyAge": -0.06926406926406926,
+        "sonarOnly": -0.06926406926406926,
+        "all": -0.06926406926406926
+      }
+    }
+  ],
+  "records": [
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2013-09-23",
+      "split": "temporal",
+      "trainRows": 990,
+      "recall": {
+        "debtCount": 1.0,
+        "history": 0.08333333333333333,
+        "historyCount": 0.0,
+        "historySeverity": 0.0,
+        "historyAge": 0.0,
+        "sonarOnly": 1.0,
+        "all": 1.0
+      }
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2013-09-23",
+      "split": "cross-project-temporal",
+      "trainRows": 119,
+      "recall": {
+        "debtCount": 1.0,
+        "history": 0.08333333333333333,
+        "historyCount": 0.0,
+        "historySeverity": 0.0,
+        "historyAge": 0.0,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2013-12-22",
+      "split": "temporal",
+      "trainRows": 1026,
+      "recall": {
+        "debtCount": 0.08333333333333333,
+        "history": 0.08333333333333333,
+        "historyCount": 0.08333333333333333,
+        "historySeverity": 0.08333333333333333,
+        "historyAge": 0.08333333333333333,
+        "sonarOnly": 0.08333333333333333,
+        "all": 0.08333333333333333
+      }
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2013-12-22",
+      "split": "cross-project-temporal",
+      "trainRows": 171,
+      "recall": {
+        "debtCount": 0.08333333333333333,
+        "history": 0.08333333333333333,
+        "historyCount": 0.08333333333333333,
+        "historySeverity": 0.08333333333333333,
+        "historyAge": 0.08333333333333333,
+        "sonarOnly": 0.08333333333333333,
+        "all": 0.08333333333333333
+      }
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2014-06-20",
+      "split": "temporal",
+      "trainRows": 1098,
+      "recall": {
+        "debtCount": 0.125,
+        "history": 0.08333333333333333,
+        "historyCount": 0.041666666666666664,
+        "historySeverity": 0.03125,
+        "historyAge": 0.0,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2014-06-20",
+      "split": "cross-project-temporal",
+      "trainRows": 275,
+      "recall": {
+        "debtCount": 0.125,
+        "history": 0.08333333333333333,
+        "historyCount": 0.041666666666666664,
+        "historySeverity": 0.03125,
+        "historyAge": 0.0,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2014-09-18",
+      "split": "temporal",
+      "trainRows": 1134,
+      "recall": {
+        "debtCount": 0.1875,
+        "history": 0.140625,
+        "historyCount": 0.1875,
+        "historySeverity": 0.140625,
+        "historyAge": 0.0234375,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2014-09-18",
+      "split": "cross-project-temporal",
+      "trainRows": 327,
+      "recall": {
+        "debtCount": 0.1875,
+        "history": 0.06696428571428571,
+        "historyCount": 0.0234375,
+        "historySeverity": 0.08333333333333333,
+        "historyAge": 0.0234375,
+        "sonarOnly": 0.0625,
+        "all": 0.0625
+      }
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2015-12-12",
+      "split": "temporal",
+      "trainRows": 1314,
+      "recall": {
+        "debtCount": 0.14285714285714285,
+        "history": 0.08333333333333333,
+        "historyCount": 0.0,
+        "historySeverity": 0.011904761904761904,
+        "historyAge": 0.10714285714285714,
+        "sonarOnly": 0.14285714285714285,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2015-12-12",
+      "split": "cross-project-temporal",
+      "trainRows": 608,
+      "recall": {
+        "debtCount": 0.14285714285714285,
+        "history": 0.08333333333333333,
+        "historyCount": 0.0,
+        "historySeverity": 0.011904761904761904,
+        "historyAge": 0.10714285714285714,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2016-03-11",
+      "split": "temporal",
+      "trainRows": 1350,
+      "recall": {
+        "debtCount": 0.0,
+        "history": 0.0,
+        "historyCount": 0.0,
+        "historySeverity": 0.0,
+        "historyAge": 0.0,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2016-03-11",
+      "split": "cross-project-temporal",
+      "trainRows": 669,
+      "recall": {
+        "debtCount": 0.0,
+        "history": 0.05172413793103448,
+        "historyCount": 0.16666666666666666,
+        "historySeverity": 0.0,
+        "historyAge": 0.0,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2017-06-04",
+      "split": "temporal",
+      "trainRows": 1542,
+      "recall": {
+        "debtCount": 0.0,
+        "history": 0.07692307692307693,
+        "historyCount": 0.0,
+        "historySeverity": 0.034482758620689655,
+        "historyAge": 1.0,
+        "sonarOnly": 1.0,
+        "all": 1.0
+      }
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2017-06-04",
+      "split": "cross-project-temporal",
+      "trainRows": 974,
+      "recall": {
+        "debtCount": 0.0,
+        "history": 0.07692307692307693,
+        "historyCount": 0.0,
+        "historySeverity": 0.034482758620689655,
+        "historyAge": 1.0,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2013-11-17",
+      "split": "temporal",
+      "trainRows": 29,
+      "recall": {
+        "debtCount": 0.16666666666666666,
+        "history": 0.06896551724137931,
+        "historyCount": 0.16666666666666666,
+        "historySeverity": 0.0,
+        "historyAge": 0.0,
+        "sonarOnly": 0.0,
+        "all": 0.08333333333333333
+      }
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2013-11-17",
+      "split": "cross-project-temporal",
+      "trainRows": 1116,
+      "recall": {
+        "debtCount": 0.16666666666666666,
+        "history": 0.06896551724137931,
+        "historyCount": 0.020833333333333332,
+        "historySeverity": 0.0,
+        "historyAge": 0.0,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-02-15",
+      "split": "temporal",
+      "trainRows": 58,
+      "recall": {
+        "debtCount": 0.16666666666666666,
+        "history": 0.0588235294117647,
+        "historyCount": 0.0,
+        "historySeverity": 0.0,
+        "historyAge": 0.0,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-02-15",
+      "split": "cross-project-temporal",
+      "trainRows": 1175,
+      "recall": {
+        "debtCount": 0.16666666666666666,
+        "history": 0.16666666666666666,
+        "historyCount": 0.16666666666666666,
+        "historySeverity": 0.16666666666666666,
+        "historyAge": 0.16666666666666666,
+        "sonarOnly": 0.0,
+        "all": 0.16666666666666666
+      }
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-05-16",
+      "split": "temporal",
+      "trainRows": 87,
+      "recall": {
+        "debtCount": 0.0,
+        "history": 0.043478260869565216,
+        "historyCount": 0.0,
+        "historySeverity": 0.0,
+        "historyAge": 0.0,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-05-16",
+      "split": "cross-project-temporal",
+      "trainRows": 1234,
+      "recall": {
+        "debtCount": 0.0,
+        "history": 0.5,
+        "historyCount": 0.5,
+        "historySeverity": 0.5,
+        "historyAge": 0.5,
+        "sonarOnly": 0.0,
+        "all": 0.5
+      }
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-08-14",
+      "split": "temporal",
+      "trainRows": 116,
+      "recall": {
+        "debtCount": 0.25,
+        "history": 0.05555555555555555,
+        "historyCount": 0.0,
+        "historySeverity": 0.125,
+        "historyAge": 0.0,
+        "sonarOnly": 0.25,
+        "all": 0.25
+      }
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-08-14",
+      "split": "cross-project-temporal",
+      "trainRows": 1293,
+      "recall": {
+        "debtCount": 0.25,
+        "history": 0.25,
+        "historyCount": 0.25,
+        "historySeverity": 0.125,
+        "historyAge": 0.0,
+        "sonarOnly": 0.25,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-11-12",
+      "split": "temporal",
+      "trainRows": 145,
+      "recall": {
+        "debtCount": 0.5,
+        "history": 0.0,
+        "historyCount": 0.0,
+        "historySeverity": 0.0,
+        "historyAge": 0.0,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-11-12",
+      "split": "cross-project-temporal",
+      "trainRows": 1352,
+      "recall": {
+        "debtCount": 0.5,
+        "history": 0.6666666666666666,
+        "historyCount": 0.5,
+        "historySeverity": 0.0,
+        "historyAge": 0.5,
+        "sonarOnly": 0.5,
+        "all": 0.5
+      }
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2016-05-05",
+      "split": "temporal",
+      "trainRows": 319,
+      "recall": {
+        "debtCount": 0.0,
+        "history": 0.06896551724137931,
+        "historyCount": 0.03125,
+        "historySeverity": 0.0,
+        "historyAge": 0.0,
+        "sonarOnly": 0.25,
+        "all": 0.25
+      }
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2016-05-05",
+      "split": "cross-project-temporal",
+      "trainRows": 1736,
+      "recall": {
+        "debtCount": 0.0,
+        "history": 0.06896551724137931,
+        "historyCount": 0.03125,
+        "historySeverity": 0.0,
+        "historyAge": 0.0,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2016-08-03",
+      "split": "temporal",
+      "trainRows": 348,
+      "recall": {
+        "debtCount": 0.0,
+        "history": 0.3333333333333333,
+        "historyCount": 0.0,
+        "historySeverity": 0.1,
+        "historyAge": 0.0,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2016-08-03",
+      "split": "cross-project-temporal",
+      "trainRows": 1807,
+      "recall": {
+        "debtCount": 0.0,
+        "history": 0.3333333333333333,
+        "historyCount": 0.2,
+        "historySeverity": 0.1,
+        "historyAge": 0.2,
+        "sonarOnly": 0.0,
+        "all": 0.2
+      }
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2017-04-30",
+      "split": "temporal",
+      "trainRows": 435,
+      "recall": {
+        "debtCount": 0.08695652173913043,
+        "history": 0.06896551724137931,
+        "historyCount": 0.07608695652173914,
+        "historySeverity": 0.08695652173913043,
+        "historyAge": 0.0,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2017-04-30",
+      "split": "cross-project-temporal",
+      "trainRows": 2020,
+      "recall": {
+        "debtCount": 0.08695652173913043,
+        "history": 0.06896551724137931,
+        "historyCount": 0.07608695652173914,
+        "historySeverity": 0.08695652173913043,
+        "historyAge": 0.0,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2017-07-29",
+      "split": "temporal",
+      "trainRows": 464,
+      "recall": {
+        "debtCount": 0.0,
+        "history": 0.25,
+        "historyCount": 0.25,
+        "historySeverity": 0.0,
+        "historyAge": 0.5,
+        "sonarOnly": 0.0,
+        "all": 0.25
+      }
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2017-07-29",
+      "split": "cross-project-temporal",
+      "trainRows": 2091,
+      "recall": {
+        "debtCount": 0.0,
+        "history": 0.25,
+        "historyCount": 0.25,
+        "historySeverity": 0.0,
+        "historyAge": 0.5,
+        "sonarOnly": 0.0,
+        "all": 0.25
+      }
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2017-10-27",
+      "split": "temporal",
+      "trainRows": 493,
+      "recall": {
+        "debtCount": 0.0,
+        "history": 0.16666666666666666,
+        "historyCount": 0.0,
+        "historySeverity": 0.0,
+        "historyAge": 0.0,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2017-10-27",
+      "split": "cross-project-temporal",
+      "trainRows": 2162,
+      "recall": {
+        "debtCount": 0.0,
+        "history": 0.16666666666666666,
+        "historyCount": 0.0,
+        "historySeverity": 0.0,
+        "historyAge": 0.0,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2013-12-17",
+      "split": "temporal",
+      "trainRows": 90,
+      "recall": {
+        "debtCount": 0.0,
+        "history": 0.08695652173913043,
+        "historyCount": 0.0,
+        "historySeverity": 0.25,
+        "historyAge": 0.0,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2013-12-17",
+      "split": "cross-project-temporal",
+      "trainRows": 1084,
+      "recall": {
+        "debtCount": 0.0,
+        "history": 0.08695652173913043,
+        "historyCount": 0.0,
+        "historySeverity": 0.25,
+        "historyAge": 0.0,
+        "sonarOnly": 0.5,
+        "all": 0.5
+      }
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2014-03-17",
+      "split": "temporal",
+      "trainRows": 113,
+      "recall": {
+        "debtCount": 0.0,
+        "history": 0.09523809523809523,
+        "historyCount": 0.20000000000000004,
+        "historySeverity": 0.2222222222222222,
+        "historyAge": 0.0,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2014-03-17",
+      "split": "cross-project-temporal",
+      "trainRows": 1149,
+      "recall": {
+        "debtCount": 0.0,
+        "history": 0.0,
+        "historyCount": 0.0,
+        "historySeverity": 0.0,
+        "historyAge": 0.0,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2014-06-15",
+      "split": "temporal",
+      "trainRows": 136,
+      "recall": {
+        "debtCount": 0.09090909090909091,
+        "history": 0.0855614973262032,
+        "historyCount": 0.09090909090909091,
+        "historySeverity": 0.09090909090909091,
+        "historyAge": 0.09090909090909091,
+        "sonarOnly": 0.09090909090909091,
+        "all": 0.09090909090909091
+      }
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2014-06-15",
+      "split": "cross-project-temporal",
+      "trainRows": 1214,
+      "recall": {
+        "debtCount": 0.09090909090909091,
+        "history": 0.09090909090909091,
+        "historyCount": 0.09090909090909091,
+        "historySeverity": 0.09090909090909091,
+        "historyAge": 0.13636363636363635,
+        "sonarOnly": 0.09090909090909091,
+        "all": 0.09090909090909091
+      }
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2014-12-12",
+      "split": "temporal",
+      "trainRows": 182,
+      "recall": {
+        "debtCount": 0.25,
+        "history": 0.08333333333333333,
+        "historyCount": 0.1,
+        "historySeverity": 0.0,
+        "historyAge": 0.25,
+        "sonarOnly": 0.25,
+        "all": 0.25
+      }
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2014-12-12",
+      "split": "cross-project-temporal",
+      "trainRows": 1344,
+      "recall": {
+        "debtCount": 0.25,
+        "history": 0.08333333333333333,
+        "historyCount": 0.1,
+        "historySeverity": 0.0,
+        "historyAge": 0.25,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2015-03-12",
+      "split": "temporal",
+      "trainRows": 206,
+      "recall": {
+        "debtCount": 0.14285714285714285,
+        "history": 0.05714285714285715,
+        "historyCount": 0.07142857142857142,
+        "historySeverity": 0.14285714285714285,
+        "historyAge": 0.0,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2015-03-12",
+      "split": "cross-project-temporal",
+      "trainRows": 1409,
+      "recall": {
+        "debtCount": 0.14285714285714285,
+        "history": 0.23809523809523808,
+        "historyCount": 0.14285714285714285,
+        "historySeverity": 0.14285714285714285,
+        "historyAge": 0.14285714285714285,
+        "sonarOnly": 0.0,
+        "all": 0.14285714285714285
+      }
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2017-05-30",
+      "split": "temporal",
+      "trainRows": 478,
+      "recall": {
+        "debtCount": 0.2727272727272727,
+        "history": 0.09375,
+        "historyCount": 0.03409090909090909,
+        "historySeverity": 0.09090909090909091,
+        "historyAge": 0.0,
+        "sonarOnly": 0.0,
+        "all": 0.0
+      }
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2017-05-30",
+      "split": "cross-project-temporal",
+      "trainRows": 2006,
+      "recall": {
+        "debtCount": 0.2727272727272727,
+        "history": 0.09375,
+        "historyCount": 0.03409090909090909,
+        "historySeverity": 0.09090909090909091,
+        "historyAge": 0.0,
+        "sonarOnly": 0.09090909090909091,
+        "all": 0.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,1886 @@
+{
+  "commons-io": [
+    {
+      "ref": "refs/heads/IO_1_4_BRANCH",
+      "object": "9c4927457152a1be310e4fab1e68bc117a792fa1"
+    },
+    {
+      "ref": "refs/heads/b1_3",
+      "object": "4b2dbc0f3f6114e544b01c26ebcc0a32064452c2"
+    },
+    {
+      "ref": "refs/heads/feat/use-scratch-bytes",
+      "object": "73155fde9e0f1217f067a9efad9287a6f9c14423"
+    },
+    {
+      "ref": "refs/heads/fix/read-only",
+      "object": "f6683b81b427bf4a0b6772db99cf5f09a7891772"
+    },
+    {
+      "ref": "refs/heads/gh-actions",
+      "object": "b97da0a93904b11cd7ca7d50e6ca09d6a0546566"
+    },
+    {
+      "ref": "refs/heads/master",
+      "object": "31b8dc066f1756b99279690c3312654a12453ef3"
+    },
+    {
+      "ref": "refs/heads/parent-108",
+      "object": "76d5b921115986efc4cfaf35d5d41a21d1b4a7be"
+    },
+    {
+      "ref": "refs/heads/release",
+      "object": "d01032f1abea37934687f5a81d19e8cef3744b13"
+    },
+    {
+      "ref": "refs/tags/2.2",
+      "object": "478088afb3eaa5a918b8400bcf4373dea69d1183"
+    },
+    {
+      "ref": "refs/tags/2.2-RC1",
+      "object": "af44afe9ee2df005195c15bd6b70340938827a84"
+    },
+    {
+      "ref": "refs/tags/2.2-RC2",
+      "object": "7390f70c8015e1c2b9786cd01634553481df4ef4"
+    },
+    {
+      "ref": "refs/tags/2.2-RC3",
+      "object": "dd165472585ad6a3cfa1980cc22ee3b3194d2097"
+    },
+    {
+      "ref": "refs/tags/2.2-RC4",
+      "object": "0bebcbc01cf386e93c03bf1d97901ea1417a09bf"
+    },
+    {
+      "ref": "refs/tags/2.3",
+      "object": "c031ab07fc3e61a3cb44e3554931f842c918d785"
+    },
+    {
+      "ref": "refs/tags/2.3-RC1",
+      "object": "0fae23650ae6068eb7d83afe0ff87b6b9dcdd4e4"
+    },
+    {
+      "ref": "refs/tags/2.4",
+      "object": "6035795c6a63435c9e3a225e324a32c5b30942a4"
+    },
+    {
+      "ref": "refs/tags/2.4-RC1",
+      "object": "1023c56574a867f1269f5ee252db357b0f80d98a"
+    },
+    {
+      "ref": "refs/tags/2.4-RC2",
+      "object": "e8636e874052092decc08dd81b1987475d8ae064"
+    },
+    {
+      "ref": "refs/tags/2.5",
+      "object": "0e9c2d0004051b628174262a60d86aefb1993857"
+    },
+    {
+      "ref": "refs/tags/IO_1_0",
+      "object": "214bc4a5ebde4131c2c10cb27450dd5b0353b4a5"
+    },
+    {
+      "ref": "refs/tags/IO_1_0_RC1",
+      "object": "2bb749aa457a7dec55a32bdde38061176babc4b5"
+    },
+    {
+      "ref": "refs/tags/IO_1_0_RC2",
+      "object": "a51ae3f6b0bd12cf94115598b011e38ed17e695d"
+    },
+    {
+      "ref": "refs/tags/IO_1_1",
+      "object": "f50fcdf4a63b90ff58f22c23586e3943d64eda08"
+    },
+    {
+      "ref": "refs/tags/IO_1_2",
+      "object": "f0675187e5bc5e3d3a363d569fef0c612f4b4a03"
+    },
+    {
+      "ref": "refs/tags/IO_1_3",
+      "object": "adb56f6deae1791ca9454938343217c53fb76752"
+    },
+    {
+      "ref": "refs/tags/IO_1_3_1",
+      "object": "2ece894c15658062133f37bf7948fc1c6d14d8f2"
+    },
+    {
+      "ref": "refs/tags/IO_1_3_1_RC1",
+      "object": "a82ae0e9f34060cb0b3c5fcda311ad33f452b955"
+    },
+    {
+      "ref": "refs/tags/IO_1_3_1_RC2",
+      "object": "557710fc87390af3d49903b1354e02e175c86539"
+    },
+    {
+      "ref": "refs/tags/IO_1_3_1_RC3",
+      "object": "8f9168b624c0a9eb9e881953228310622b0ae6d3"
+    },
+    {
+      "ref": "refs/tags/IO_1_3_RC1",
+      "object": "e9508f41d6be78f5e630548dbcddc0454f9085bc"
+    },
+    {
+      "ref": "refs/tags/IO_1_3_RC2",
+      "object": "747b1c707035869a8fdae424cb8b71a4df0f8775"
+    },
+    {
+      "ref": "refs/tags/IO_1_3_RC3",
+      "object": "a02cc05614b568d5d6d394a3d658693d4d0d4292"
+    },
+    {
+      "ref": "refs/tags/commons-io-1.3.2",
+      "object": "33568da74ddb7e68396d8acdad889228020ce13d"
+    },
+    {
+      "ref": "refs/tags/commons-io-1.4",
+      "object": "f1d93cab0002432c749c1b792332d34f00212c5c"
+    },
+    {
+      "ref": "refs/tags/commons-io-1.4-RC1",
+      "object": "2b3d3c4d3bd4a6c31980552c9c3b8f9e0aaa23e9"
+    },
+    {
+      "ref": "refs/tags/commons-io-1.4-RC2",
+      "object": "9323e64f417c8da91fb9dfcf6cf3e839bfce2c1d"
+    },
+    {
+      "ref": "refs/tags/commons-io-1.4-RC3",
+      "object": "18197dd083ee0c7741043d7ba8894d492ceabf52"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.0",
+      "object": "5bb2beed6615fea05aacf982bd805809c7e78a2f"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.0-rc1",
+      "object": "0f7dd8e300c63133513b2453d8ddf2f5b8400bb9"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.0-rc2",
+      "object": "461ac45fcf7d07e62d82eee93487de8c7f08793d"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.0-rc3",
+      "object": "5a1fa6729bb077a02b352e37afcf8c478dd97bb8"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.0-rc4",
+      "object": "1b3d9f784f09b7a0b29af7053cc22f678598e563"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.0-rc5",
+      "object": "b299438694de9e3c777e3655fa6d4de2f7b8996a"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.0.1",
+      "object": "63c2cc5902b34630625236b4d406b7c23321a728"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.0.1-rc1",
+      "object": "2be6b96003af598d397b9976e83e07fa7e22c178"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.1",
+      "object": "f38ea825b154bcfc0b7478eb3cfae74cc8144b7b"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.1-RC1",
+      "object": "adcaf66b9858bee058a6b7f13f4aa23945f4ee62"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.1-RC2",
+      "object": "530783f87ff17cd0b80ec500b88b2d28ce373913"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.1-RC3",
+      "object": "8f0b15e254dbb631c092a120273df55578d50fd5"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.1-RC4",
+      "object": "42b31c47f892dee93240b57aac9eba6fe75d0ac0"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.1-RC5",
+      "object": "41fec56b6c23d7d764c1bf6aa4b429fc43302986"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.1-RC6",
+      "object": "d8c8bbc8c198a9faa1a4a9fa938ed204bdff084d"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.10.0-RC1",
+      "object": "9d5bfb6b5e5df7afeb4ea8c309172ea3a5d0f19d"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.11.0-RC1",
+      "object": "666cb5759ac86c7c766c509a282c231d1b79d023"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.12.0-RC1",
+      "object": "a76348ebbc92ff4eacd1d594797f2a489968891a"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.12.0-RC2",
+      "object": "4133070035bb47b7eae0746a406a7efc8cb050a6"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.13.0-RC1",
+      "object": "96777e17b80f09151c0481abe7dee610df3a3059"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.14.0-RC1",
+      "object": "9d32427dd32a14c17c0be080c86ea1912f1add65"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.15.0-RC1",
+      "object": "e5ebe4aaadfc21adfaaf03e5e25ad8666df1bdcf"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.15.1-RC1",
+      "object": "8e6ecb1acfa80bdccd1d4db348dd8808152e6fc7"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.16.0-RC1",
+      "object": "a843ed0a2fbc3d1e8368a7ec3a908a1f40858fff"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.16.1-RC1",
+      "object": "3c47b3b95a9b7efe2eb77059fce84abf8c893b25"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.16.1-RC2",
+      "object": "ffb45966dad0a13d30269ce93ed9b4277d4c0d00"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.17.0-RC1",
+      "object": "2bdc7b45fba80f7655a6269a9123ed5bb4c1b7f6"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.18.0-RC1",
+      "object": "3e80b285284c6737f6a8931484842723de87962e"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.19.0-RC1",
+      "object": "5966e44df2a066accf155cfa7761c8c84b07b797"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.20.0-RC1",
+      "object": "7555ba8c4c1496a695fb1c4e8a4addf3e92cbbe6"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.21.0-RC1",
+      "object": "a9f281f9cae701849d991314dec508340f65dc23"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.22.0-RC1",
+      "object": "d5565528a79887c05c2b7f85d7bdf45b2b6f85c8"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.22.0-RC2",
+      "object": "900010315c6d7a2cfe38ca7acec50eb60192e134"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.5",
+      "object": "f40fa14735f77982b2ff7935f2af70ad9c3037be"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.5-RC1",
+      "object": "8e974a6f9a82d812088acea897776d9faa1775ec"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.5-RC2",
+      "object": "f79270d04319188381cec1c1486eda5a5d24fd30"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.5-RC3",
+      "object": "656f5e9fbbbbcbfff7458748742d813607f68c23"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.5-RC4",
+      "object": "10607d1002e4e9bf1efb9e80672e9d7635696e4f"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.6",
+      "object": "ae83891093bfe597e1c7f0eb9fe8f8e67ab7137c"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.6-RC1",
+      "object": "fabd0a40735c664d56f04915ea8d7efcdcff319b"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.6-RC2",
+      "object": "dbd097debffe1b8c91d232a2311c08ff3e70e7a1"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.6-RC3",
+      "object": "027aebfbfcebad7dfa8603201d4b0ec4859904e8"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.7-RC1",
+      "object": "f66a87027ac602cbb7383b86dd66c6587c679c01"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.8.0-RC1",
+      "object": "97548862f1a1702468e2bf9278bb535b94c80939"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.8.0-RC2",
+      "object": "c9dfb297e3dd5275764587a48a6aab12c86a60c7"
+    },
+    {
+      "ref": "refs/tags/commons-io-2.9.0-RC1",
+      "object": "256c6867aa65cd3c75b7dbc5f9c8086e5afdf5a7"
+    },
+    {
+      "ref": "refs/tags/rel/commons-io-2.10.0",
+      "object": "66e9eb2180e120127a828b74e152b3b755a7a53d"
+    },
+    {
+      "ref": "refs/tags/rel/commons-io-2.11.0",
+      "object": "0fb64945fdd4fc3680a6d50f8d652436d2900dd9"
+    },
+    {
+      "ref": "refs/tags/rel/commons-io-2.12.0",
+      "object": "d2807b50f8c21c5d105fa9aa8a53fe24eaff71c4"
+    },
+    {
+      "ref": "refs/tags/rel/commons-io-2.13.0",
+      "object": "a3f6edb6b8e3280941367a4bbb8575606efdbe64"
+    },
+    {
+      "ref": "refs/tags/rel/commons-io-2.14.0",
+      "object": "25c619fdab7a73c66bf5c44459c55bb0a56f5817"
+    },
+    {
+      "ref": "refs/tags/rel/commons-io-2.15.0",
+      "object": "15585ec4f9121ab84274f080d533111f552fcc22"
+    },
+    {
+      "ref": "refs/tags/rel/commons-io-2.15.1",
+      "object": "50e73d70dfcb9ea0b7dc60bc1fe379174b7efe31"
+    },
+    {
+      "ref": "refs/tags/rel/commons-io-2.16.0",
+      "object": "c5d9f1c67505ef9d670ddba94be02f8359ae36b3"
+    },
+    {
+      "ref": "refs/tags/rel/commons-io-2.16.1",
+      "object": "95cd415a1a27cd8af41c78d3a58f4ae3dcae58e5"
+    },
+    {
+      "ref": "refs/tags/rel/commons-io-2.17.0",
+      "object": "2bfe9fda5983c42c23124a00fa07549d6d4ea3f1"
+    },
+    {
+      "ref": "refs/tags/rel/commons-io-2.18.0",
+      "object": "89cefca78323b077a6cf6ef7e5cc82fe7d0cd095"
+    },
+    {
+      "ref": "refs/tags/rel/commons-io-2.19.0",
+      "object": "3606ae89515a1ad1d54f251d6667bba8c3663c44"
+    },
+    {
+      "ref": "refs/tags/rel/commons-io-2.20.0",
+      "object": "a8612c904282cc36b2e056a9b011ba6c624b1e19"
+    },
+    {
+      "ref": "refs/tags/rel/commons-io-2.21.0",
+      "object": "2786d1dd8869068388bc2858a33d3d1045080056"
+    },
+    {
+      "ref": "refs/tags/rel/commons-io-2.22.0",
+      "object": "6294f4ecaeae7e38fb372043795fc78b8c86b27f"
+    },
+    {
+      "ref": "refs/tags/rel/commons-io-2.7",
+      "object": "a3bb231d73946a2dce0d242ed45091ef47b8ad7e"
+    },
+    {
+      "ref": "refs/tags/rel/commons-io-2.8.0",
+      "object": "718c4fe88e0c51558b94e18c367d4e33429d4c7a"
+    },
+    {
+      "ref": "refs/tags/rel/commons-io-2.9.0",
+      "object": "2ed09aa3790bc051da7c8ec7362bfb70d9174268"
+    }
+  ],
+  "commons-net": [
+    {
+      "ref": "refs/heads/JDK_1_5_BRANCH",
+      "object": "6990b361d6f6121e5bae539eea3204c4cefa16ae"
+    },
+    {
+      "ref": "refs/heads/NET_1_1_1_FINAL",
+      "object": "b0a8828cbcbf100f09a16da7fd946967c5f43326"
+    },
+    {
+      "ref": "refs/heads/NET_1_4_1",
+      "object": "90cc702b1f617ea4a7b919d79d7b399ba34e66d3"
+    },
+    {
+      "ref": "refs/heads/NET_1_X",
+      "object": "e3014356aeb9018ca646ea0e566d6bfa67393455"
+    },
+    {
+      "ref": "refs/heads/NET_2_0",
+      "object": "f310f6ae6f2bec8239289fb6bcc1a9382929168c"
+    },
+    {
+      "ref": "refs/heads/NET_2_1_RC1",
+      "object": "d730fd23354da5e52e24212f41a02c535b82cfe7"
+    },
+    {
+      "ref": "refs/heads/NET_2_1_RC_2",
+      "object": "5031f5e131cb658e2d4ed265b09f1e90f6fc5317"
+    },
+    {
+      "ref": "refs/heads/NET_2_1_RC_5",
+      "object": "271546ed75696d9dfda501ad39904a8a88735c74"
+    },
+    {
+      "ref": "refs/heads/NET_2_1_RC_6",
+      "object": "179eb2e696316d6ae9f1a3f98735babb238634e6"
+    },
+    {
+      "ref": "refs/heads/NET_3_7",
+      "object": "5e5b43f747e06beed90c84cdc40b373b8110090b"
+    },
+    {
+      "ref": "refs/heads/NetComponents",
+      "object": "9268d856a227c80dddd9363c7b63958274c841ba"
+    },
+    {
+      "ref": "refs/heads/jartests",
+      "object": "530c43642046d5bb0da2e37c05b7ce159d66d7dc"
+    },
+    {
+      "ref": "refs/heads/master",
+      "object": "f07f79e4c03e305138e9fac19fc570aaa5b31d79"
+    },
+    {
+      "ref": "refs/heads/pr-395",
+      "object": "f1e913f012d4c66724df2f1c577d777cc6be7f78"
+    },
+    {
+      "ref": "refs/heads/release",
+      "object": "0e91da7aed848e5720ea418f5c5fee86d2c0c6ca"
+    },
+    {
+      "ref": "refs/tags/NET_1_0_0",
+      "object": "979fed54dae8836e3cd80cc30aa567b8bcf3e1e1"
+    },
+    {
+      "ref": "refs/tags/NET_1_1_0",
+      "object": "da014fd231acd0da7810712cd09ba4a057cfae0f"
+    },
+    {
+      "ref": "refs/tags/NET_1_1_0_rc1",
+      "object": "6ef4a2a2cb08344b1b877c746965b41e6e77a9ee"
+    },
+    {
+      "ref": "refs/tags/NET_1_1_1",
+      "object": "a8452089884f0f1792bfedb735cfe535bab706ae"
+    },
+    {
+      "ref": "refs/tags/NET_1_2_0",
+      "object": "4c792a72ece0f3a0c5fd0e5151541426541a33a6"
+    },
+    {
+      "ref": "refs/tags/NET_1_2_0_RC1",
+      "object": "e3f8465e21256f4fb5f43f688dac51dac735d8b2"
+    },
+    {
+      "ref": "refs/tags/NET_1_2_0_TEMP",
+      "object": "bdea00d12c1546b7684f5db76832b6da6020cf89"
+    },
+    {
+      "ref": "refs/tags/NET_1_2_1",
+      "object": "b97905ef2a1a34070b3a06a4111bee2d2231f22a"
+    },
+    {
+      "ref": "refs/tags/NET_1_2_2",
+      "object": "550e2f2399f494a4e24787dd7feb8d1c4b7ffec7"
+    },
+    {
+      "ref": "refs/tags/NET_1_3_0",
+      "object": "5364a877b753936b2f2b3c5be9b4912950f1488a"
+    },
+    {
+      "ref": "refs/tags/NET_1_4_0",
+      "object": "81c78ca34f788309d9da2d329040c43ed3e0f288"
+    },
+    {
+      "ref": "refs/tags/NET_1_5_0",
+      "object": "bea4b8461039c61a0a9b07e7a332c4acdf6fbcbd"
+    },
+    {
+      "ref": "refs/tags/NET_1_5_0_RC1",
+      "object": "08a793742bded44fa764854dd08d0b7de415b478"
+    },
+    {
+      "ref": "refs/tags/NET_1_5_0_RC2",
+      "object": "deec13256ac4827450305089dfbc726a958eb5d7"
+    },
+    {
+      "ref": "refs/tags/NET_1_5_0_RC3",
+      "object": "676431bcfa71e031c1bebdbcd26bfbb20de84067"
+    },
+    {
+      "ref": "refs/tags/NET_1_5_0_RC4",
+      "object": "6f5420291332bf79172009df6ccd96b83732cb0b"
+    },
+    {
+      "ref": "refs/tags/NET_2_0",
+      "object": "e7c56c94e92358e3b872fbe8682280ab9e4005da"
+    },
+    {
+      "ref": "refs/tags/NET_2_0_RC2",
+      "object": "b45369e953f7e2af894df65f2464e8130e3c3f64"
+    },
+    {
+      "ref": "refs/tags/NET_2_0_RC3",
+      "object": "7775f0f233218b001d030ba53b14644ef5be33c4"
+    },
+    {
+      "ref": "refs/tags/NET_2_0_RC_3",
+      "object": "7ef432058f32d213b0267da845a67cd8512fc68f"
+    },
+    {
+      "ref": "refs/tags/NET_2_0_RC_4",
+      "object": "6170ece4c5c832f612cf3819808bd77c2a7a951f"
+    },
+    {
+      "ref": "refs/tags/NET_2_0_RC_5",
+      "object": "9356cdcfd09c22c2199575affe45ce7d6a7541a8"
+    },
+    {
+      "ref": "refs/tags/NET_2_1_RC1",
+      "object": "a2a6b8d59ac2c2ba3635a89123b23ea0750f8924"
+    },
+    {
+      "ref": "refs/tags/NET_2_1_RC_2",
+      "object": "3230d1d9a2c43c779517716b5c5ccac49627063c"
+    },
+    {
+      "ref": "refs/tags/NET_2_1_RC_3",
+      "object": "2bdcb92f8464f34f32054860d65c0ae7370058ab"
+    },
+    {
+      "ref": "refs/tags/NET_2_1_RC_4",
+      "object": "c26b0cf4421e7c03eaef9c3d030fec6e0c00fd45"
+    },
+    {
+      "ref": "refs/tags/NET_2_1_RC_5",
+      "object": "1a443314769182c6b64ec7770253167aab1d5abc"
+    },
+    {
+      "ref": "refs/tags/NET_2_1_RC_6",
+      "object": "63892807fc09f9b31df12d0adaf3c47064ebdd7a"
+    },
+    {
+      "ref": "refs/tags/NET_2_1_r924745",
+      "object": "67df1fa0b767b23adbfe4af997c6589264fb4cc8"
+    },
+    {
+      "ref": "refs/tags/NET_2_2",
+      "object": "19cc0cb828ec1a407f4d21c15a7c5d9397e71c11"
+    },
+    {
+      "ref": "refs/tags/NET_2_2_RC1",
+      "object": "726b8b491abef6198e0a99106fc55fb4bb22090c"
+    },
+    {
+      "ref": "refs/tags/NET_2_2_RC2",
+      "object": "7e3b36dc1526d2b26daa168e036408bf5783de8c"
+    },
+    {
+      "ref": "refs/tags/NET_2_2_RC3",
+      "object": "1953e9c4873ee4cd33c6fa78348e99d8210d1818"
+    },
+    {
+      "ref": "refs/tags/NET_3_0",
+      "object": "bad315252f47bc407018f0475fe114b25f6f03f1"
+    },
+    {
+      "ref": "refs/tags/NET_3_0_1",
+      "object": "7b00234bce33ecf25167e529beabcc20da42353e"
+    },
+    {
+      "ref": "refs/tags/NET_3_0_1RC1",
+      "object": "2032df8744d984d6ceaf0c2d3fb7f7fc8d1610a0"
+    },
+    {
+      "ref": "refs/tags/NET_3_0_1RC2",
+      "object": "e566ab70f10fd37b666b3de21fc9c9f2b20d0713"
+    },
+    {
+      "ref": "refs/tags/NET_3_0_1RC3",
+      "object": "720beac1d3b3eb470883a175244bc6e5a5e4b62c"
+    },
+    {
+      "ref": "refs/tags/NET_3_0_RC1",
+      "object": "fba4a351d74732641051828b65cb15171e369ef9"
+    },
+    {
+      "ref": "refs/tags/NET_3_0_RC2",
+      "object": "c477fa382161a06d56d963906f4bc9047727d5d9"
+    },
+    {
+      "ref": "refs/tags/NET_3_0_RC3",
+      "object": "19cb99b3369b0a487fddfcec0e2f0ddfdfb08ba2"
+    },
+    {
+      "ref": "refs/tags/NET_3_0_RC4",
+      "object": "d2917eaf4b700bc63ccb53d90dff24d47c70def9"
+    },
+    {
+      "ref": "refs/tags/NET_3_0_RC5",
+      "object": "edca53f1e12d6d9f0992958d9cd93af418fda41e"
+    },
+    {
+      "ref": "refs/tags/NET_3_1",
+      "object": "04eab1014b412e5c3e8812d8d02b34b0fdafac85"
+    },
+    {
+      "ref": "refs/tags/NET_3_1_RC1",
+      "object": "65e88a1bac1f87887bdbdbedf0617375781b36d9"
+    },
+    {
+      "ref": "refs/tags/NET_3_1_RC2",
+      "object": "6eb442bca197f2802b1987d86cc5c6a6466af7f0"
+    },
+    {
+      "ref": "refs/tags/NET_3_2",
+      "object": "7f1ec21d19b1f6c7ee38754209e9101e0c873807"
+    },
+    {
+      "ref": "refs/tags/NET_3_2_RC1",
+      "object": "771ff767ce664ccc9df71647b508bae2ff59b293"
+    },
+    {
+      "ref": "refs/tags/NET_3_3",
+      "object": "3c4f91fc7cdd11a5881a04fa5a5a95d8ec853f1e"
+    },
+    {
+      "ref": "refs/tags/NET_3_3_RC1",
+      "object": "5c44253e043e25ef5815ecf3631fa081e00b2ccd"
+    },
+    {
+      "ref": "refs/tags/NET_3_4",
+      "object": "04fd225f2a19adda4dfd6199e3ca65cd6dceef9f"
+    },
+    {
+      "ref": "refs/tags/NET_3_4_RC1",
+      "object": "f0581eb7b2685739e4d6eb6d61dd122eaae8489e"
+    },
+    {
+      "ref": "refs/tags/NET_3_4_RC2",
+      "object": "1ba6b81e36308c8454236eed6675dab5589bc57d"
+    },
+    {
+      "ref": "refs/tags/NET_3_5",
+      "object": "f1e7c2c40c81b001fd4bc5a6244860fc463f03b6"
+    },
+    {
+      "ref": "refs/tags/NET_3_5_RC1",
+      "object": "5c23c1967a8dcae36adab01e5abebda866739aab"
+    },
+    {
+      "ref": "refs/tags/NET_3_5_RC2",
+      "object": "56283d0f2ce937768853105d87aa1d8a651c2f93"
+    },
+    {
+      "ref": "refs/tags/NET_3_5_RC3",
+      "object": "feaec372fcc1540418eb378dc5caa966302acca4"
+    },
+    {
+      "ref": "refs/tags/NET_3_6",
+      "object": "2c9b32abf0c0f5041d328a6034e30650b493eb4d"
+    },
+    {
+      "ref": "refs/tags/NET_3_6_RC1",
+      "object": "a616c784e42335962238981347a50d65e5582948"
+    },
+    {
+      "ref": "refs/tags/NET_3_7",
+      "object": "66ec5a42ae67120ae60928a7a2dece937e3079f4"
+    },
+    {
+      "ref": "refs/tags/NET_3_7_RC2",
+      "object": "51617fc26fd64eb36a4904ba7c6f2a43a299763c"
+    },
+    {
+      "ref": "refs/tags/commons-net-2.1",
+      "object": "d2af45c169491572577a64e8584e75dbb2d79a5c"
+    },
+    {
+      "ref": "refs/tags/commons-net-2.1-rc4",
+      "object": "c6cccaf48a539b1d8a344f0c8bb755871b2b60ce"
+    },
+    {
+      "ref": "refs/tags/commons-net-2.2RC1",
+      "object": "8e565d0ca0277dd3cfdfe95efcbecdee10a0c146"
+    },
+    {
+      "ref": "refs/tags/commons-net-3.0-RC1",
+      "object": "b08048905b8ac6450bd3402b079e1c249faa5ae0"
+    },
+    {
+      "ref": "refs/tags/commons-net-3.10.0-RC1",
+      "object": "c2e2afa50e5b41fcbf4eb59a8b78874f3ce4415b"
+    },
+    {
+      "ref": "refs/tags/commons-net-3.11.0-RC1",
+      "object": "66e7ba68338b39166c43be8c212490c4a720215c"
+    },
+    {
+      "ref": "refs/tags/commons-net-3.11.1-RC1",
+      "object": "568dc72a2fa3f426c9a73101ca6534b2d89d5487"
+    },
+    {
+      "ref": "refs/tags/commons-net-3.12.0-RC1",
+      "object": "9029dbb37d3e4702346130116c6e08af8b6599a4"
+    },
+    {
+      "ref": "refs/tags/commons-net-3.13.0-RC1",
+      "object": "be0d65082e60c10cb34e1da707b08ca81cbd0a59"
+    },
+    {
+      "ref": "refs/tags/commons-net-3.7.1-RC1",
+      "object": "8d1b3e521bc6b676e9b8aa46109023c49b1904f9"
+    },
+    {
+      "ref": "refs/tags/commons-net-3.7.1-RC2",
+      "object": "d9b549d10047b36f7fea6931e99f1bfd6230bb84"
+    },
+    {
+      "ref": "refs/tags/commons-net-3.7.2-RC1",
+      "object": "cb1800be307dd8f86b5661085eddc6f594ade85c"
+    },
+    {
+      "ref": "refs/tags/commons-net-3.8.0-RC1",
+      "object": "759de03698b0464ddca207aa72d9cf5c4d175064"
+    },
+    {
+      "ref": "refs/tags/commons-net-3.9.0-RC1",
+      "object": "05443ae74c057f8f981157afcff06cd0622305e7"
+    },
+    {
+      "ref": "refs/tags/rel/commons-net-3.10.0",
+      "object": "9f86ca879936e3672f212b8e6d2af3451ba06caa"
+    },
+    {
+      "ref": "refs/tags/rel/commons-net-3.11.0",
+      "object": "5f1954cad7616f334a1c7d6c1c438ce5307eaa7d"
+    },
+    {
+      "ref": "refs/tags/rel/commons-net-3.11.1",
+      "object": "ebe13c5d5fe5e2f316e87e2145db6ae02cc290f2"
+    },
+    {
+      "ref": "refs/tags/rel/commons-net-3.12.0",
+      "object": "20d14b6c2c7ca623ec5f7879c19487bd571f567e"
+    },
+    {
+      "ref": "refs/tags/rel/commons-net-3.13.0",
+      "object": "7883f350227caac129abf7e2da5003a3280d6cd7"
+    },
+    {
+      "ref": "refs/tags/rel/commons-net-3.7.1",
+      "object": "fc99f39df21754b5809429441f00e86db710fbef"
+    },
+    {
+      "ref": "refs/tags/rel/commons-net-3.7.2",
+      "object": "a1b26c3fc993ae8df21f26d20de8d087022a7152"
+    },
+    {
+      "ref": "refs/tags/rel/commons-net-3.8.0",
+      "object": "a1ad3c6b7359773a3074bab3f59a723cb09edf45"
+    },
+    {
+      "ref": "refs/tags/rel/commons-net-3.9.0",
+      "object": "52acbfef6e66953f04890f55ed124c3c459d8834"
+    },
+    {
+      "ref": "refs/tags/v1-3-8",
+      "object": "70992874fb71a4712c159dc92c40d1ab1442392a"
+    }
+  ],
+  "commons-cli": [
+    {
+      "ref": "refs/heads/avalon-implementation",
+      "object": "6299268b33b8c038aa115e037ed459a1e17d5a60"
+    },
+    {
+      "ref": "refs/heads/cli-1.x",
+      "object": "7e0f02dc37a77aab83bf0368e8592c18cdde23d2"
+    },
+    {
+      "ref": "refs/heads/master",
+      "object": "ef1162e8ff788607cb23cb907824f9ec6f45c98c"
+    },
+    {
+      "ref": "refs/heads/release",
+      "object": "b06458dfaa2c93cd2f455a5efe08430aa3eb3fb6"
+    },
+    {
+      "ref": "refs/tags/CLI_1_0",
+      "object": "36568409b2e2ee12d6841f8a4742a032d23b4511"
+    },
+    {
+      "ref": "refs/tags/CLI_1_0_BETA_1",
+      "object": "593ce2b23cb952ff74a2b61e77c4528bd17a5f15"
+    },
+    {
+      "ref": "refs/tags/cli-1.1",
+      "object": "fd1d0fb45f85e9211c99a0217821d719bc646be8"
+    },
+    {
+      "ref": "refs/tags/cli-1.1-RC1",
+      "object": "12975848b835864df80cb1d7eaa5e6d5971506e1"
+    },
+    {
+      "ref": "refs/tags/cli-1.1-RC2",
+      "object": "436b9205a3e3f868234569c3904c9b686306a212"
+    },
+    {
+      "ref": "refs/tags/cli-1.1-RC3",
+      "object": "2cf17e2bcd4eafdbf2d38d888d3d679d64126e0e"
+    },
+    {
+      "ref": "refs/tags/cli-1.2",
+      "object": "bc8f0ef356a1bbae518b636301739e05cb16292c"
+    },
+    {
+      "ref": "refs/tags/cli-1.2-RC1",
+      "object": "af46c25e3ae2124c8ffbe5fa39b2de64534ac4fd"
+    },
+    {
+      "ref": "refs/tags/cli-1.2-RC2",
+      "object": "3d0d9fd2f2540f5da084d9aad9ea243450b30837"
+    },
+    {
+      "ref": "refs/tags/cli-1.2-RC3",
+      "object": "24060dbf11ae03479ab8419e5c60086dbbf51e0d"
+    },
+    {
+      "ref": "refs/tags/cli-1.2-RC4",
+      "object": "b4629fd11ca39c33bf5d1e87c80c862a3235ff8f"
+    },
+    {
+      "ref": "refs/tags/cli-1.2-RC5",
+      "object": "7bf7f33c7e2fdcbc7928629624b4de9c87841efd"
+    },
+    {
+      "ref": "refs/tags/cli-1.2-RC6",
+      "object": "31d1c188b70cb13337163a5ff2668ac8e55bc2b9"
+    },
+    {
+      "ref": "refs/tags/cli-1.2-RC7",
+      "object": "855a8e16ffde152a4d8b60895d987a11ae29d1ac"
+    },
+    {
+      "ref": "refs/tags/cli-1.3",
+      "object": "f5e474443f29dabff7a85a86892e02b1acce7877"
+    },
+    {
+      "ref": "refs/tags/cli-1.3-RC1",
+      "object": "da4beb177f922a474321c7682dfd9be8eb36c23b"
+    },
+    {
+      "ref": "refs/tags/cli-1.3.1",
+      "object": "c583fcc77b8b5079c26a3a7ae464dfa911ace4df"
+    },
+    {
+      "ref": "refs/tags/cli-1.3.1-RC1",
+      "object": "1f2dbaa2848ceb630514f9ccf02eb5b4e78011f9"
+    },
+    {
+      "ref": "refs/tags/cli-1.4",
+      "object": "c014c54435e53b1b526c0db602f3879a8d6c5daa"
+    },
+    {
+      "ref": "refs/tags/cli-1.4-RC1",
+      "object": "8a745bcdcce33738389a94bc1458e3362c378ead"
+    },
+    {
+      "ref": "refs/tags/commons-cli-1.10.0-RC1",
+      "object": "e51c5d870d49d4b456fbcfdeb75949964ffbf6db"
+    },
+    {
+      "ref": "refs/tags/commons-cli-1.11.0-RC1",
+      "object": "79cfce2f41919092343d4da53fea868ecc92ee84"
+    },
+    {
+      "ref": "refs/tags/commons-cli-1.5.0",
+      "object": "816f29030575155e6e1d81379a1fce9f7e487187"
+    },
+    {
+      "ref": "refs/tags/commons-cli-1.5.0-RC1",
+      "object": "9686f82a4297824b7800b1740fe82cc13e7930f1"
+    },
+    {
+      "ref": "refs/tags/commons-cli-1.6.0-RC1",
+      "object": "47e00d481404ae9d9c6787da5af9842c9fa34a2c"
+    },
+    {
+      "ref": "refs/tags/commons-cli-1.7.0-RC1",
+      "object": "1a402bd09c075a15bd8825deb7a18d48b9a861f3"
+    },
+    {
+      "ref": "refs/tags/commons-cli-1.8.0-RC1",
+      "object": "0a29e651af30b502ec04377a029837fac53aacb8"
+    },
+    {
+      "ref": "refs/tags/commons-cli-1.8.0-RC2",
+      "object": "e5a07489627c4954afb339b117c49b9cac8bea16"
+    },
+    {
+      "ref": "refs/tags/commons-cli-1.9.0-RC1",
+      "object": "cba195c1fe78c209f361797ad2e7a5f897400b9e"
+    },
+    {
+      "ref": "refs/tags/rel/commons-cli-1.10.0",
+      "object": "1111d31b373dcaf9acb9ac6e86b9a5f5e36d8663"
+    },
+    {
+      "ref": "refs/tags/rel/commons-cli-1.11.0",
+      "object": "03ab07a025755dcf37c303e8ce750e520ae8b873"
+    },
+    {
+      "ref": "refs/tags/rel/commons-cli-1.6.0",
+      "object": "976cc31329b3f86d17dd9c904b374528681ba9a0"
+    },
+    {
+      "ref": "refs/tags/rel/commons-cli-1.7.0",
+      "object": "4c85f63010410c883ff8167f7ed9dde20641855e"
+    },
+    {
+      "ref": "refs/tags/rel/commons-cli-1.8.0",
+      "object": "715d20d545b6ec0356417c69ebeeb1ef16be51a6"
+    },
+    {
+      "ref": "refs/tags/rel/commons-cli-1.9.0",
+      "object": "be78abd93d5f4ad7e82acdcc13ccc7243aae5806"
+    }
+  ],
+  "commons-jexl": [
+    {
+      "ref": "refs/heads/1.x",
+      "object": "12467ab237f1be50d3044d8e6346a75d7112dfe8"
+    },
+    {
+      "ref": "refs/heads/2.0",
+      "object": "66f5e64e3f70b7b3d0cf76207163ee7d82a76957"
+    },
+    {
+      "ref": "refs/heads/2.0-API-COMPAT",
+      "object": "bd56bc9b5e302a2add49559e5bd17d029e5d4e8e"
+    },
+    {
+      "ref": "refs/heads/COMMONS_JEXL_2_0",
+      "object": "ea04976919cef75954dfcfae9404827d0d395cf3"
+    },
+    {
+      "ref": "refs/heads/COMMONS_JEXL_2_0_1_TEST",
+      "object": "0949fc3a8e6c07d1a69f936c659a23986e0747f7"
+    },
+    {
+      "ref": "refs/heads/JEXL-445",
+      "object": "fd050e1dbebb68bc8a1c8ab841e95a2621764520"
+    },
+    {
+      "ref": "refs/heads/JEXL-448",
+      "object": "348f6dc1f45fdc69f1e8b8ce4f93723ab4e5dd6c"
+    },
+    {
+      "ref": "refs/heads/dependabot/maven/com.helger.maven-ph-javacc-maven-plugin-5.0.3",
+      "object": "24c9f40fa8073e07b6e5d47f6f608d50fe218450"
+    },
+    {
+      "ref": "refs/heads/master",
+      "object": "afcf2b2368414375558f943ac1225b9faa545095"
+    },
+    {
+      "ref": "refs/heads/release",
+      "object": "282b525d6bf5cdf3bbf642dab20b9dc185a186b9"
+    },
+    {
+      "ref": "refs/heads/trunk",
+      "object": "29ca0884ad59de32076607bd97d1858ab1a484e6"
+    },
+    {
+      "ref": "refs/tags/1.0",
+      "object": "8fdbc9b010e7f79a7d011803a0fb37a35c4c5803"
+    },
+    {
+      "ref": "refs/tags/1.0-RC1",
+      "object": "91e66ad72235842f41eb98b307788c5015b95200"
+    },
+    {
+      "ref": "refs/tags/1.1",
+      "object": "c8af6a07df91d2a6d6d22adebf7c52ab02d2b74e"
+    },
+    {
+      "ref": "refs/tags/1.1-RC1",
+      "object": "ffe11c78b22a499d8f539a6887a13d21fdd911a1"
+    },
+    {
+      "ref": "refs/tags/2.0",
+      "object": "0003349d47ee039e4600f75f0b7c893aa63e481e"
+    },
+    {
+      "ref": "refs/tags/2.0-RC1",
+      "object": "2ee5ca352f10fc65db93c097bd947df7a0eb5699"
+    },
+    {
+      "ref": "refs/tags/2.0-RC2",
+      "object": "d416bce93822b2bcfeecb89c01ee463ec512b7c7"
+    },
+    {
+      "ref": "refs/tags/2.0-RC3",
+      "object": "4aed149378ac15f0d91b236f2c6ac97fe3b98b47"
+    },
+    {
+      "ref": "refs/tags/2.0-RC4",
+      "object": "42fa3a9bef6cd435681e3a71e92ce46781425015"
+    },
+    {
+      "ref": "refs/tags/2.0-RC5",
+      "object": "81ed73976f8067b1833e8768316e97a30ce4923a"
+    },
+    {
+      "ref": "refs/tags/2.0-RC6",
+      "object": "0003349d47ee039e4600f75f0b7c893aa63e481e"
+    },
+    {
+      "ref": "refs/tags/2.0.1",
+      "object": "55f935e0e025d9a3eb64266497b4b078627cad1c"
+    },
+    {
+      "ref": "refs/tags/2.0.1-RC1",
+      "object": "4ce4f4d3b072c5e9f5461af76efff6f71f0b5b7f"
+    },
+    {
+      "ref": "refs/tags/2.0.1-RC2",
+      "object": "594ab5e0eb591191ea5242dc6a1dc6f204eb971c"
+    },
+    {
+      "ref": "refs/tags/2.0.1-RC3",
+      "object": "55f935e0e025d9a3eb64266497b4b078627cad1c"
+    },
+    {
+      "ref": "refs/tags/2.1",
+      "object": "19760100ab965878932d3e7fe326f9eb404a7649"
+    },
+    {
+      "ref": "refs/tags/2.1-RC1",
+      "object": "761473d77b4d0b04ddfeb79a9289c204ad59b726"
+    },
+    {
+      "ref": "refs/tags/2.1-RC2",
+      "object": "4068366a9fffba04cbb66a4305abab0f6bb9be73"
+    },
+    {
+      "ref": "refs/tags/2.1-RC3",
+      "object": "19760100ab965878932d3e7fe326f9eb404a7649"
+    },
+    {
+      "ref": "refs/tags/2.1.1",
+      "object": "7e1147f199f372de15bf897403337414ffee3337"
+    },
+    {
+      "ref": "refs/tags/2.1.1-RC1",
+      "object": "7e1147f199f372de15bf897403337414ffee3337"
+    },
+    {
+      "ref": "refs/tags/3.0",
+      "object": "e350dd5af0b11370bd9877dc2d35feebfd496921"
+    },
+    {
+      "ref": "refs/tags/3.0-RC1",
+      "object": "27d5803c2df8d860cd236135b13fd0d7c8c90b72"
+    },
+    {
+      "ref": "refs/tags/3.0-RC2",
+      "object": "e350dd5af0b11370bd9877dc2d35feebfd496921"
+    },
+    {
+      "ref": "refs/tags/3.1",
+      "object": "d5d93b5b06e17465f50f738385afe45ff32dbce0"
+    },
+    {
+      "ref": "refs/tags/3.1-RC1",
+      "object": "d5d93b5b06e17465f50f738385afe45ff32dbce0"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL-1_0",
+      "object": "eb3f4cb928b54b0f94f7c6db829c46e47aa2d49e"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL-1_0-RC1",
+      "object": "384d1c453c6177c9df2013ee743331e39dfd2697"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL-1_1",
+      "object": "0a9447f4f751071f2ccf0b182d1d4c247f7da024"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL-1_1-RC1",
+      "object": "defd49d03461080b7f5f155e62ad48d67442cf33"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL_2_0",
+      "object": "a27f6bcdc0706c46a2103d1cb684d01a40a92457"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL_2_0-RC4",
+      "object": "6289856d287b8cde38dc7439d58a43f54be937b2"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL_2_0-RC5",
+      "object": "f0c3d5978574c43caffbce39b99c844df7a3ebcb"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL_2_0-RC6",
+      "object": "c42a048ab2dcf4713a230338ddbd253e5173972d"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL_2_0_1",
+      "object": "1124162be20c973042c1fb732b2c4ed35475a9ec"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL_2_0_1-RC1",
+      "object": "50b2fe744cb9459dbe2af95d3e83531040580e32"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL_2_0_1-RC2",
+      "object": "96be3b026a168ed5e05983d578efbb4da1ff723a"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL_2_0_1-RC3",
+      "object": "9a49f09f2c72ee6c4d7882df47947e579e5a6485"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL_2_0_RC1",
+      "object": "2a2865834928ae72bb708ba4bc11e80ad08f95af"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL_2_0_RC2",
+      "object": "271011f2c598ba5bf3b2875c2b1c9bddb4dd40e8"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL_2_0_RC3",
+      "object": "3626f7cd0d552180b8f82d738a3a4723351c8bf6"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL_2_1",
+      "object": "703016df6eafac380cbf8b9a992f4ab156d0771b"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL_2_1-RC2",
+      "object": "0153390160354e09a7708c89e8f3ab8092c7d933"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL_2_1-RC3",
+      "object": "80c1e8e92d3c05e2ad60d5b5138132509fbcbedd"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL_2_1_1",
+      "object": "7978f295f830746359e3b4a876eaa21f1885dd7a"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL_2_1_1-RC1",
+      "object": "8fb3131e3455bcb6a48f00bc63fa4662f8b32214"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL_2_1_RC1",
+      "object": "ba93ae4b8f3818743ffca92dbe6d48f1b6450ef4"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL_3_0",
+      "object": "8cf02766e917720255d4179b3e53ab62e6a36355"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL_3_0-RC1",
+      "object": "b5fe3b66636762c599c5330c94b0e128fb34986c"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL_3_0-RC2",
+      "object": "7912bb914491559f79478fde994871b8b6f98d62"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL_3_1",
+      "object": "5dc58b4e2f6ffaea1d0410fe6d88e1871b6fd779"
+    },
+    {
+      "ref": "refs/tags/COMMONS_JEXL_3_1-RC1",
+      "object": "7c23b2185f7083948884a8f3cfe2e9bf915fab1c"
+    },
+    {
+      "ref": "refs/tags/commons-jexl-2.1",
+      "object": "1592cad40baa1f3ad49f974216f42b2ee45c27db"
+    },
+    {
+      "ref": "refs/tags/commons-jexl-3.2-rc1",
+      "object": "b1d4e68afb21f0e4ccfe24f900a4ed3a2eaee85f"
+    },
+    {
+      "ref": "refs/tags/commons-jexl-3.2.1-rc1",
+      "object": "4bd760d83e67cffbe8a397ff9609246a1b9af848"
+    },
+    {
+      "ref": "refs/tags/commons-jexl-3.3-RC1",
+      "object": "67bd92290a90051f6c14c11049bc3f5f53b67023"
+    },
+    {
+      "ref": "refs/tags/commons-jexl-3.3-RC2",
+      "object": "5246eb89985e94f3533f196630c0963503d58d07"
+    },
+    {
+      "ref": "refs/tags/commons-jexl-3.4.0-RC1",
+      "object": "ff3af968f4cb7698814dc269c3dcc2cccaad039d"
+    },
+    {
+      "ref": "refs/tags/commons-jexl-3.5.0-RC1",
+      "object": "834ed70d1105a8dbd09316eb26e3b1e5439afd1e"
+    },
+    {
+      "ref": "refs/tags/commons-jexl-3.5.0-RC2",
+      "object": "b7757aa894bc5c41a23920f843960c8e8bcb8bdc"
+    },
+    {
+      "ref": "refs/tags/commons-jexl-3.6.0-RC1",
+      "object": "5dacb11d35d870de2fc0f4fd5d3cb5f3d61aaa51"
+    },
+    {
+      "ref": "refs/tags/commons-jexl-3.6.0-RC2",
+      "object": "c07faf20f948d101b6896b698a4e50c1d0b9299d"
+    },
+    {
+      "ref": "refs/tags/commons-jexl-3.6.1-RC1",
+      "object": "8070d762112431c7530decfce3b42cdaa040d8a5"
+    },
+    {
+      "ref": "refs/tags/commons-jexl-3.6.2-RC1",
+      "object": "f6829d1c115962d8c1d2c30803ad3b7d1ec984e5"
+    },
+    {
+      "ref": "refs/tags/commons-jexl-3.6.3-RC1",
+      "object": "e707e888b51bc0219305a28a21d608b324a19cb4"
+    },
+    {
+      "ref": "refs/tags/commons-jexl-3.6.3-RC2",
+      "object": "7427c46c71241bc806f6198ed53ae372727b5ca6"
+    },
+    {
+      "ref": "refs/tags/commons-jexl-3.6.4-RC1",
+      "object": "9ab11576a34285aa7904473491a5c0137704f417"
+    },
+    {
+      "ref": "refs/tags/commons-jexl-3.7.0-RC1",
+      "object": "933b221bf96a5efbd793d615a1113f66b4d8982b"
+    },
+    {
+      "ref": "refs/tags/commons-jexl-3.7.1-RC1",
+      "object": "8685c377b9184891e81f88a1f6e5afdde8fe33a8"
+    },
+    {
+      "ref": "refs/tags/commons-jexl3-3.2",
+      "object": "842cd7410c41c509adfc562cb4b0bb5af04c5e82"
+    },
+    {
+      "ref": "refs/tags/commons-jexl3-3.3-rc1",
+      "object": "88be295b64697541191e718b4745ace221f7280c"
+    },
+    {
+      "ref": "refs/tags/rel/commons-jexl-3.2",
+      "object": "d84998a48055c61b4782fa653bccce35e0ed60b9"
+    },
+    {
+      "ref": "refs/tags/rel/commons-jexl-3.2.1",
+      "object": "f76f21f6476444b8be332591a3c3c87156438e15"
+    },
+    {
+      "ref": "refs/tags/rel/commons-jexl-3.3",
+      "object": "9285aeb2313bcb145873bf1adea0007583ed9cb2"
+    },
+    {
+      "ref": "refs/tags/rel/commons-jexl-3.4.0",
+      "object": "e35f1b6db5db17f3a3bc6318e8bd8d63f1524467"
+    },
+    {
+      "ref": "refs/tags/rel/commons-jexl-3.5.0",
+      "object": "36be90df11b607f1ed495645bc1ed627986590dd"
+    },
+    {
+      "ref": "refs/tags/rel/commons-jexl-3.6.0",
+      "object": "d4231f7efac129b77d5137698a541b1ece4d68d9"
+    },
+    {
+      "ref": "refs/tags/rel/commons-jexl-3.6.1",
+      "object": "d394a23b20712baa29ea3bfea26ac5ba94837c56"
+    },
+    {
+      "ref": "refs/tags/rel/commons-jexl-3.6.2",
+      "object": "c050e0f19248d868ae727066dbbaf523c6a08519"
+    },
+    {
+      "ref": "refs/tags/rel/commons-jexl-3.6.3",
+      "object": "54266ca4f2e3a0764815f41336222c78c9a0f605"
+    },
+    {
+      "ref": "refs/tags/rel/commons-jexl-3.6.4",
+      "object": "13d0944745506f21b997a367d3d9fb0dc2458023"
+    },
+    {
+      "ref": "refs/tags/rel/commons-jexl-3.7.0",
+      "object": "bfc3755f0b489e401f2df8bc8ff0881ffcde0cac"
+    },
+    {
+      "ref": "refs/tags/rel/commons-jexl-3.7.1",
+      "object": "da591398d64298e3b4830bd6cc069ae12307e949"
+    },
+    {
+      "ref": "refs/tags/test",
+      "object": "06faa80c77a7779cdecf50c92f8a8880b0cc499a"
+    },
+    {
+      "ref": "refs/tags/test-ignore",
+      "object": "8d5d40ee5a0281396f0e3ba10c89c3b0f832a84c"
+    },
+    {
+      "ref": "refs/tags/v4.0-snapshot.1",
+      "object": "2d0d32ef409669a21d94a05f02eedd0e2f82f7cf"
+    },
+    {
+      "ref": "refs/tags/v4.0-snapshot.2",
+      "object": "348f0764d29ecb508e79ebef1db576ca10cc2f05"
+    },
+    {
+      "ref": "refs/tags/v4.0-snapshot.3",
+      "object": "b7f2a8e3bcaef038b9fb91cbb36344268df3bca2"
+    },
+    {
+      "ref": "refs/tags/v4.0-snapshot.4",
+      "object": "5e056a10697a1461f0f30c63d17319d53ba9a6c2"
+    }
+  ],
+  "commons-collections": [
+    {
+      "ref": "refs/heads/COLLECTIONS_2_1_BRANCH",
+      "object": "79f14a89074b032f9d2d3b4b454de2bd7e79d9a2"
+    },
+    {
+      "ref": "refs/heads/COLLECTIONS_3_2_BRANCH",
+      "object": "a0721ed91ba36cbd32bc457c57062b8f1d6f1754"
+    },
+    {
+      "ref": "refs/heads/COLLECTIONS_3_2_X",
+      "object": "7f0185bd3d44b9e1b2439d6685a418e7a91cac7a"
+    },
+    {
+      "ref": "refs/heads/collections",
+      "object": "374524907c64477d889b9c549dd5c27b7438f09f"
+    },
+    {
+      "ref": "refs/heads/collections_1_x_branch",
+      "object": "88d84e95ecdb1188a9fe07ca9be8562a7a69e1f5"
+    },
+    {
+      "ref": "refs/heads/collections_jdk5_branch",
+      "object": "76d7c4078f31674bf646100ba75e2d17d86b0c15"
+    },
+    {
+      "ref": "refs/heads/japicmp_false_positive",
+      "object": "54acc7a5d7151918f3dc1bfa1dd5f7dda3752342"
+    },
+    {
+      "ref": "refs/heads/master",
+      "object": "b3c34b230c79c485c37bfa491bb2239286194bad"
+    },
+    {
+      "ref": "refs/heads/release",
+      "object": "9d2d9d9fccadb8bb0405f9949e178f4f4cbcaa29"
+    },
+    {
+      "ref": "refs/tags/collections-0-01",
+      "object": "b1f52fdce4b9415f5c227d8d749829a1ecb7fd59"
+    },
+    {
+      "ref": "refs/tags/collections-0-02",
+      "object": "9df93a371eee00198876a0187a4914379aa0a871"
+    },
+    {
+      "ref": "refs/tags/collections-1.0",
+      "object": "81888c3aa0a8f4efb674cca1e3aad35b97626389"
+    },
+    {
+      "ref": "refs/tags/collections-2.0",
+      "object": "79336f861740455dea431704e678b233254eec60"
+    },
+    {
+      "ref": "refs/tags/collections-2.1",
+      "object": "269c2bf26528a7907223ce802dc94c25b3c8f3a2"
+    },
+    {
+      "ref": "refs/tags/collections-2.1-RC1",
+      "object": "4a313e733d1ca45d38a60df30d10f5bfa02760b4"
+    },
+    {
+      "ref": "refs/tags/collections-2.1-RC2",
+      "object": "9ce9f24d195fbc85ff5798bd9c293561c56d8b13"
+    },
+    {
+      "ref": "refs/tags/collections-2.1.1",
+      "object": "1887effee52f82da5e26041208c7ac71ebc7f0ad"
+    },
+    {
+      "ref": "refs/tags/collections-3.0",
+      "object": "8144372fe7d43ee11eccc3d5f7e961a1b968bde0"
+    },
+    {
+      "ref": "refs/tags/collections-3.0-RC1",
+      "object": "f75dffbd7deb4a604d7bfd5266c7929ea48e2e72"
+    },
+    {
+      "ref": "refs/tags/collections-3.1",
+      "object": "6dbd8f69b88a3efb439ca28f6aff64be16ade0cc"
+    },
+    {
+      "ref": "refs/tags/collections-3.2",
+      "object": "cf57cc23e48d029e8c528f4a3a7edc820c82a90c"
+    },
+    {
+      "ref": "refs/tags/collections-3.2.1",
+      "object": "48943ed4f950e1b10518c91630247526b835d90d"
+    },
+    {
+      "ref": "refs/tags/collections-3.2.1-RC1",
+      "object": "29d76eacd8d01d3a43b031f5481658c09c97662e"
+    },
+    {
+      "ref": "refs/tags/collections-3.2.2",
+      "object": "092ff458fa2bdbe2a21b44d0676a152d79df969e"
+    },
+    {
+      "ref": "refs/tags/collections-3.2.2-RC1",
+      "object": "d148a684121bd0f0152c4cd9c8f276ce1e2fff05"
+    },
+    {
+      "ref": "refs/tags/collections-3.2.2-RC2",
+      "object": "b5da485e7a9b66dfbf1e5e67b73bc4e9fbe2364e"
+    },
+    {
+      "ref": "refs/tags/collections-3.2.2-RC3",
+      "object": "b4cc65878ff4cb89c2af5a56a63dbc3a97da21d1"
+    },
+    {
+      "ref": "refs/tags/collections-3.3",
+      "object": "ccb67dc1334a1affb9f0289ac7775e3e9836bb28"
+    },
+    {
+      "ref": "refs/tags/collections-3.3-RC1",
+      "object": "d9cf2b61772423c2c49877af06d5cf9706b22b2f"
+    },
+    {
+      "ref": "refs/tags/collections-4.0",
+      "object": "94d3b7aac6b8dd6c653f23ad787208563d5662e3"
+    },
+    {
+      "ref": "refs/tags/collections-4.0-RC1",
+      "object": "5e00ac2e3c38d382051d094a24893cecfa3ce33d"
+    },
+    {
+      "ref": "refs/tags/collections-4.0-RC2",
+      "object": "75b1b3ce29f3c0fdd226618a56e769e7b7b29147"
+    },
+    {
+      "ref": "refs/tags/collections-4.0-RC3",
+      "object": "702128533ff6643f72bd5813fa6b0593fa9ef81a"
+    },
+    {
+      "ref": "refs/tags/collections-4.0-RC4",
+      "object": "1f56e35b5669be67a6dddf82a8ede9286759d49e"
+    },
+    {
+      "ref": "refs/tags/collections-4.0-RC5",
+      "object": "51a3b2058562360cee283401e73538d3736ae410"
+    },
+    {
+      "ref": "refs/tags/collections-4.0-alpha1",
+      "object": "3c94be622a3d6076bc8b5dc266471c0cd78db876"
+    },
+    {
+      "ref": "refs/tags/collections-4.0-alpha1-RC1",
+      "object": "480a25e403ec789e4be916222a07127135fcdabe"
+    },
+    {
+      "ref": "refs/tags/collections-4.0-alpha1-RC2",
+      "object": "00563be2b4d01817078110db57cd755c8088ddd8"
+    },
+    {
+      "ref": "refs/tags/collections-4.1",
+      "object": "a3a5ada54e175176091cfae45d9a7e73a903afe6"
+    },
+    {
+      "ref": "refs/tags/collections-4.1-RC1",
+      "object": "2b6adc2579ae9418cd40e6732d67cb2dc54cfe0c"
+    },
+    {
+      "ref": "refs/tags/collections-4.1-RC2",
+      "object": "73d0a9adcd3aca606a0b4af386103dfead174752"
+    },
+    {
+      "ref": "refs/tags/collections-4.3",
+      "object": "ffe3022cb79523528bd3686e46f3e0cd9af87046"
+    },
+    {
+      "ref": "refs/tags/collections-4.3-RC1",
+      "object": "7607477cfa272eac4dc94233689ebba671d2157b"
+    },
+    {
+      "ref": "refs/tags/collections-4.3-RC2",
+      "object": "da36bf3b6c457120517115239d390ca6f7f13695"
+    },
+    {
+      "ref": "refs/tags/collections-snapshot-20040102",
+      "object": "a512e863e373b4cbd43cfdee6e97e4906cf1b420"
+    },
+    {
+      "ref": "refs/tags/commons-collections-4.2",
+      "object": "92d14e83490c801b84ca47709c7454db571b2ed4"
+    },
+    {
+      "ref": "refs/tags/commons-collections-4.2-RC1",
+      "object": "5f7691412c1a1dc8baeed9b6321739d76674ca61"
+    },
+    {
+      "ref": "refs/tags/commons-collections-4.4-RC1",
+      "object": "2e659d362a510367446b8ac021625537952d424e"
+    },
+    {
+      "ref": "refs/tags/commons-collections-4.5.0-M1-RC1",
+      "object": "42ac35f01323129fa13e98042312304713b6d278"
+    },
+    {
+      "ref": "refs/tags/commons-collections-4.5.0-M2-RC1",
+      "object": "59f6bd6efc04eda0d240b9839178a2fae501deca"
+    },
+    {
+      "ref": "refs/tags/commons-collections-4.5.0-M3-RC1",
+      "object": "d51255b64b143f5eb8a3718d1f12d4ee8f7d59ff"
+    },
+    {
+      "ref": "refs/tags/commons-collections-4.5.0-RC1",
+      "object": "fd2304c8e6bfbb3b09f5adfba088dea13b21fdf1"
+    },
+    {
+      "ref": "refs/tags/commons-collections-4.6.0-RC1",
+      "object": "6a04012e335baa308e58bdd03d1f75f0a0a46773"
+    },
+    {
+      "ref": "refs/tags/commons-commons-collections-4.4",
+      "object": "5c0dda10783cdd4f0f3ce4f560a1aaa3a4dc2d9c"
+    },
+    {
+      "ref": "refs/tags/jwsdp_10_ea2_01",
+      "object": "8231443b4c2fbcdbe6ac40fca822b0a7142eb57e"
+    },
+    {
+      "ref": "refs/tags/post-apache-license-2.0",
+      "object": "130810d02602b934b8af321a13489f44d3d38ad9"
+    },
+    {
+      "ref": "refs/tags/pre-generics",
+      "object": "708368eeb72da97145c991c9f063a1b19ec1efd4"
+    },
+    {
+      "ref": "refs/tags/pre-generics-merge",
+      "object": "30cc154c2648ad0c94f8ad1e28162161f7f872cd"
+    },
+    {
+      "ref": "refs/tags/primitives-created",
+      "object": "2116a08567205c556ef0bf4b3a5d51b6c158fc48"
+    },
+    {
+      "ref": "refs/tags/rel/commons-collections-4.5.0",
+      "object": "40f52ba961002df1738cb2081a24743f5531be36"
+    },
+    {
+      "ref": "refs/tags/rel/commons-collections-4.5.0-M1",
+      "object": "38615fe286bf292f69306eb1f109c1ffe72f3ec8"
+    },
+    {
+      "ref": "refs/tags/rel/commons-collections-4.5.0-M2",
+      "object": "7c0b761942329ef8b0f164e1db70984792d30278"
+    },
+    {
+      "ref": "refs/tags/rel/commons-collections-4.5.0-M3",
+      "object": "22564616156271ed501670f92d1b3f2266123ece"
+    },
+    {
+      "ref": "refs/tags/rel/commons-collections-4.6.0",
+      "object": "32b530b152044c8777ae9eef0b589a781825ef35"
+    },
+    {
+      "ref": "refs/tags/start",
+      "object": "ba08f3742f3ef9d3661536a7d6b8489b105eac49"
+    },
+    {
+      "ref": "refs/tags/struts-1.1-B2",
+      "object": "dcae304c7aa1d2d4597727e77b43fb1ee18292bb"
+    },
+    {
+      "ref": "refs/tags/struts-1.1-B3",
+      "object": "88280d160d763e984afbfc854b975d48565fde85"
+    },
+    {
+      "ref": "refs/tags/struts-1.1-RC1",
+      "object": "6a88389b5f98550334c061b345ecdb4d198f69bf"
+    }
+  ],
+  "commons-bcel": [
+    {
+      "ref": "refs/heads/BCEL-267",
+      "object": "875186cac8b46c2495dd85100ff556adea2eb1b7"
+    },
+    {
+      "ref": "refs/heads/BCEL_5_2",
+      "object": "4e16bd5fe947f9e140d679e8c1220b0f3ae91338"
+    },
+    {
+      "ref": "refs/heads/jakarta",
+      "object": "3e8a499d6269cac67df9b3ef0baefdf9e4776d3c"
+    },
+    {
+      "ref": "refs/heads/master",
+      "object": "fd10f0f0dd3fa254de90880a4b82e82ac06a6d9e"
+    },
+    {
+      "ref": "refs/heads/release",
+      "object": "94ec12888e85180dba816cdd30b8ad1cf5fd942a"
+    },
+    {
+      "ref": "refs/tags/BCEL_5_0",
+      "object": "c21362921c1fc13ac740d5ca4be33a5264b57587"
+    },
+    {
+      "ref": "refs/tags/BCEL_5_1",
+      "object": "9c0fec746247240f78f82699b4325891a3a05c46"
+    },
+    {
+      "ref": "refs/tags/BCEL_5_2",
+      "object": "5eeecc87b18808cdfc10f58a77415803e12eb787"
+    },
+    {
+      "ref": "refs/tags/BCEL_6_0",
+      "object": "7b9e151d8c957a1053dd96e15fb67b287adad43d"
+    },
+    {
+      "ref": "refs/tags/BCEL_6_0_RC1",
+      "object": "ed1f405e4413def7b2b82d5cc87e822e05707c1c"
+    },
+    {
+      "ref": "refs/tags/BCEL_6_0_RC2",
+      "object": "7f2ac2c646e90ce8c8aeba8255372c922497b7b2"
+    },
+    {
+      "ref": "refs/tags/BCEL_6_0_RC3",
+      "object": "38e6ea09204967340a24e185974c217dcd8e52ac"
+    },
+    {
+      "ref": "refs/tags/BCEL_6_0_RC4",
+      "object": "34a2d8a0bacb8d108f4a127d6c10a432dc096b1a"
+    },
+    {
+      "ref": "refs/tags/BCEL_6_0_RC5",
+      "object": "76f4fb6b5bb6b5ebee8d3e2ad7c281a15b0065e6"
+    },
+    {
+      "ref": "refs/tags/BCEL_6_0_RC6",
+      "object": "7e40fee93dcb5200191bd8cc462f11befa7b5b7a"
+    },
+    {
+      "ref": "refs/tags/BCEL_6_0_RC7",
+      "object": "bbf1139ce48594a9a4a43cb08bd5915ac01abddc"
+    },
+    {
+      "ref": "refs/tags/BCEL_6_0_RC8",
+      "object": "8816751b1e17d394795e2d4d2565b466b28f0bde"
+    },
+    {
+      "ref": "refs/tags/BCEL_6_1",
+      "object": "0c0795a19db9f9ced25592a863899b5afe9c616a"
+    },
+    {
+      "ref": "refs/tags/BCEL_6_1_RC1",
+      "object": "94bbb69b1fe98e6592a5f2bf565081bfc1aca2f4"
+    },
+    {
+      "ref": "refs/tags/BCEL_6_2",
+      "object": "5eab6bda9ea531bcce8f4dde8a542a10a2936f7c"
+    },
+    {
+      "ref": "refs/tags/BCEL_6_2_RC1",
+      "object": "04c01087dabf44a3201c4857541ad8ea71a640c6"
+    },
+    {
+      "ref": "refs/tags/BCEL_6_3",
+      "object": "18a7cd139df1f5903896bd1c0d9b451b431eac61"
+    },
+    {
+      "ref": "refs/tags/BCEL_6_3_RC1",
+      "object": "deb6a5cc61e15ef695b4bdc1df5a5940e9038d5a"
+    },
+    {
+      "ref": "refs/tags/commons-bcel-6.10.0-RC1",
+      "object": "e0b2284f0a6f2217e516ed0978062fc5d702e5f7"
+    },
+    {
+      "ref": "refs/tags/commons-bcel-6.11.0-RC1",
+      "object": "dd8d0681c35abdd5f73a0db1329a4c7af05c5811"
+    },
+    {
+      "ref": "refs/tags/commons-bcel-6.12.0-RC1",
+      "object": "687a895b7314c9d4c46b65939c5e82461d27ee4b"
+    },
+    {
+      "ref": "refs/tags/commons-bcel-6.13.0-RC1",
+      "object": "0945d4dd9b7ccdfea88e9db1fceb5daaf771365c"
+    },
+    {
+      "ref": "refs/tags/commons-bcel-6.14.0-RC1",
+      "object": "2936ed23daf713cd828d223e0456352ec9c7df6d"
+    },
+    {
+      "ref": "refs/tags/commons-bcel-6.14.1-RC1",
+      "object": "6cdfb19d8ce7c0319d89cee42b579299a38c452d"
+    },
+    {
+      "ref": "refs/tags/commons-bcel-6.3.1",
+      "object": "31c343e55808ebe6b6554021d18b04ff5fef1040"
+    },
+    {
+      "ref": "refs/tags/commons-bcel-6.3.1-RC1",
+      "object": "6d63bbb6b1f158fc2ad11596a661c8f0c02ae45b"
+    },
+    {
+      "ref": "refs/tags/commons-bcel-6.4.0-RC1",
+      "object": "dc35d90be2ccd4d3ad0db959c3d79ebf98aa995e"
+    },
+    {
+      "ref": "refs/tags/commons-bcel-6.4.0-RC2",
+      "object": "422afdba184935085f4de76432723d3af2d55dbc"
+    },
+    {
+      "ref": "refs/tags/commons-bcel-6.4.1-RC1",
+      "object": "617852fb6bfa2245e5ac7eedc3c768306720a350"
+    },
+    {
+      "ref": "refs/tags/commons-bcel-6.5.0-RC1",
+      "object": "fb3c95a909db0f4a77aa449dcd997295eaf3b4a5"
+    },
+    {
+      "ref": "refs/tags/commons-bcel-6.6.0-RC1",
+      "object": "48a5ffd8fd44832596be4d034070decd0c4dce54"
+    },
+    {
+      "ref": "refs/tags/commons-bcel-6.6.1-RC1",
+      "object": "5897be5e82cc985ce7b3f1a7ee24d2ce03e3b6a2"
+    },
+    {
+      "ref": "refs/tags/commons-bcel-6.6.1-RC2",
+      "object": "447f089e61c9bf1449e9bd9f987373816e6692dd"
+    },
+    {
+      "ref": "refs/tags/commons-bcel-6.7.0-RC1",
+      "object": "ca5911e718e0bada1bc149dac3cbd7c5ecc1a0e2"
+    },
+    {
+      "ref": "refs/tags/commons-bcel-6.8.0-RC1",
+      "object": "1cdd7b9acab3d63af48c87101772061942bbc26e"
+    },
+    {
+      "ref": "refs/tags/commons-bcel-6.8.1-RC1",
+      "object": "95e9950cb22d6b186881730b53c35f9f854f533b"
+    },
+    {
+      "ref": "refs/tags/commons-bcel-6.8.2-RC1",
+      "object": "cd6eca53bd36b8f9d7fc17b73725cc8570091acb"
+    },
+    {
+      "ref": "refs/tags/commons-bcel-6.9.0-RC1",
+      "object": "526ce59f744bc3276e46575f1918f68c9aaf5370"
+    },
+    {
+      "ref": "refs/tags/initial",
+      "object": "5b6b2fb8b9bf5250587e185f9faeda0dc5967327"
+    },
+    {
+      "ref": "refs/tags/rel/commons-bcel-6.10.0",
+      "object": "a5a541b811164db829471b865acb31e0fe0b4750"
+    },
+    {
+      "ref": "refs/tags/rel/commons-bcel-6.11.0",
+      "object": "56050ac25de7a4afea2b89b2d6f47c4b4e9697e3"
+    },
+    {
+      "ref": "refs/tags/rel/commons-bcel-6.12.0",
+      "object": "8f79b42c9fba91ef9b5fca4331f89ecf2c5f7ef4"
+    },
+    {
+      "ref": "refs/tags/rel/commons-bcel-6.13.0",
+      "object": "7579a76b71c9fb91c82a4ffd9658ffed22e7f401"
+    },
+    {
+      "ref": "refs/tags/rel/commons-bcel-6.14.0",
+      "object": "e80f7a34c353a960e837b924f3099bc7c1d277fa"
+    },
+    {
+      "ref": "refs/tags/rel/commons-bcel-6.14.1",
+      "object": "f42cade5f8a696185395f2a87af17e30c42e47fa"
+    },
+    {
+      "ref": "refs/tags/rel/commons-bcel-6.4.0",
+      "object": "00044fe9e513d55a41ca9b4eaa30e206bbc3570a"
+    },
+    {
+      "ref": "refs/tags/rel/commons-bcel-6.4.1",
+      "object": "8d025d4f254d3e0289120b12f3592404fef559ca"
+    },
+    {
+      "ref": "refs/tags/rel/commons-bcel-6.5.0",
+      "object": "2d000300e3bdf9eb51defca8bab30eeb4f62de15"
+    },
+    {
+      "ref": "refs/tags/rel/commons-bcel-6.6.0",
+      "object": "dc3de0da592a9481a63a65ee180f7d2f15b76806"
+    },
+    {
+      "ref": "refs/tags/rel/commons-bcel-6.6.1",
+      "object": "ed9b6d595ebf9e50af3b26a7e8931aa5e623739f"
+    },
+    {
+      "ref": "refs/tags/rel/commons-bcel-6.7.0",
+      "object": "463796741217f9f495c138839c9df842cec36df6"
+    },
+    {
+      "ref": "refs/tags/rel/commons-bcel-6.8.0",
+      "object": "6790479fe615caefa3da72d9123331fb0cc1cb0d"
+    },
+    {
+      "ref": "refs/tags/rel/commons-bcel-6.8.1",
+      "object": "440f8f603fac08a2d211e92869b61d5228ca727b"
+    },
+    {
+      "ref": "refs/tags/rel/commons-bcel-6.8.2",
+      "object": "05cae933a99edcfe82cec7595ae7d968e6342ca2"
+    },
+    {
+      "ref": "refs/tags/rel/commons-bcel-6.9.0",
+      "object": "217d2039585768cfe216d8e17d03ff4686b41656"
+    }
+  ]
+}

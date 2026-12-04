@@ -1,0 +1,4 @@
+project,eligibleSnapshots,comparedSnapshots,validReplicates,sizeOnly,stratified,matchedRows
+org.apache:commons-exec,7,7,35,-0.21173469387755103,-0.058928571428571434,333.14285714285717
+org.apache:commons-fileupload,10,10,50,0.03573913043478261,-0.06231884057971014,248.3
+org.apache:dbutils,6,6,30,0.08841991341991343,0.08755411255411255,199.83333333333334

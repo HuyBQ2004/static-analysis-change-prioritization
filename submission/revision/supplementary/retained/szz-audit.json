@@ -1,0 +1,345 @@
+[
+  {
+    "project": "org.apache:dbutils",
+    "orderedPairs": 76,
+    "pairsSharingJavaPaths": 47,
+    "exactPathEvents": 58,
+    "observedThrough": "2021-09-28",
+    "delayDays": {
+      "0.5": 1814.2886574074073,
+      "0.9": 3775.7115972222223,
+      "0.95": 4796.8559259259255
+    },
+    "followUp": [
+      {
+        "days": 30,
+        "eligibleRows": 542,
+        "positiveRows": 0,
+        "eligibleSnapshots": 20,
+        "positiveSnapshots": 0
+      },
+      {
+        "days": 90,
+        "eligibleRows": 542,
+        "positiveRows": 0,
+        "eligibleSnapshots": 20,
+        "positiveSnapshots": 0
+      },
+      {
+        "days": 180,
+        "eligibleRows": 542,
+        "positiveRows": 0,
+        "eligibleSnapshots": 20,
+        "positiveSnapshots": 0
+      },
+      {
+        "days": 365,
+        "eligibleRows": 542,
+        "positiveRows": 0,
+        "eligibleSnapshots": 20,
+        "positiveSnapshots": 0
+      }
+    ],
+    "jiraFixProxy": {
+      "fixedIssues": 38,
+      "issuesWithJoinedHash": 26,
+      "commitsWithJavaChanges": 21,
+      "positiveRows": 5,
+      "positiveSnapshots": 2
+    }
+  },
+  {
+    "project": "org.apache:commons-fileupload",
+    "orderedPairs": 203,
+    "pairsSharingJavaPaths": 95,
+    "exactPathEvents": 73,
+    "observedThrough": "2021-09-28",
+    "delayDays": {
+      "0.5": 1788.2000462962963,
+      "0.9": 4487.205567129629,
+      "0.95": 5271.170393518519
+    },
+    "followUp": [
+      {
+        "days": 30,
+        "eligibleRows": 551,
+        "positiveRows": 0,
+        "eligibleSnapshots": 19,
+        "positiveSnapshots": 0
+      },
+      {
+        "days": 90,
+        "eligibleRows": 551,
+        "positiveRows": 0,
+        "eligibleSnapshots": 19,
+        "positiveSnapshots": 0
+      },
+      {
+        "days": 180,
+        "eligibleRows": 551,
+        "positiveRows": 1,
+        "eligibleSnapshots": 19,
+        "positiveSnapshots": 1
+      },
+      {
+        "days": 365,
+        "eligibleRows": 551,
+        "positiveRows": 1,
+        "eligibleSnapshots": 19,
+        "positiveSnapshots": 1
+      }
+    ],
+    "jiraFixProxy": {
+      "fixedIssues": 85,
+      "issuesWithJoinedHash": 41,
+      "commitsWithJavaChanges": 30,
+      "positiveRows": 8,
+      "positiveSnapshots": 5
+    }
+  },
+  {
+    "project": "org.apache:commons-exec",
+    "orderedPairs": 0,
+    "pairsSharingJavaPaths": 0,
+    "exactPathEvents": 0,
+    "observedThrough": "2021-09-28",
+    "delayDays": {
+      "0.5": null,
+      "0.9": null,
+      "0.95": null
+    },
+    "followUp": [
+      {
+        "days": 30,
+        "eligibleRows": 1735,
+        "positiveRows": null,
+        "eligibleSnapshots": 51,
+        "positiveSnapshots": null
+      },
+      {
+        "days": 90,
+        "eligibleRows": 1735,
+        "positiveRows": null,
+        "eligibleSnapshots": 51,
+        "positiveSnapshots": null
+      },
+      {
+        "days": 180,
+        "eligibleRows": 1735,
+        "positiveRows": null,
+        "eligibleSnapshots": 51,
+        "positiveSnapshots": null
+      },
+      {
+        "days": 365,
+        "eligibleRows": 1735,
+        "positiveRows": null,
+        "eligibleSnapshots": 51,
+        "positiveSnapshots": null
+      }
+    ],
+    "jiraFixProxy": {
+      "fixedIssues": 0,
+      "issuesWithJoinedHash": 0,
+      "commitsWithJavaChanges": 0,
+      "positiveRows": null,
+      "positiveSnapshots": null
+    }
+  },
+  {
+    "project": "org.apache:codec",
+    "orderedPairs": 399,
+    "pairsSharingJavaPaths": 174,
+    "exactPathEvents": 196,
+    "observedThrough": "2021-09-28",
+    "delayDays": {
+      "0.5": 1442.5332291666666,
+      "0.9": 3036.8914699074076,
+      "0.95": 4445.801157407407
+    },
+    "followUp": [
+      {
+        "days": 30,
+        "eligibleRows": 3202,
+        "positiveRows": 5,
+        "eligibleSnapshots": 56,
+        "positiveSnapshots": 3
+      },
+      {
+        "days": 90,
+        "eligibleRows": 3202,
+        "positiveRows": 5,
+        "eligibleSnapshots": 56,
+        "positiveSnapshots": 3
+      },
+      {
+        "days": 180,
+        "eligibleRows": 3202,
+        "positiveRows": 6,
+        "eligibleSnapshots": 56,
+        "positiveSnapshots": 4
+      },
+      {
+        "days": 365,
+        "eligibleRows": 3202,
+        "positiveRows": 11,
+        "eligibleSnapshots": 56,
+        "positiveSnapshots": 7
+      }
+    ],
+    "jiraFixProxy": {
+      "fixedIssues": 105,
+      "issuesWithJoinedHash": 74,
+      "commitsWithJavaChanges": 45,
+      "positiveRows": 52,
+      "positiveSnapshots": 18
+    }
+  },
+  {
+    "project": "org.apache:zookeeper",
+    "orderedPairs": 7343,
+    "pairsSharingJavaPaths": 3859,
+    "exactPathEvents": 2225,
+    "observedThrough": "2021-09-27",
+    "delayDays": {
+      "0.5": 1106.5662615740741,
+      "0.9": 3068.748460648148,
+      "0.95": 3446.406365740741
+    },
+    "followUp": [
+      {
+        "days": 30,
+        "eligibleRows": 3157,
+        "positiveRows": 4,
+        "eligibleSnapshots": 9,
+        "positiveSnapshots": 2
+      },
+      {
+        "days": 90,
+        "eligibleRows": 3157,
+        "positiveRows": 7,
+        "eligibleSnapshots": 9,
+        "positiveSnapshots": 4
+      },
+      {
+        "days": 180,
+        "eligibleRows": 3157,
+        "positiveRows": 22,
+        "eligibleSnapshots": 9,
+        "positiveSnapshots": 5
+      },
+      {
+        "days": 365,
+        "eligibleRows": 3157,
+        "positiveRows": 52,
+        "eligibleSnapshots": 9,
+        "positiveSnapshots": 7
+      }
+    ],
+    "jiraFixProxy": {
+      "fixedIssues": 1151,
+      "issuesWithJoinedHash": 995,
+      "commitsWithJavaChanges": 590,
+      "positiveRows": 195,
+      "positiveSnapshots": 9
+    }
+  },
+  {
+    "project": "org.apache:httpcore",
+    "orderedPairs": 853,
+    "pairsSharingJavaPaths": 493,
+    "exactPathEvents": 732,
+    "observedThrough": "2021-09-29",
+    "delayDays": {
+      "0.5": 510.7174189814815,
+      "0.9": 1675.957962962963,
+      "0.95": 1987.861863425926
+    },
+    "followUp": [
+      {
+        "days": 30,
+        "eligibleRows": 9072,
+        "positiveRows": 11,
+        "eligibleSnapshots": 46,
+        "positiveSnapshots": 6
+      },
+      {
+        "days": 90,
+        "eligibleRows": 9072,
+        "positiveRows": 33,
+        "eligibleSnapshots": 46,
+        "positiveSnapshots": 12
+      },
+      {
+        "days": 180,
+        "eligibleRows": 9072,
+        "positiveRows": 42,
+        "eligibleSnapshots": 46,
+        "positiveSnapshots": 15
+      },
+      {
+        "days": 365,
+        "eligibleRows": 9072,
+        "positiveRows": 55,
+        "eligibleSnapshots": 46,
+        "positiveSnapshots": 18
+      }
+    ],
+    "jiraFixProxy": {
+      "fixedIssues": 256,
+      "issuesWithJoinedHash": 216,
+      "commitsWithJavaChanges": 206,
+      "positiveRows": 146,
+      "positiveSnapshots": 34
+    }
+  },
+  {
+    "project": "org.apache:archiva",
+    "orderedPairs": 2854,
+    "pairsSharingJavaPaths": 1256,
+    "exactPathEvents": 1404,
+    "observedThrough": "2021-08-31",
+    "delayDays": {
+      "0.5": 219.09957175925925,
+      "0.9": 854.7159606481481,
+      "0.95": 1274.024664351852
+    },
+    "followUp": [
+      {
+        "days": 30,
+        "eligibleRows": 7553,
+        "positiveRows": 68,
+        "eligibleSnapshots": 25,
+        "positiveSnapshots": 13
+      },
+      {
+        "days": 90,
+        "eligibleRows": 7553,
+        "positiveRows": 105,
+        "eligibleSnapshots": 25,
+        "positiveSnapshots": 16
+      },
+      {
+        "days": 180,
+        "eligibleRows": 7553,
+        "positiveRows": 178,
+        "eligibleSnapshots": 25,
+        "positiveSnapshots": 20
+      },
+      {
+        "days": 365,
+        "eligibleRows": 7553,
+        "positiveRows": 204,
+        "eligibleSnapshots": 25,
+        "positiveSnapshots": 22
+      }
+    ],
+    "jiraFixProxy": {
+      "fixedIssues": 768,
+      "issuesWithJoinedHash": 521,
+      "commitsWithJavaChanges": 323,
+      "positiveRows": 491,
+      "positiveSnapshots": 23
+    }
+  }
+]

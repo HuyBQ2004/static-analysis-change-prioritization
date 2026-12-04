@@ -1,0 +1,20 @@
+data/
+.venv/
+__pycache__/
+*.py[cod]
+*.aux
+*.log
+*.blg
+*.bbl
+
+# Private submission materials
+manuscript/
+manuscript.*
+main.tex
+word-input.tex
+*.bib
+reference.lib
+references.lib
+Overleaf_Source*
+Revision_Package*
+Submission_Draft*

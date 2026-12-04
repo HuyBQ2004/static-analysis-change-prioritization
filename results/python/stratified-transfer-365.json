@@ -1,0 +1,2349 @@
+{
+  "panel_sha256": "34300eb59777ef15d905e3c61b385ec50ca3f422a37fb42d11f1a80631edbe68",
+  "block_days": 365,
+  "seeds": 5,
+  "budget": 0.1,
+  "summary": [
+    {
+      "project": "org.apache:commons-exec",
+      "eligibleSnapshots": 7,
+      "comparedSnapshots": 7,
+      "validReplicates": 35,
+      "sizeOnly": -0.21173469387755103,
+      "stratified": 0.0,
+      "matchedRows": 309.2857142857143
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "eligibleSnapshots": 10,
+      "comparedSnapshots": 10,
+      "validReplicates": 50,
+      "sizeOnly": 0.03573913043478261,
+      "stratified": -0.07731884057971014,
+      "matchedRows": 246.9
+    },
+    {
+      "project": "org.apache:dbutils",
+      "eligibleSnapshots": 6,
+      "comparedSnapshots": 6,
+      "validReplicates": 30,
+      "sizeOnly": 0.07175324675324675,
+      "stratified": -0.0066017316017316025,
+      "matchedRows": 197
+    }
+  ],
+  "coverage": [
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2013-09-23",
+      "matchedRows": 106,
+      "matchedPositives": 2,
+      "withinPool": 990,
+      "crossPool": 119,
+      "strata": [
+        {
+          "ageBlock": 0,
+          "positive": false,
+          "rows": 83
+        },
+        {
+          "ageBlock": 0,
+          "positive": true,
+          "rows": 2
+        },
+        {
+          "ageBlock": 1,
+          "positive": false,
+          "rows": 21
+        }
+      ]
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2013-12-22",
+      "matchedRows": 152,
+      "matchedPositives": 1,
+      "withinPool": 1026,
+      "crossPool": 171,
+      "strata": [
+        {
+          "ageBlock": 0,
+          "positive": false,
+          "rows": 108
+        },
+        {
+          "ageBlock": 1,
+          "positive": false,
+          "rows": 43
+        },
+        {
+          "ageBlock": 1,
+          "positive": true,
+          "rows": 1
+        }
+      ]
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2014-06-20",
+      "matchedRows": 203,
+      "matchedPositives": 28,
+      "withinPool": 1098,
+      "crossPool": 275,
+      "strata": [
+        {
+          "ageBlock": 0,
+          "positive": false,
+          "rows": 71
+        },
+        {
+          "ageBlock": 0,
+          "positive": true,
+          "rows": 26
+        },
+        {
+          "ageBlock": 1,
+          "positive": false,
+          "rows": 104
+        },
+        {
+          "ageBlock": 1,
+          "positive": true,
+          "rows": 2
+        }
+      ]
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2014-09-18",
+      "matchedRows": 252,
+      "matchedPositives": 39,
+      "withinPool": 1134,
+      "crossPool": 327,
+      "strata": [
+        {
+          "ageBlock": 0,
+          "positive": false,
+          "rows": 71
+        },
+        {
+          "ageBlock": 0,
+          "positive": true,
+          "rows": 37
+        },
+        {
+          "ageBlock": 1,
+          "positive": false,
+          "rows": 142
+        },
+        {
+          "ageBlock": 1,
+          "positive": true,
+          "rows": 2
+        }
+      ]
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2015-12-12",
+      "matchedRows": 394,
+      "matchedPositives": 38,
+      "withinPool": 1314,
+      "crossPool": 608,
+      "strata": [
+        {
+          "ageBlock": 0,
+          "positive": false,
+          "rows": 108
+        },
+        {
+          "ageBlock": 1,
+          "positive": false,
+          "rows": 84
+        },
+        {
+          "ageBlock": 1,
+          "positive": true,
+          "rows": 37
+        },
+        {
+          "ageBlock": 2,
+          "positive": false,
+          "rows": 143
+        },
+        {
+          "ageBlock": 2,
+          "positive": true,
+          "rows": 1
+        },
+        {
+          "ageBlock": 3,
+          "positive": false,
+          "rows": 21
+        }
+      ]
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2016-03-11",
+      "matchedRows": 437,
+      "matchedPositives": 59,
+      "withinPool": 1350,
+      "crossPool": 669,
+      "strata": [
+        {
+          "ageBlock": 0,
+          "positive": false,
+          "rows": 108
+        },
+        {
+          "ageBlock": 1,
+          "positive": false,
+          "rows": 120
+        },
+        {
+          "ageBlock": 1,
+          "positive": true,
+          "rows": 24
+        },
+        {
+          "ageBlock": 2,
+          "positive": false,
+          "rows": 107
+        },
+        {
+          "ageBlock": 2,
+          "positive": true,
+          "rows": 34
+        },
+        {
+          "ageBlock": 3,
+          "positive": false,
+          "rows": 43
+        },
+        {
+          "ageBlock": 3,
+          "positive": true,
+          "rows": 1
+        }
+      ]
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2017-06-04",
+      "matchedRows": 621,
+      "matchedPositives": 58,
+      "withinPool": 1542,
+      "crossPool": 974,
+      "strata": [
+        {
+          "ageBlock": 0,
+          "positive": false,
+          "rows": 117
+        },
+        {
+          "ageBlock": 1,
+          "positive": false,
+          "rows": 138
+        },
+        {
+          "ageBlock": 1,
+          "positive": true,
+          "rows": 4
+        },
+        {
+          "ageBlock": 2,
+          "positive": false,
+          "rows": 120
+        },
+        {
+          "ageBlock": 2,
+          "positive": true,
+          "rows": 24
+        },
+        {
+          "ageBlock": 3,
+          "positive": false,
+          "rows": 107
+        },
+        {
+          "ageBlock": 3,
+          "positive": true,
+          "rows": 28
+        },
+        {
+          "ageBlock": 4,
+          "positive": false,
+          "rows": 81
+        },
+        {
+          "ageBlock": 4,
+          "positive": true,
+          "rows": 2
+        }
+      ]
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2013-11-17",
+      "matchedRows": 29,
+      "matchedPositives": 3,
+      "withinPool": 29,
+      "crossPool": 1116,
+      "strata": [
+        {
+          "ageBlock": 0,
+          "positive": false,
+          "rows": 26
+        },
+        {
+          "ageBlock": 0,
+          "positive": true,
+          "rows": 3
+        }
+      ]
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-02-15",
+      "matchedRows": 58,
+      "matchedPositives": 3,
+      "withinPool": 58,
+      "crossPool": 1175,
+      "strata": [
+        {
+          "ageBlock": 0,
+          "positive": false,
+          "rows": 55
+        },
+        {
+          "ageBlock": 0,
+          "positive": true,
+          "rows": 3
+        }
+      ]
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-05-16",
+      "matchedRows": 87,
+      "matchedPositives": 15,
+      "withinPool": 87,
+      "crossPool": 1234,
+      "strata": [
+        {
+          "ageBlock": 0,
+          "positive": false,
+          "rows": 72
+        },
+        {
+          "ageBlock": 0,
+          "positive": true,
+          "rows": 15
+        }
+      ]
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-08-14",
+      "matchedRows": 116,
+      "matchedPositives": 21,
+      "withinPool": 116,
+      "crossPool": 1293,
+      "strata": [
+        {
+          "ageBlock": 0,
+          "positive": false,
+          "rows": 69
+        },
+        {
+          "ageBlock": 0,
+          "positive": true,
+          "rows": 18
+        },
+        {
+          "ageBlock": 1,
+          "positive": false,
+          "rows": 26
+        },
+        {
+          "ageBlock": 1,
+          "positive": true,
+          "rows": 3
+        }
+      ]
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-11-12",
+      "matchedRows": 145,
+      "matchedPositives": 23,
+      "withinPool": 145,
+      "crossPool": 1352,
+      "strata": [
+        {
+          "ageBlock": 0,
+          "positive": false,
+          "rows": 67
+        },
+        {
+          "ageBlock": 0,
+          "positive": true,
+          "rows": 20
+        },
+        {
+          "ageBlock": 1,
+          "positive": false,
+          "rows": 55
+        },
+        {
+          "ageBlock": 1,
+          "positive": true,
+          "rows": 3
+        }
+      ]
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2016-05-05",
+      "matchedRows": 319,
+      "matchedPositives": 29,
+      "withinPool": 319,
+      "crossPool": 1736,
+      "strata": [
+        {
+          "ageBlock": 0,
+          "positive": false,
+          "rows": 87
+        },
+        {
+          "ageBlock": 1,
+          "positive": false,
+          "rows": 108
+        },
+        {
+          "ageBlock": 1,
+          "positive": true,
+          "rows": 8
+        },
+        {
+          "ageBlock": 2,
+          "positive": false,
+          "rows": 95
+        },
+        {
+          "ageBlock": 2,
+          "positive": true,
+          "rows": 21
+        }
+      ]
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2016-08-03",
+      "matchedRows": 348,
+      "matchedPositives": 29,
+      "withinPool": 348,
+      "crossPool": 1807,
+      "strata": [
+        {
+          "ageBlock": 0,
+          "positive": false,
+          "rows": 87
+        },
+        {
+          "ageBlock": 1,
+          "positive": false,
+          "rows": 110
+        },
+        {
+          "ageBlock": 1,
+          "positive": true,
+          "rows": 6
+        },
+        {
+          "ageBlock": 2,
+          "positive": false,
+          "rows": 96
+        },
+        {
+          "ageBlock": 2,
+          "positive": true,
+          "rows": 20
+        },
+        {
+          "ageBlock": 3,
+          "positive": false,
+          "rows": 26
+        },
+        {
+          "ageBlock": 3,
+          "positive": true,
+          "rows": 3
+        }
+      ]
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2017-04-30",
+      "matchedRows": 426,
+      "matchedPositives": 29,
+      "withinPool": 435,
+      "crossPool": 2020,
+      "strata": [
+        {
+          "ageBlock": 0,
+          "positive": false,
+          "rows": 78
+        },
+        {
+          "ageBlock": 1,
+          "positive": false,
+          "rows": 116
+        },
+        {
+          "ageBlock": 2,
+          "positive": false,
+          "rows": 108
+        },
+        {
+          "ageBlock": 2,
+          "positive": true,
+          "rows": 8
+        },
+        {
+          "ageBlock": 3,
+          "positive": false,
+          "rows": 95
+        },
+        {
+          "ageBlock": 3,
+          "positive": true,
+          "rows": 21
+        }
+      ]
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2017-07-29",
+      "matchedRows": 459,
+      "matchedPositives": 33,
+      "withinPool": 464,
+      "crossPool": 2091,
+      "strata": [
+        {
+          "ageBlock": 0,
+          "positive": false,
+          "rows": 82
+        },
+        {
+          "ageBlock": 1,
+          "positive": false,
+          "rows": 112
+        },
+        {
+          "ageBlock": 1,
+          "positive": true,
+          "rows": 4
+        },
+        {
+          "ageBlock": 2,
+          "positive": false,
+          "rows": 110
+        },
+        {
+          "ageBlock": 2,
+          "positive": true,
+          "rows": 6
+        },
+        {
+          "ageBlock": 3,
+          "positive": false,
+          "rows": 96
+        },
+        {
+          "ageBlock": 3,
+          "positive": true,
+          "rows": 20
+        },
+        {
+          "ageBlock": 4,
+          "positive": false,
+          "rows": 26
+        },
+        {
+          "ageBlock": 4,
+          "positive": true,
+          "rows": 3
+        }
+      ]
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2017-10-27",
+      "matchedRows": 482,
+      "matchedPositives": 50,
+      "withinPool": 493,
+      "crossPool": 2162,
+      "strata": [
+        {
+          "ageBlock": 0,
+          "positive": false,
+          "rows": 64
+        },
+        {
+          "ageBlock": 0,
+          "positive": true,
+          "rows": 12
+        },
+        {
+          "ageBlock": 1,
+          "positive": false,
+          "rows": 107
+        },
+        {
+          "ageBlock": 1,
+          "positive": true,
+          "rows": 9
+        },
+        {
+          "ageBlock": 2,
+          "positive": false,
+          "rows": 114
+        },
+        {
+          "ageBlock": 2,
+          "positive": true,
+          "rows": 2
+        },
+        {
+          "ageBlock": 3,
+          "positive": false,
+          "rows": 92
+        },
+        {
+          "ageBlock": 3,
+          "positive": true,
+          "rows": 24
+        },
+        {
+          "ageBlock": 4,
+          "positive": false,
+          "rows": 55
+        },
+        {
+          "ageBlock": 4,
+          "positive": true,
+          "rows": 3
+        }
+      ]
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2013-12-17",
+      "matchedRows": 81,
+      "matchedPositives": 3,
+      "withinPool": 90,
+      "crossPool": 1084,
+      "strata": [
+        {
+          "ageBlock": 0,
+          "positive": false,
+          "rows": 57
+        },
+        {
+          "ageBlock": 0,
+          "positive": true,
+          "rows": 3
+        },
+        {
+          "ageBlock": 1,
+          "positive": false,
+          "rows": 21
+        }
+      ]
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2014-03-17",
+      "matchedRows": 113,
+      "matchedPositives": 12,
+      "withinPool": 113,
+      "crossPool": 1149,
+      "strata": [
+        {
+          "ageBlock": 0,
+          "positive": false,
+          "rows": 58
+        },
+        {
+          "ageBlock": 0,
+          "positive": true,
+          "rows": 11
+        },
+        {
+          "ageBlock": 1,
+          "positive": false,
+          "rows": 43
+        },
+        {
+          "ageBlock": 1,
+          "positive": true,
+          "rows": 1
+        }
+      ]
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2014-06-15",
+      "matchedRows": 129,
+      "matchedPositives": 7,
+      "withinPool": 136,
+      "crossPool": 1214,
+      "strata": [
+        {
+          "ageBlock": 0,
+          "positive": false,
+          "rows": 67
+        },
+        {
+          "ageBlock": 0,
+          "positive": true,
+          "rows": 2
+        },
+        {
+          "ageBlock": 1,
+          "positive": false,
+          "rows": 55
+        },
+        {
+          "ageBlock": 1,
+          "positive": true,
+          "rows": 5
+        }
+      ]
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2014-12-12",
+      "matchedRows": 182,
+      "matchedPositives": 31,
+      "withinPool": 182,
+      "crossPool": 1344,
+      "strata": [
+        {
+          "ageBlock": 0,
+          "positive": false,
+          "rows": 50
+        },
+        {
+          "ageBlock": 0,
+          "positive": true,
+          "rows": 19
+        },
+        {
+          "ageBlock": 1,
+          "positive": false,
+          "rows": 80
+        },
+        {
+          "ageBlock": 1,
+          "positive": true,
+          "rows": 12
+        },
+        {
+          "ageBlock": 2,
+          "positive": false,
+          "rows": 21
+        }
+      ]
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2015-03-12",
+      "matchedRows": 206,
+      "matchedPositives": 31,
+      "withinPool": 206,
+      "crossPool": 1409,
+      "strata": [
+        {
+          "ageBlock": 0,
+          "positive": false,
+          "rows": 53
+        },
+        {
+          "ageBlock": 0,
+          "positive": true,
+          "rows": 17
+        },
+        {
+          "ageBlock": 1,
+          "positive": false,
+          "rows": 79
+        },
+        {
+          "ageBlock": 1,
+          "positive": true,
+          "rows": 13
+        },
+        {
+          "ageBlock": 2,
+          "positive": false,
+          "rows": 43
+        },
+        {
+          "ageBlock": 2,
+          "positive": true,
+          "rows": 1
+        }
+      ]
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2017-05-30",
+      "matchedRows": 471,
+      "matchedPositives": 35,
+      "withinPool": 478,
+      "crossPool": 2006,
+      "strata": [
+        {
+          "ageBlock": 0,
+          "positive": false,
+          "rows": 96
+        },
+        {
+          "ageBlock": 1,
+          "positive": false,
+          "rows": 128
+        },
+        {
+          "ageBlock": 2,
+          "positive": false,
+          "rows": 73
+        },
+        {
+          "ageBlock": 2,
+          "positive": true,
+          "rows": 22
+        },
+        {
+          "ageBlock": 3,
+          "positive": false,
+          "rows": 84
+        },
+        {
+          "ageBlock": 3,
+          "positive": true,
+          "rows": 8
+        },
+        {
+          "ageBlock": 4,
+          "positive": false,
+          "rows": 55
+        },
+        {
+          "ageBlock": 4,
+          "positive": true,
+          "rows": 5
+        }
+      ]
+    }
+  ],
+  "replicates": [
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2013-09-23",
+      "matchedRows": 106,
+      "matchedPositives": 2,
+      "withinPool": 990,
+      "crossPool": 119,
+      "seed": 0,
+      "withinSizeOnly": 1.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2013-09-23",
+      "matchedRows": 106,
+      "matchedPositives": 2,
+      "withinPool": 990,
+      "crossPool": 119,
+      "seed": 1,
+      "withinSizeOnly": 1.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2013-09-23",
+      "matchedRows": 106,
+      "matchedPositives": 2,
+      "withinPool": 990,
+      "crossPool": 119,
+      "seed": 2,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2013-09-23",
+      "matchedRows": 106,
+      "matchedPositives": 2,
+      "withinPool": 990,
+      "crossPool": 119,
+      "seed": 3,
+      "withinSizeOnly": 1.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 1.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2013-09-23",
+      "matchedRows": 106,
+      "matchedPositives": 2,
+      "withinPool": 990,
+      "crossPool": 119,
+      "seed": 4,
+      "withinSizeOnly": 1.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 1.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2013-12-22",
+      "matchedRows": 152,
+      "matchedPositives": 1,
+      "withinPool": 1026,
+      "crossPool": 171,
+      "seed": 0,
+      "withinSizeOnly": 0.08333333333333333,
+      "withinStratified": 0.08333333333333333,
+      "crossSizeOnly": 0.08333333333333333,
+      "crossStratified": 0.08333333333333333
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2013-12-22",
+      "matchedRows": 152,
+      "matchedPositives": 1,
+      "withinPool": 1026,
+      "crossPool": 171,
+      "seed": 1,
+      "withinSizeOnly": 0.08333333333333333,
+      "withinStratified": 0.08333333333333333,
+      "crossSizeOnly": 0.08333333333333333,
+      "crossStratified": 0.08333333333333333
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2013-12-22",
+      "matchedRows": 152,
+      "matchedPositives": 1,
+      "withinPool": 1026,
+      "crossPool": 171,
+      "seed": 2,
+      "withinSizeOnly": 0.08333333333333333,
+      "withinStratified": 0.08333333333333333,
+      "crossSizeOnly": 0.08333333333333333,
+      "crossStratified": 0.08333333333333333
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2013-12-22",
+      "matchedRows": 152,
+      "matchedPositives": 1,
+      "withinPool": 1026,
+      "crossPool": 171,
+      "seed": 3,
+      "withinSizeOnly": 0.08333333333333333,
+      "withinStratified": 0.08333333333333333,
+      "crossSizeOnly": 0.08333333333333333,
+      "crossStratified": 0.08333333333333333
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2013-12-22",
+      "matchedRows": 152,
+      "matchedPositives": 1,
+      "withinPool": 1026,
+      "crossPool": 171,
+      "seed": 4,
+      "withinSizeOnly": 0.08333333333333333,
+      "withinStratified": 0.08333333333333333,
+      "crossSizeOnly": 0.08333333333333333,
+      "crossStratified": 0.08333333333333333
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2014-06-20",
+      "matchedRows": 203,
+      "matchedPositives": 28,
+      "withinPool": 1098,
+      "crossPool": 275,
+      "seed": 0,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2014-06-20",
+      "matchedRows": 203,
+      "matchedPositives": 28,
+      "withinPool": 1098,
+      "crossPool": 275,
+      "seed": 1,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2014-06-20",
+      "matchedRows": 203,
+      "matchedPositives": 28,
+      "withinPool": 1098,
+      "crossPool": 275,
+      "seed": 2,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2014-06-20",
+      "matchedRows": 203,
+      "matchedPositives": 28,
+      "withinPool": 1098,
+      "crossPool": 275,
+      "seed": 3,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2014-06-20",
+      "matchedRows": 203,
+      "matchedPositives": 28,
+      "withinPool": 1098,
+      "crossPool": 275,
+      "seed": 4,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2014-09-18",
+      "matchedRows": 252,
+      "matchedPositives": 39,
+      "withinPool": 1134,
+      "crossPool": 327,
+      "seed": 0,
+      "withinSizeOnly": 0.125,
+      "withinStratified": 0.0625,
+      "crossSizeOnly": 0.0625,
+      "crossStratified": 0.0625
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2014-09-18",
+      "matchedRows": 252,
+      "matchedPositives": 39,
+      "withinPool": 1134,
+      "crossPool": 327,
+      "seed": 1,
+      "withinSizeOnly": 0.0625,
+      "withinStratified": 0.0625,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0625
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2014-09-18",
+      "matchedRows": 252,
+      "matchedPositives": 39,
+      "withinPool": 1134,
+      "crossPool": 327,
+      "seed": 2,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0625,
+      "crossSizeOnly": 0.0625,
+      "crossStratified": 0.0625
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2014-09-18",
+      "matchedRows": 252,
+      "matchedPositives": 39,
+      "withinPool": 1134,
+      "crossPool": 327,
+      "seed": 3,
+      "withinSizeOnly": 0.0625,
+      "withinStratified": 0.0625,
+      "crossSizeOnly": 0.0625,
+      "crossStratified": 0.0625
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2014-09-18",
+      "matchedRows": 252,
+      "matchedPositives": 39,
+      "withinPool": 1134,
+      "crossPool": 327,
+      "seed": 4,
+      "withinSizeOnly": 0.125,
+      "withinStratified": 0.0625,
+      "crossSizeOnly": 0.0625,
+      "crossStratified": 0.0625
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2015-12-12",
+      "matchedRows": 394,
+      "matchedPositives": 38,
+      "withinPool": 1314,
+      "crossPool": 608,
+      "seed": 0,
+      "withinSizeOnly": 0.14285714285714285,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2015-12-12",
+      "matchedRows": 394,
+      "matchedPositives": 38,
+      "withinPool": 1314,
+      "crossPool": 608,
+      "seed": 1,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2015-12-12",
+      "matchedRows": 394,
+      "matchedPositives": 38,
+      "withinPool": 1314,
+      "crossPool": 608,
+      "seed": 2,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2015-12-12",
+      "matchedRows": 394,
+      "matchedPositives": 38,
+      "withinPool": 1314,
+      "crossPool": 608,
+      "seed": 3,
+      "withinSizeOnly": 0.14285714285714285,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2015-12-12",
+      "matchedRows": 394,
+      "matchedPositives": 38,
+      "withinPool": 1314,
+      "crossPool": 608,
+      "seed": 4,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2016-03-11",
+      "matchedRows": 437,
+      "matchedPositives": 59,
+      "withinPool": 1350,
+      "crossPool": 669,
+      "seed": 0,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2016-03-11",
+      "matchedRows": 437,
+      "matchedPositives": 59,
+      "withinPool": 1350,
+      "crossPool": 669,
+      "seed": 1,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2016-03-11",
+      "matchedRows": 437,
+      "matchedPositives": 59,
+      "withinPool": 1350,
+      "crossPool": 669,
+      "seed": 2,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2016-03-11",
+      "matchedRows": 437,
+      "matchedPositives": 59,
+      "withinPool": 1350,
+      "crossPool": 669,
+      "seed": 3,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2016-03-11",
+      "matchedRows": 437,
+      "matchedPositives": 59,
+      "withinPool": 1350,
+      "crossPool": 669,
+      "seed": 4,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2017-06-04",
+      "matchedRows": 621,
+      "matchedPositives": 58,
+      "withinPool": 1542,
+      "crossPool": 974,
+      "seed": 0,
+      "withinSizeOnly": 1.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2017-06-04",
+      "matchedRows": 621,
+      "matchedPositives": 58,
+      "withinPool": 1542,
+      "crossPool": 974,
+      "seed": 1,
+      "withinSizeOnly": 1.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2017-06-04",
+      "matchedRows": 621,
+      "matchedPositives": 58,
+      "withinPool": 1542,
+      "crossPool": 974,
+      "seed": 2,
+      "withinSizeOnly": 1.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2017-06-04",
+      "matchedRows": 621,
+      "matchedPositives": 58,
+      "withinPool": 1542,
+      "crossPool": 974,
+      "seed": 3,
+      "withinSizeOnly": 1.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-exec",
+      "date": "2017-06-04",
+      "matchedRows": 621,
+      "matchedPositives": 58,
+      "withinPool": 1542,
+      "crossPool": 974,
+      "seed": 4,
+      "withinSizeOnly": 1.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2013-11-17",
+      "matchedRows": 29,
+      "matchedPositives": 3,
+      "withinPool": 29,
+      "crossPool": 1116,
+      "seed": 0,
+      "withinSizeOnly": 0.08333333333333333,
+      "withinStratified": 0.08333333333333333,
+      "crossSizeOnly": 0.08333333333333333,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2013-11-17",
+      "matchedRows": 29,
+      "matchedPositives": 3,
+      "withinPool": 29,
+      "crossPool": 1116,
+      "seed": 1,
+      "withinSizeOnly": 0.08333333333333333,
+      "withinStratified": 0.08333333333333333,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2013-11-17",
+      "matchedRows": 29,
+      "matchedPositives": 3,
+      "withinPool": 29,
+      "crossPool": 1116,
+      "seed": 2,
+      "withinSizeOnly": 0.08333333333333333,
+      "withinStratified": 0.08333333333333333,
+      "crossSizeOnly": 0.08333333333333333,
+      "crossStratified": 0.08333333333333333
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2013-11-17",
+      "matchedRows": 29,
+      "matchedPositives": 3,
+      "withinPool": 29,
+      "crossPool": 1116,
+      "seed": 3,
+      "withinSizeOnly": 0.08333333333333333,
+      "withinStratified": 0.08333333333333333,
+      "crossSizeOnly": 0.08333333333333333,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2013-11-17",
+      "matchedRows": 29,
+      "matchedPositives": 3,
+      "withinPool": 29,
+      "crossPool": 1116,
+      "seed": 4,
+      "withinSizeOnly": 0.08333333333333333,
+      "withinStratified": 0.08333333333333333,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-02-15",
+      "matchedRows": 58,
+      "matchedPositives": 3,
+      "withinPool": 58,
+      "crossPool": 1175,
+      "seed": 0,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-02-15",
+      "matchedRows": 58,
+      "matchedPositives": 3,
+      "withinPool": 58,
+      "crossPool": 1175,
+      "seed": 1,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.16666666666666666,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-02-15",
+      "matchedRows": 58,
+      "matchedPositives": 3,
+      "withinPool": 58,
+      "crossPool": 1175,
+      "seed": 2,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.3333333333333333,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-02-15",
+      "matchedRows": 58,
+      "matchedPositives": 3,
+      "withinPool": 58,
+      "crossPool": 1175,
+      "seed": 3,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-02-15",
+      "matchedRows": 58,
+      "matchedPositives": 3,
+      "withinPool": 58,
+      "crossPool": 1175,
+      "seed": 4,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.16666666666666666,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-05-16",
+      "matchedRows": 87,
+      "matchedPositives": 15,
+      "withinPool": 87,
+      "crossPool": 1234,
+      "seed": 0,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-05-16",
+      "matchedRows": 87,
+      "matchedPositives": 15,
+      "withinPool": 87,
+      "crossPool": 1234,
+      "seed": 1,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-05-16",
+      "matchedRows": 87,
+      "matchedPositives": 15,
+      "withinPool": 87,
+      "crossPool": 1234,
+      "seed": 2,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-05-16",
+      "matchedRows": 87,
+      "matchedPositives": 15,
+      "withinPool": 87,
+      "crossPool": 1234,
+      "seed": 3,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-05-16",
+      "matchedRows": 87,
+      "matchedPositives": 15,
+      "withinPool": 87,
+      "crossPool": 1234,
+      "seed": 4,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-08-14",
+      "matchedRows": 116,
+      "matchedPositives": 21,
+      "withinPool": 116,
+      "crossPool": 1293,
+      "seed": 0,
+      "withinSizeOnly": 0.25,
+      "withinStratified": 0.25,
+      "crossSizeOnly": 0.25,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-08-14",
+      "matchedRows": 116,
+      "matchedPositives": 21,
+      "withinPool": 116,
+      "crossPool": 1293,
+      "seed": 1,
+      "withinSizeOnly": 0.25,
+      "withinStratified": 0.25,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-08-14",
+      "matchedRows": 116,
+      "matchedPositives": 21,
+      "withinPool": 116,
+      "crossPool": 1293,
+      "seed": 2,
+      "withinSizeOnly": 0.25,
+      "withinStratified": 0.25,
+      "crossSizeOnly": 0.25,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-08-14",
+      "matchedRows": 116,
+      "matchedPositives": 21,
+      "withinPool": 116,
+      "crossPool": 1293,
+      "seed": 3,
+      "withinSizeOnly": 0.25,
+      "withinStratified": 0.25,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-08-14",
+      "matchedRows": 116,
+      "matchedPositives": 21,
+      "withinPool": 116,
+      "crossPool": 1293,
+      "seed": 4,
+      "withinSizeOnly": 0.25,
+      "withinStratified": 0.25,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-11-12",
+      "matchedRows": 145,
+      "matchedPositives": 23,
+      "withinPool": 145,
+      "crossPool": 1352,
+      "seed": 0,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.5,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-11-12",
+      "matchedRows": 145,
+      "matchedPositives": 23,
+      "withinPool": 145,
+      "crossPool": 1352,
+      "seed": 1,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.5,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-11-12",
+      "matchedRows": 145,
+      "matchedPositives": 23,
+      "withinPool": 145,
+      "crossPool": 1352,
+      "seed": 2,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 1.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-11-12",
+      "matchedRows": 145,
+      "matchedPositives": 23,
+      "withinPool": 145,
+      "crossPool": 1352,
+      "seed": 3,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 1.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2014-11-12",
+      "matchedRows": 145,
+      "matchedPositives": 23,
+      "withinPool": 145,
+      "crossPool": 1352,
+      "seed": 4,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2016-05-05",
+      "matchedRows": 319,
+      "matchedPositives": 29,
+      "withinPool": 319,
+      "crossPool": 1736,
+      "seed": 0,
+      "withinSizeOnly": 0.25,
+      "withinStratified": 0.25,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2016-05-05",
+      "matchedRows": 319,
+      "matchedPositives": 29,
+      "withinPool": 319,
+      "crossPool": 1736,
+      "seed": 1,
+      "withinSizeOnly": 0.25,
+      "withinStratified": 0.25,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2016-05-05",
+      "matchedRows": 319,
+      "matchedPositives": 29,
+      "withinPool": 319,
+      "crossPool": 1736,
+      "seed": 2,
+      "withinSizeOnly": 0.25,
+      "withinStratified": 0.25,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2016-05-05",
+      "matchedRows": 319,
+      "matchedPositives": 29,
+      "withinPool": 319,
+      "crossPool": 1736,
+      "seed": 3,
+      "withinSizeOnly": 0.25,
+      "withinStratified": 0.25,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2016-05-05",
+      "matchedRows": 319,
+      "matchedPositives": 29,
+      "withinPool": 319,
+      "crossPool": 1736,
+      "seed": 4,
+      "withinSizeOnly": 0.25,
+      "withinStratified": 0.25,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2016-08-03",
+      "matchedRows": 348,
+      "matchedPositives": 29,
+      "withinPool": 348,
+      "crossPool": 1807,
+      "seed": 0,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.2,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2016-08-03",
+      "matchedRows": 348,
+      "matchedPositives": 29,
+      "withinPool": 348,
+      "crossPool": 1807,
+      "seed": 1,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2016-08-03",
+      "matchedRows": 348,
+      "matchedPositives": 29,
+      "withinPool": 348,
+      "crossPool": 1807,
+      "seed": 2,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2016-08-03",
+      "matchedRows": 348,
+      "matchedPositives": 29,
+      "withinPool": 348,
+      "crossPool": 1807,
+      "seed": 3,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2016-08-03",
+      "matchedRows": 348,
+      "matchedPositives": 29,
+      "withinPool": 348,
+      "crossPool": 1807,
+      "seed": 4,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2017-04-30",
+      "matchedRows": 426,
+      "matchedPositives": 29,
+      "withinPool": 435,
+      "crossPool": 2020,
+      "seed": 0,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.043478260869565216
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2017-04-30",
+      "matchedRows": 426,
+      "matchedPositives": 29,
+      "withinPool": 435,
+      "crossPool": 2020,
+      "seed": 1,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.043478260869565216
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2017-04-30",
+      "matchedRows": 426,
+      "matchedPositives": 29,
+      "withinPool": 435,
+      "crossPool": 2020,
+      "seed": 2,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.043478260869565216,
+      "crossStratified": 0.043478260869565216
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2017-04-30",
+      "matchedRows": 426,
+      "matchedPositives": 29,
+      "withinPool": 435,
+      "crossPool": 2020,
+      "seed": 3,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.043478260869565216,
+      "crossStratified": 0.043478260869565216
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2017-04-30",
+      "matchedRows": 426,
+      "matchedPositives": 29,
+      "withinPool": 435,
+      "crossPool": 2020,
+      "seed": 4,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.043478260869565216
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2017-07-29",
+      "matchedRows": 459,
+      "matchedPositives": 33,
+      "withinPool": 464,
+      "crossPool": 2091,
+      "seed": 0,
+      "withinSizeOnly": 0.25,
+      "withinStratified": 0.25,
+      "crossSizeOnly": 0.25,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2017-07-29",
+      "matchedRows": 459,
+      "matchedPositives": 33,
+      "withinPool": 464,
+      "crossPool": 2091,
+      "seed": 1,
+      "withinSizeOnly": 0.25,
+      "withinStratified": 0.25,
+      "crossSizeOnly": 0.25,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2017-07-29",
+      "matchedRows": 459,
+      "matchedPositives": 33,
+      "withinPool": 464,
+      "crossPool": 2091,
+      "seed": 2,
+      "withinSizeOnly": 0.25,
+      "withinStratified": 0.25,
+      "crossSizeOnly": 0.25,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2017-07-29",
+      "matchedRows": 459,
+      "matchedPositives": 33,
+      "withinPool": 464,
+      "crossPool": 2091,
+      "seed": 3,
+      "withinSizeOnly": 0.25,
+      "withinStratified": 0.25,
+      "crossSizeOnly": 0.25,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2017-07-29",
+      "matchedRows": 459,
+      "matchedPositives": 33,
+      "withinPool": 464,
+      "crossPool": 2091,
+      "seed": 4,
+      "withinSizeOnly": 0.25,
+      "withinStratified": 0.25,
+      "crossSizeOnly": 0.25,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2017-10-27",
+      "matchedRows": 482,
+      "matchedPositives": 50,
+      "withinPool": 493,
+      "crossPool": 2162,
+      "seed": 0,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2017-10-27",
+      "matchedRows": 482,
+      "matchedPositives": 50,
+      "withinPool": 493,
+      "crossPool": 2162,
+      "seed": 1,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2017-10-27",
+      "matchedRows": 482,
+      "matchedPositives": 50,
+      "withinPool": 493,
+      "crossPool": 2162,
+      "seed": 2,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2017-10-27",
+      "matchedRows": 482,
+      "matchedPositives": 50,
+      "withinPool": 493,
+      "crossPool": 2162,
+      "seed": 3,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:commons-fileupload",
+      "date": "2017-10-27",
+      "matchedRows": 482,
+      "matchedPositives": 50,
+      "withinPool": 493,
+      "crossPool": 2162,
+      "seed": 4,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2013-12-17",
+      "matchedRows": 81,
+      "matchedPositives": 3,
+      "withinPool": 90,
+      "crossPool": 1084,
+      "seed": 0,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.5,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2013-12-17",
+      "matchedRows": 81,
+      "matchedPositives": 3,
+      "withinPool": 90,
+      "crossPool": 1084,
+      "seed": 1,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.5,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2013-12-17",
+      "matchedRows": 81,
+      "matchedPositives": 3,
+      "withinPool": 90,
+      "crossPool": 1084,
+      "seed": 2,
+      "withinSizeOnly": 0.5,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.5,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2013-12-17",
+      "matchedRows": 81,
+      "matchedPositives": 3,
+      "withinPool": 90,
+      "crossPool": 1084,
+      "seed": 3,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.5,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2013-12-17",
+      "matchedRows": 81,
+      "matchedPositives": 3,
+      "withinPool": 90,
+      "crossPool": 1084,
+      "seed": 4,
+      "withinSizeOnly": 0.5,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.5,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2014-03-17",
+      "matchedRows": 113,
+      "matchedPositives": 12,
+      "withinPool": 113,
+      "crossPool": 1149,
+      "seed": 0,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2014-03-17",
+      "matchedRows": 113,
+      "matchedPositives": 12,
+      "withinPool": 113,
+      "crossPool": 1149,
+      "seed": 1,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2014-03-17",
+      "matchedRows": 113,
+      "matchedPositives": 12,
+      "withinPool": 113,
+      "crossPool": 1149,
+      "seed": 2,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2014-03-17",
+      "matchedRows": 113,
+      "matchedPositives": 12,
+      "withinPool": 113,
+      "crossPool": 1149,
+      "seed": 3,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2014-03-17",
+      "matchedRows": 113,
+      "matchedPositives": 12,
+      "withinPool": 113,
+      "crossPool": 1149,
+      "seed": 4,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2014-06-15",
+      "matchedRows": 129,
+      "matchedPositives": 7,
+      "withinPool": 136,
+      "crossPool": 1214,
+      "seed": 0,
+      "withinSizeOnly": 0.09090909090909091,
+      "withinStratified": 0.09090909090909091,
+      "crossSizeOnly": 0.09090909090909091,
+      "crossStratified": 0.09090909090909091
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2014-06-15",
+      "matchedRows": 129,
+      "matchedPositives": 7,
+      "withinPool": 136,
+      "crossPool": 1214,
+      "seed": 1,
+      "withinSizeOnly": 0.09090909090909091,
+      "withinStratified": 0.09090909090909091,
+      "crossSizeOnly": 0.09090909090909091,
+      "crossStratified": 0.09090909090909091
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2014-06-15",
+      "matchedRows": 129,
+      "matchedPositives": 7,
+      "withinPool": 136,
+      "crossPool": 1214,
+      "seed": 2,
+      "withinSizeOnly": 0.09090909090909091,
+      "withinStratified": 0.09090909090909091,
+      "crossSizeOnly": 0.09090909090909091,
+      "crossStratified": 0.09090909090909091
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2014-06-15",
+      "matchedRows": 129,
+      "matchedPositives": 7,
+      "withinPool": 136,
+      "crossPool": 1214,
+      "seed": 3,
+      "withinSizeOnly": 0.09090909090909091,
+      "withinStratified": 0.18181818181818182,
+      "crossSizeOnly": 0.09090909090909091,
+      "crossStratified": 0.09090909090909091
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2014-06-15",
+      "matchedRows": 129,
+      "matchedPositives": 7,
+      "withinPool": 136,
+      "crossPool": 1214,
+      "seed": 4,
+      "withinSizeOnly": 0.09090909090909091,
+      "withinStratified": 0.09090909090909091,
+      "crossSizeOnly": 0.09090909090909091,
+      "crossStratified": 0.09090909090909091
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2014-12-12",
+      "matchedRows": 182,
+      "matchedPositives": 31,
+      "withinPool": 182,
+      "crossPool": 1344,
+      "seed": 0,
+      "withinSizeOnly": 0.25,
+      "withinStratified": 0.25,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.25
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2014-12-12",
+      "matchedRows": 182,
+      "matchedPositives": 31,
+      "withinPool": 182,
+      "crossPool": 1344,
+      "seed": 1,
+      "withinSizeOnly": 0.25,
+      "withinStratified": 0.25,
+      "crossSizeOnly": 0.25,
+      "crossStratified": 0.25
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2014-12-12",
+      "matchedRows": 182,
+      "matchedPositives": 31,
+      "withinPool": 182,
+      "crossPool": 1344,
+      "seed": 2,
+      "withinSizeOnly": 0.25,
+      "withinStratified": 0.25,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.25
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2014-12-12",
+      "matchedRows": 182,
+      "matchedPositives": 31,
+      "withinPool": 182,
+      "crossPool": 1344,
+      "seed": 3,
+      "withinSizeOnly": 0.25,
+      "withinStratified": 0.25,
+      "crossSizeOnly": 0.25,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2014-12-12",
+      "matchedRows": 182,
+      "matchedPositives": 31,
+      "withinPool": 182,
+      "crossPool": 1344,
+      "seed": 4,
+      "withinSizeOnly": 0.25,
+      "withinStratified": 0.25,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.25
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2015-03-12",
+      "matchedRows": 206,
+      "matchedPositives": 31,
+      "withinPool": 206,
+      "crossPool": 1409,
+      "seed": 0,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.2857142857142857,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2015-03-12",
+      "matchedRows": 206,
+      "matchedPositives": 31,
+      "withinPool": 206,
+      "crossPool": 1409,
+      "seed": 1,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.14285714285714285,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2015-03-12",
+      "matchedRows": 206,
+      "matchedPositives": 31,
+      "withinPool": 206,
+      "crossPool": 1409,
+      "seed": 2,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.14285714285714285
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2015-03-12",
+      "matchedRows": 206,
+      "matchedPositives": 31,
+      "withinPool": 206,
+      "crossPool": 1409,
+      "seed": 3,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.14285714285714285,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2015-03-12",
+      "matchedRows": 206,
+      "matchedPositives": 31,
+      "withinPool": 206,
+      "crossPool": 1409,
+      "seed": 4,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.2857142857142857,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2017-05-30",
+      "matchedRows": 471,
+      "matchedPositives": 35,
+      "withinPool": 478,
+      "crossPool": 2006,
+      "seed": 0,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2017-05-30",
+      "matchedRows": 471,
+      "matchedPositives": 35,
+      "withinPool": 478,
+      "crossPool": 2006,
+      "seed": 1,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.2727272727272727,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2017-05-30",
+      "matchedRows": 471,
+      "matchedPositives": 35,
+      "withinPool": 478,
+      "crossPool": 2006,
+      "seed": 2,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.2727272727272727,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2017-05-30",
+      "matchedRows": 471,
+      "matchedPositives": 35,
+      "withinPool": 478,
+      "crossPool": 2006,
+      "seed": 3,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    },
+    {
+      "project": "org.apache:dbutils",
+      "date": "2017-05-30",
+      "matchedRows": 471,
+      "matchedPositives": 35,
+      "withinPool": 478,
+      "crossPool": 2006,
+      "seed": 4,
+      "withinSizeOnly": 0.0,
+      "withinStratified": 0.0,
+      "crossSizeOnly": 0.0,
+      "crossStratified": 0.0
+    }
+  ]
+}

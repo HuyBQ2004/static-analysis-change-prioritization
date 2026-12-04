@@ -1,0 +1,142 @@
+[
+  {
+    "project": "org.apache:dbutils",
+    "commits": 789,
+    "commitsFound": 789,
+    "distinctChanges": 1243,
+    "issues": 614,
+    "matchedIssues": 424,
+    "snapshots": 20,
+    "selected": true,
+    "firstChange": "2003-11-02",
+    "lastChange": "2021-07-10",
+    "lastAnalysis": "2017-05-30",
+    "szz": {
+      "links": 76,
+      "inducing": 45,
+      "joinedFixes": 18,
+      "joinedInducing": 45,
+      "strictlyOrderedLinks": 76
+    }
+  },
+  {
+    "project": "org.apache:commons-fileupload",
+    "commits": 1180,
+    "commitsFound": 1180,
+    "distinctChanges": 1623,
+    "issues": 673,
+    "matchedIssues": 621,
+    "snapshots": 19,
+    "selected": true,
+    "firstChange": "2002-03-24",
+    "lastChange": "2021-09-25",
+    "lastAnalysis": "2017-12-05",
+    "szz": {
+      "links": 203,
+      "inducing": 119,
+      "joinedFixes": 29,
+      "joinedInducing": 119,
+      "strictlyOrderedLinks": 203
+    }
+  },
+  {
+    "project": "org.apache:commons-exec",
+    "commits": 700,
+    "commitsFound": 700,
+    "distinctChanges": 968,
+    "issues": 743,
+    "matchedIssues": 743,
+    "snapshots": 51,
+    "selected": true,
+    "firstChange": "2005-08-05",
+    "lastChange": "2021-03-05",
+    "lastAnalysis": "2018-05-15",
+    "szz": {
+      "links": 0,
+      "inducing": 0,
+      "joinedFixes": 0,
+      "joinedInducing": 0,
+      "strictlyOrderedLinks": null
+    }
+  },
+  {
+    "project": "org.apache:zookeeper",
+    "commits": 2361,
+    "commitsFound": 2361,
+    "distinctChanges": 12384,
+    "issues": 4509,
+    "matchedIssues": 4509,
+    "snapshots": 9,
+    "selected": true,
+    "firstChange": "2007-11-03",
+    "lastChange": "2021-09-27",
+    "lastAnalysis": "2016-12-21",
+    "szz": {
+      "links": 7377,
+      "inducing": 1103,
+      "joinedFixes": 859,
+      "joinedInducing": 1103,
+      "strictlyOrderedLinks": 7343
+    }
+  },
+  {
+    "project": "org.apache:httpcore",
+    "commits": 3604,
+    "commitsFound": 3604,
+    "distinctChanges": 26974,
+    "issues": 8880,
+    "matchedIssues": 8880,
+    "snapshots": 46,
+    "selected": true,
+    "firstChange": "2005-02-19",
+    "lastChange": "2021-09-29",
+    "lastAnalysis": "2017-05-09",
+    "szz": {
+      "links": 853,
+      "inducing": 493,
+      "joinedFixes": 186,
+      "joinedInducing": 493,
+      "strictlyOrderedLinks": 853
+    }
+  },
+  {
+    "project": "org.apache:batik",
+    "commits": 7015,
+    "commitsFound": 3524,
+    "distinctChanges": 30356,
+    "issues": 24768,
+    "matchedIssues": 24762,
+    "snapshots": 7,
+    "selected": false,
+    "firstChange": "2000-10-10",
+    "lastChange": "2020-10-15",
+    "lastAnalysis": "2002-08-13",
+    "szz": {
+      "links": 775,
+      "inducing": 492,
+      "joinedFixes": 33,
+      "joinedInducing": 492,
+      "strictlyOrderedLinks": 775
+    }
+  },
+  {
+    "project": "org.apache:archiva",
+    "commits": 8695,
+    "commitsFound": 8695,
+    "distinctChanges": 28593,
+    "issues": 55469,
+    "matchedIssues": 55465,
+    "snapshots": 25,
+    "selected": true,
+    "firstChange": "2005-11-29",
+    "lastChange": "2021-08-31",
+    "lastAnalysis": "2012-02-24",
+    "szz": {
+      "links": 2862,
+      "inducing": 1297,
+      "joinedFixes": 402,
+      "joinedInducing": 1297,
+      "strictlyOrderedLinks": 2854
+    }
+  }
+]

@@ -1,0 +1,5 @@
+project,start,end,dates,median_candidates,mean_positive_rate,median_pastChanges,median_debtCount,median_oldestDebtDays,median_severity
+org.apache:archiva,2006-02-28,2012-01-28,25,291,0.4961891769582234,1,5,524,3
+org.apache:codec,2006-07-28,2018-05-26,35,82,0.367246247234937,0,4,1642,3
+org.apache:httpcore,2006-02-15,2017-03-19,43,261,0.41735634099655144,0,2,1524,3
+org.apache:zookeeper,2014-10-22,2016-10-11,9,351,0.12640068138528698,0,6,450,3

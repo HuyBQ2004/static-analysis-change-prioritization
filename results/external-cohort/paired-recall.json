@@ -1,0 +1,1383 @@
+{
+  "budget": 0.1,
+  "input_sha256": {
+    "results\\holdout\\codec.json": "1f9ff3cfdeed783dd7a9a97718949ba02853ad83fc02f90a0f588f136dc3536c",
+    "results\\external-cohort\\evaluation.json": "51eb52ce7e8028800a2f0d76242f02bd8160ec1dba2780b72631820b6f3c9df2"
+  },
+  "draws": 5000,
+  "seed": 20261129,
+  "primary_block": 3,
+  "block_results": {
+    "1": [
+      {
+        "model": "historyAge",
+        "baseline": "history",
+        "projects": [
+          {
+            "project": "org.apache:archiva",
+            "snapshots": 25,
+            "delta": 0.006210880948768626,
+            "interval": [
+              -0.009758264525423405,
+              0.022338325372066224
+            ],
+            "wins": 12,
+            "ties": 5,
+            "losses": 8
+          },
+          {
+            "project": "org.apache:codec",
+            "snapshots": 35,
+            "delta": 0.009269382360595468,
+            "interval": [
+              -0.022806376581334997,
+              0.0475519159522478
+            ],
+            "wins": 13,
+            "ties": 9,
+            "losses": 13
+          },
+          {
+            "project": "org.apache:httpcore",
+            "snapshots": 43,
+            "delta": -0.007614852523181288,
+            "interval": [
+              -0.018527537120431863,
+              0.0024885112568690556
+            ],
+            "wins": 15,
+            "ties": 7,
+            "losses": 21
+          },
+          {
+            "project": "org.apache:zookeeper",
+            "snapshots": 9,
+            "delta": -0.0017564598681588815,
+            "interval": [
+              -0.030072949392802105,
+              0.03210286688180411
+            ],
+            "wins": 2,
+            "ties": 1,
+            "losses": 6
+          }
+        ],
+        "macroDelta": 0.001527237729505981,
+        "macroInterval": [
+          -0.010745467108639531,
+          0.014480565223706002
+        ],
+        "leaveOneProjectOut": {
+          "org.apache:archiva": -3.397667691490059e-05,
+          "org.apache:codec": -0.0010534771475238479,
+          "org.apache:httpcore": 0.0045746011470684045,
+          "org.apache:zookeeper": 0.002621803595394269
+        }
+      },
+      {
+        "model": "historyAge",
+        "baseline": "debtCount",
+        "projects": [
+          {
+            "project": "org.apache:archiva",
+            "snapshots": 25,
+            "delta": 0.055129174983049894,
+            "interval": [
+              0.023812558688449795,
+              0.0901284856730897
+            ],
+            "wins": 12,
+            "ties": 9,
+            "losses": 4
+          },
+          {
+            "project": "org.apache:codec",
+            "snapshots": 35,
+            "delta": 0.011666699822123773,
+            "interval": [
+              -0.02847634209778511,
+              0.05744162044284823
+            ],
+            "wins": 8,
+            "ties": 20,
+            "losses": 7
+          },
+          {
+            "project": "org.apache:httpcore",
+            "snapshots": 43,
+            "delta": 0.0628370727589327,
+            "interval": [
+              0.03937516072886095,
+              0.08761879742530101
+            ],
+            "wins": 30,
+            "ties": 5,
+            "losses": 8
+          },
+          {
+            "project": "org.apache:zookeeper",
+            "snapshots": 9,
+            "delta": -0.12323678411695141,
+            "interval": [
+              -0.21250632289538024,
+              -0.04949028308672436
+            ],
+            "wins": 2,
+            "ties": 0,
+            "losses": 7
+          }
+        ],
+        "macroDelta": 0.0015990408617887401,
+        "macroInterval": [
+          -0.025305523985265505,
+          0.02596228749434281
+        ],
+        "leaveOneProjectOut": {
+          "org.apache:archiva": -0.016244337178631645,
+          "org.apache:codec": -0.0017568454583229375,
+          "org.apache:httpcore": -0.018813636437259248,
+          "org.apache:zookeeper": 0.04321098252136879
+        }
+      },
+      {
+        "model": "historyAge",
+        "baseline": "severity",
+        "projects": [
+          {
+            "project": "org.apache:archiva",
+            "snapshots": 25,
+            "delta": 0.06184057503171238,
+            "interval": [
+              0.024542847742142944,
+              0.10200663249235808
+            ],
+            "wins": 14,
+            "ties": 4,
+            "losses": 7
+          },
+          {
+            "project": "org.apache:codec",
+            "snapshots": 35,
+            "delta": -0.005055620231029675,
+            "interval": [
+              -0.08276082138381885,
+              0.058086962485547386
+            ],
+            "wins": 14,
+            "ties": 11,
+            "losses": 10
+          },
+          {
+            "project": "org.apache:httpcore",
+            "snapshots": 43,
+            "delta": 0.06563773760417656,
+            "interval": [
+              0.04317035449930597,
+              0.08850801476645773
+            ],
+            "wins": 32,
+            "ties": 3,
+            "losses": 8
+          },
+          {
+            "project": "org.apache:zookeeper",
+            "snapshots": 9,
+            "delta": 0.017018084689105328,
+            "interval": [
+              -0.05468474693345813,
+              0.08768764717321198
+            ],
+            "wins": 5,
+            "ties": 0,
+            "losses": 4
+          }
+        ],
+        "macroDelta": 0.034860194273491144,
+        "macroInterval": [
+          0.007190247020424176,
+          0.06114083588233319
+        ],
+        "leaveOneProjectOut": {
+          "org.apache:archiva": 0.025866734020750737,
+          "org.apache:codec": 0.048165465774998084,
+          "org.apache:httpcore": 0.024601013163262676,
+          "org.apache:zookeeper": 0.04080756413495309
+        }
+      },
+      {
+        "model": "sonarOnly",
+        "baseline": "history",
+        "projects": [
+          {
+            "project": "org.apache:archiva",
+            "snapshots": 25,
+            "delta": -0.032178272950869155,
+            "interval": [
+              -0.06559163721173446,
+              -0.00030276218653925706
+            ],
+            "wins": 8,
+            "ties": 4,
+            "losses": 13
+          },
+          {
+            "project": "org.apache:codec",
+            "snapshots": 35,
+            "delta": 0.06766354523817733,
+            "interval": [
+              0.0035803783051660113,
+              0.1506142543507382
+            ],
+            "wins": 18,
+            "ties": 7,
+            "losses": 10
+          },
+          {
+            "project": "org.apache:httpcore",
+            "snapshots": 43,
+            "delta": -0.06694697740486216,
+            "interval": [
+              -0.0902644473987996,
+              -0.04453939349442017
+            ],
+            "wins": 4,
+            "ties": 3,
+            "losses": 36
+          },
+          {
+            "project": "org.apache:zookeeper",
+            "snapshots": 9,
+            "delta": 0.14336701381558783,
+            "interval": [
+              0.07420902176692143,
+              0.2230238725064153
+            ],
+            "wins": 9,
+            "ties": 0,
+            "losses": 0
+          }
+        ],
+        "macroDelta": 0.027976327174508462,
+        "macroInterval": [
+          0.0023323739532043882,
+          0.05689432940185972
+        ],
+        "leaveOneProjectOut": {
+          "org.apache:archiva": 0.04802786054963434,
+          "org.apache:codec": 0.014747254486618839,
+          "org.apache:httpcore": 0.059617428700965334,
+          "org.apache:zookeeper": -0.010487235039184662
+        }
+      },
+      {
+        "model": "sonarOnly",
+        "baseline": "debtCount",
+        "projects": [
+          {
+            "project": "org.apache:archiva",
+            "snapshots": 25,
+            "delta": 0.016740021083412115,
+            "interval": [
+              -0.0025350827449214554,
+              0.03611448004585888
+            ],
+            "wins": 10,
+            "ties": 11,
+            "losses": 4
+          },
+          {
+            "project": "org.apache:codec",
+            "snapshots": 35,
+            "delta": 0.07006086269970564,
+            "interval": [
+              0.00938416349144031,
+              0.14887499446263366
+            ],
+            "wins": 12,
+            "ties": 19,
+            "losses": 4
+          },
+          {
+            "project": "org.apache:httpcore",
+            "snapshots": 43,
+            "delta": 0.0035049478772518215,
+            "interval": [
+              -0.009801961814062836,
+              0.016886523393721008
+            ],
+            "wins": 16,
+            "ties": 9,
+            "losses": 18
+          },
+          {
+            "project": "org.apache:zookeeper",
+            "snapshots": 9,
+            "delta": 0.02188668956679531,
+            "interval": [
+              -0.017152412045009537,
+              0.07622205198047893
+            ],
+            "wins": 2,
+            "ties": 2,
+            "losses": 5
+          }
+        ],
+        "macroDelta": 0.028048130306791222,
+        "macroInterval": [
+          0.007684278464878985,
+          0.051848147901438525
+        ],
+        "leaveOneProjectOut": {
+          "org.apache:archiva": 0.03181750004791759,
+          "org.apache:codec": 0.014043886175819748,
+          "org.apache:httpcore": 0.036229191116637686,
+          "org.apache:zookeeper": 0.03010194388678986
+        }
+      },
+      {
+        "model": "sonarOnly",
+        "baseline": "severity",
+        "projects": [
+          {
+            "project": "org.apache:archiva",
+            "snapshots": 25,
+            "delta": 0.023451421132074594,
+            "interval": [
+              -0.01268510097022121,
+              0.06695616723928324
+            ],
+            "wins": 12,
+            "ties": 4,
+            "losses": 9
+          },
+          {
+            "project": "org.apache:codec",
+            "snapshots": 35,
+            "delta": 0.05333854264655219,
+            "interval": [
+              -0.04943674985992334,
+              0.15080185589105005
+            ],
+            "wins": 14,
+            "ties": 10,
+            "losses": 11
+          },
+          {
+            "project": "org.apache:httpcore",
+            "snapshots": 43,
+            "delta": 0.006305612722495677,
+            "interval": [
+              -0.009622479884014358,
+              0.021803724785926695
+            ],
+            "wins": 21,
+            "ties": 4,
+            "losses": 18
+          },
+          {
+            "project": "org.apache:zookeeper",
+            "snapshots": 9,
+            "delta": 0.16214155837285205,
+            "interval": [
+              0.07589755849729786,
+              0.261805620546749
+            ],
+            "wins": 8,
+            "ties": 0,
+            "losses": 1
+          }
+        ],
+        "macroDelta": 0.061309283718493625,
+        "macroInterval": [
+          0.025904970311468878,
+          0.09691086924461657
+        ],
+        "leaveOneProjectOut": {
+          "org.apache:archiva": 0.07392857124729997,
+          "org.apache:codec": 0.06396619740914078,
+          "org.apache:httpcore": 0.0796438407171596,
+          "org.apache:zookeeper": 0.027698525500374153
+        }
+      },
+      {
+        "model": "all",
+        "baseline": "history",
+        "projects": [
+          {
+            "project": "org.apache:archiva",
+            "snapshots": 25,
+            "delta": -0.003801997911548512,
+            "interval": [
+              -0.028370809653720703,
+              0.021894864382056577
+            ],
+            "wins": 7,
+            "ties": 5,
+            "losses": 13
+          },
+          {
+            "project": "org.apache:codec",
+            "snapshots": 35,
+            "delta": 0.042502043290961106,
+            "interval": [
+              -0.01255586995805777,
+              0.12080747384296749
+            ],
+            "wins": 16,
+            "ties": 8,
+            "losses": 11
+          },
+          {
+            "project": "org.apache:httpcore",
+            "snapshots": 43,
+            "delta": -0.036104850664668606,
+            "interval": [
+              -0.058100893276858565,
+              -0.015469345028389297
+            ],
+            "wins": 8,
+            "ties": 5,
+            "losses": 30
+          },
+          {
+            "project": "org.apache:zookeeper",
+            "snapshots": 9,
+            "delta": 0.1122075120678508,
+            "interval": [
+              0.04392818913155842,
+              0.1917675107596633
+            ],
+            "wins": 7,
+            "ties": 0,
+            "losses": 2
+          }
+        ],
+        "macroDelta": 0.028700676695648696,
+        "macroInterval": [
+          0.004457013435445099,
+          0.05629632265437934
+        ],
+        "leaveOneProjectOut": {
+          "org.apache:archiva": 0.03953490156471443,
+          "org.apache:codec": 0.024100221163877895,
+          "org.apache:httpcore": 0.0503025191490878,
+          "org.apache:zookeeper": 0.0008650649049146626
+        }
+      }
+    ],
+    "3": [
+      {
+        "model": "historyAge",
+        "baseline": "history",
+        "projects": [
+          {
+            "project": "org.apache:archiva",
+            "snapshots": 25,
+            "delta": 0.006210880948768626,
+            "interval": [
+              -0.006436420038012478,
+              0.020552320205431296
+            ],
+            "wins": 12,
+            "ties": 5,
+            "losses": 8
+          },
+          {
+            "project": "org.apache:codec",
+            "snapshots": 35,
+            "delta": 0.009269382360595468,
+            "interval": [
+              -0.023245828591442835,
+              0.04869356668192868
+            ],
+            "wins": 13,
+            "ties": 9,
+            "losses": 13
+          },
+          {
+            "project": "org.apache:httpcore",
+            "snapshots": 43,
+            "delta": -0.007614852523181288,
+            "interval": [
+              -0.021654440295702432,
+              0.0035177035509223937
+            ],
+            "wins": 15,
+            "ties": 7,
+            "losses": 21
+          },
+          {
+            "project": "org.apache:zookeeper",
+            "snapshots": 9,
+            "delta": -0.0017564598681588815,
+            "interval": [
+              -0.030298959284374545,
+              0.028353466398383393
+            ],
+            "wins": 2,
+            "ties": 1,
+            "losses": 6
+          }
+        ],
+        "macroDelta": 0.001527237729505981,
+        "macroInterval": [
+          -0.010845963944464333,
+          0.014499376856358326
+        ],
+        "leaveOneProjectOut": {
+          "org.apache:archiva": -3.397667691490059e-05,
+          "org.apache:codec": -0.0010534771475238479,
+          "org.apache:httpcore": 0.0045746011470684045,
+          "org.apache:zookeeper": 0.002621803595394269
+        }
+      },
+      {
+        "model": "historyAge",
+        "baseline": "debtCount",
+        "projects": [
+          {
+            "project": "org.apache:archiva",
+            "snapshots": 25,
+            "delta": 0.055129174983049894,
+            "interval": [
+              0.024361672464937867,
+              0.08771561223563806
+            ],
+            "wins": 12,
+            "ties": 9,
+            "losses": 4
+          },
+          {
+            "project": "org.apache:codec",
+            "snapshots": 35,
+            "delta": 0.011666699822123773,
+            "interval": [
+              -0.02718890362695433,
+              0.056791050306415757
+            ],
+            "wins": 8,
+            "ties": 20,
+            "losses": 7
+          },
+          {
+            "project": "org.apache:httpcore",
+            "snapshots": 43,
+            "delta": 0.0628370727589327,
+            "interval": [
+              0.03973913431748162,
+              0.08479975263673518
+            ],
+            "wins": 30,
+            "ties": 5,
+            "losses": 8
+          },
+          {
+            "project": "org.apache:zookeeper",
+            "snapshots": 9,
+            "delta": -0.12323678411695141,
+            "interval": [
+              -0.2173111258005876,
+              -0.05610919807333122
+            ],
+            "wins": 2,
+            "ties": 0,
+            "losses": 7
+          }
+        ],
+        "macroDelta": 0.0015990408617887401,
+        "macroInterval": [
+          -0.02509278501097024,
+          0.02535311155434794
+        ],
+        "leaveOneProjectOut": {
+          "org.apache:archiva": -0.016244337178631645,
+          "org.apache:codec": -0.0017568454583229375,
+          "org.apache:httpcore": -0.018813636437259248,
+          "org.apache:zookeeper": 0.04321098252136879
+        }
+      },
+      {
+        "model": "historyAge",
+        "baseline": "severity",
+        "projects": [
+          {
+            "project": "org.apache:archiva",
+            "snapshots": 25,
+            "delta": 0.06184057503171238,
+            "interval": [
+              0.02608580725577987,
+              0.09649151214005634
+            ],
+            "wins": 14,
+            "ties": 4,
+            "losses": 7
+          },
+          {
+            "project": "org.apache:codec",
+            "snapshots": 35,
+            "delta": -0.005055620231029675,
+            "interval": [
+              -0.08043082222868485,
+              0.05887979233512708
+            ],
+            "wins": 14,
+            "ties": 11,
+            "losses": 10
+          },
+          {
+            "project": "org.apache:httpcore",
+            "snapshots": 43,
+            "delta": 0.06563773760417656,
+            "interval": [
+              0.04337372904410088,
+              0.08856487102520968
+            ],
+            "wins": 32,
+            "ties": 3,
+            "losses": 8
+          },
+          {
+            "project": "org.apache:zookeeper",
+            "snapshots": 9,
+            "delta": 0.017018084689105328,
+            "interval": [
+              -0.04608968974644699,
+              0.06258324792583589
+            ],
+            "wins": 5,
+            "ties": 0,
+            "losses": 4
+          }
+        ],
+        "macroDelta": 0.034860194273491144,
+        "macroInterval": [
+          0.008979384379898463,
+          0.0584050313559756
+        ],
+        "leaveOneProjectOut": {
+          "org.apache:archiva": 0.025866734020750737,
+          "org.apache:codec": 0.048165465774998084,
+          "org.apache:httpcore": 0.024601013163262676,
+          "org.apache:zookeeper": 0.04080756413495309
+        }
+      },
+      {
+        "model": "sonarOnly",
+        "baseline": "history",
+        "projects": [
+          {
+            "project": "org.apache:archiva",
+            "snapshots": 25,
+            "delta": -0.032178272950869155,
+            "interval": [
+              -0.06343791894739383,
+              -0.0015196582320868715
+            ],
+            "wins": 8,
+            "ties": 4,
+            "losses": 13
+          },
+          {
+            "project": "org.apache:codec",
+            "snapshots": 35,
+            "delta": 0.06766354523817733,
+            "interval": [
+              0.007502578622212609,
+              0.13571965300073352
+            ],
+            "wins": 18,
+            "ties": 7,
+            "losses": 10
+          },
+          {
+            "project": "org.apache:httpcore",
+            "snapshots": 43,
+            "delta": -0.06694697740486216,
+            "interval": [
+              -0.09012535835354579,
+              -0.04564176234833482
+            ],
+            "wins": 4,
+            "ties": 3,
+            "losses": 36
+          },
+          {
+            "project": "org.apache:zookeeper",
+            "snapshots": 9,
+            "delta": 0.14336701381558783,
+            "interval": [
+              0.08340978174381723,
+              0.21035692803835948
+            ],
+            "wins": 9,
+            "ties": 0,
+            "losses": 0
+          }
+        ],
+        "macroDelta": 0.027976327174508462,
+        "macroInterval": [
+          0.004016334230972722,
+          0.0551430279586337
+        ],
+        "leaveOneProjectOut": {
+          "org.apache:archiva": 0.04802786054963434,
+          "org.apache:codec": 0.014747254486618839,
+          "org.apache:httpcore": 0.059617428700965334,
+          "org.apache:zookeeper": -0.010487235039184662
+        }
+      },
+      {
+        "model": "sonarOnly",
+        "baseline": "debtCount",
+        "projects": [
+          {
+            "project": "org.apache:archiva",
+            "snapshots": 25,
+            "delta": 0.016740021083412115,
+            "interval": [
+              -0.003391166706852188,
+              0.038067448584501104
+            ],
+            "wins": 10,
+            "ties": 11,
+            "losses": 4
+          },
+          {
+            "project": "org.apache:codec",
+            "snapshots": 35,
+            "delta": 0.07006086269970564,
+            "interval": [
+              0.017642236203553548,
+              0.13478177795557217
+            ],
+            "wins": 12,
+            "ties": 19,
+            "losses": 4
+          },
+          {
+            "project": "org.apache:httpcore",
+            "snapshots": 43,
+            "delta": 0.0035049478772518215,
+            "interval": [
+              -0.013648078929441712,
+              0.01987468497266407
+            ],
+            "wins": 16,
+            "ties": 9,
+            "losses": 18
+          },
+          {
+            "project": "org.apache:zookeeper",
+            "snapshots": 9,
+            "delta": 0.02188668956679531,
+            "interval": [
+              -0.01143914964139683,
+              0.054788210670563595
+            ],
+            "wins": 2,
+            "ties": 2,
+            "losses": 5
+          }
+        ],
+        "macroDelta": 0.028048130306791222,
+        "macroInterval": [
+          0.010477881853282233,
+          0.0471239143711701
+        ],
+        "leaveOneProjectOut": {
+          "org.apache:archiva": 0.03181750004791759,
+          "org.apache:codec": 0.014043886175819748,
+          "org.apache:httpcore": 0.036229191116637686,
+          "org.apache:zookeeper": 0.03010194388678986
+        }
+      },
+      {
+        "model": "sonarOnly",
+        "baseline": "severity",
+        "projects": [
+          {
+            "project": "org.apache:archiva",
+            "snapshots": 25,
+            "delta": 0.023451421132074594,
+            "interval": [
+              -0.013960571371812844,
+              0.06880807833571168
+            ],
+            "wins": 12,
+            "ties": 4,
+            "losses": 9
+          },
+          {
+            "project": "org.apache:codec",
+            "snapshots": 35,
+            "delta": 0.05333854264655219,
+            "interval": [
+              -0.03229412764313945,
+              0.1270736946701405
+            ],
+            "wins": 14,
+            "ties": 10,
+            "losses": 11
+          },
+          {
+            "project": "org.apache:httpcore",
+            "snapshots": 43,
+            "delta": 0.006305612722495677,
+            "interval": [
+              -0.012992130434213689,
+              0.026006300098912118
+            ],
+            "wins": 21,
+            "ties": 4,
+            "losses": 18
+          },
+          {
+            "project": "org.apache:zookeeper",
+            "snapshots": 9,
+            "delta": 0.16214155837285205,
+            "interval": [
+              0.11517217266711526,
+              0.2295288985473453
+            ],
+            "wins": 8,
+            "ties": 0,
+            "losses": 1
+          }
+        ],
+        "macroDelta": 0.061309283718493625,
+        "macroInterval": [
+          0.03371762857850964,
+          0.08818575208622537
+        ],
+        "leaveOneProjectOut": {
+          "org.apache:archiva": 0.07392857124729997,
+          "org.apache:codec": 0.06396619740914078,
+          "org.apache:httpcore": 0.0796438407171596,
+          "org.apache:zookeeper": 0.027698525500374153
+        }
+      },
+      {
+        "model": "all",
+        "baseline": "history",
+        "projects": [
+          {
+            "project": "org.apache:archiva",
+            "snapshots": 25,
+            "delta": -0.003801997911548512,
+            "interval": [
+              -0.02696651165785411,
+              0.02294313702148746
+            ],
+            "wins": 7,
+            "ties": 5,
+            "losses": 13
+          },
+          {
+            "project": "org.apache:codec",
+            "snapshots": 35,
+            "delta": 0.042502043290961106,
+            "interval": [
+              -0.010904672321012178,
+              0.10718580620572755
+            ],
+            "wins": 16,
+            "ties": 8,
+            "losses": 11
+          },
+          {
+            "project": "org.apache:httpcore",
+            "snapshots": 43,
+            "delta": -0.036104850664668606,
+            "interval": [
+              -0.057518298228060406,
+              -0.016574290849816542
+            ],
+            "wins": 8,
+            "ties": 5,
+            "losses": 30
+          },
+          {
+            "project": "org.apache:zookeeper",
+            "snapshots": 9,
+            "delta": 0.1122075120678508,
+            "interval": [
+              0.056967546697989146,
+              0.1727344732285038
+            ],
+            "wins": 7,
+            "ties": 0,
+            "losses": 2
+          }
+        ],
+        "macroDelta": 0.028700676695648696,
+        "macroInterval": [
+          0.006856230767713802,
+          0.052671424336506366
+        ],
+        "leaveOneProjectOut": {
+          "org.apache:archiva": 0.03953490156471443,
+          "org.apache:codec": 0.024100221163877895,
+          "org.apache:httpcore": 0.0503025191490878,
+          "org.apache:zookeeper": 0.0008650649049146626
+        }
+      }
+    ],
+    "6": [
+      {
+        "model": "historyAge",
+        "baseline": "history",
+        "projects": [
+          {
+            "project": "org.apache:archiva",
+            "snapshots": 25,
+            "delta": 0.006210880948768626,
+            "interval": [
+              -0.003990002267038253,
+              0.016451286486132886
+            ],
+            "wins": 12,
+            "ties": 5,
+            "losses": 8
+          },
+          {
+            "project": "org.apache:codec",
+            "snapshots": 35,
+            "delta": 0.009269382360595468,
+            "interval": [
+              -0.02245961807080403,
+              0.042230609247430544
+            ],
+            "wins": 13,
+            "ties": 9,
+            "losses": 13
+          },
+          {
+            "project": "org.apache:httpcore",
+            "snapshots": 43,
+            "delta": -0.007614852523181288,
+            "interval": [
+              -0.02277395242718853,
+              0.004579877662513752
+            ],
+            "wins": 15,
+            "ties": 7,
+            "losses": 21
+          },
+          {
+            "project": "org.apache:zookeeper",
+            "snapshots": 9,
+            "delta": -0.0017564598681588815,
+            "interval": [
+              -0.026926062198571375,
+              0.023413142462253612
+            ],
+            "wins": 2,
+            "ties": 1,
+            "losses": 6
+          }
+        ],
+        "macroDelta": 0.001527237729505981,
+        "macroInterval": [
+          -0.009538727344186992,
+          0.012599842307155704
+        ],
+        "leaveOneProjectOut": {
+          "org.apache:archiva": -3.397667691490059e-05,
+          "org.apache:codec": -0.0010534771475238479,
+          "org.apache:httpcore": 0.0045746011470684045,
+          "org.apache:zookeeper": 0.002621803595394269
+        }
+      },
+      {
+        "model": "historyAge",
+        "baseline": "debtCount",
+        "projects": [
+          {
+            "project": "org.apache:archiva",
+            "snapshots": 25,
+            "delta": 0.055129174983049894,
+            "interval": [
+              0.02486876082485954,
+              0.08491676702508984
+            ],
+            "wins": 12,
+            "ties": 9,
+            "losses": 4
+          },
+          {
+            "project": "org.apache:codec",
+            "snapshots": 35,
+            "delta": 0.011666699822123773,
+            "interval": [
+              -0.03150041537463897,
+              0.05613331194726544
+            ],
+            "wins": 8,
+            "ties": 20,
+            "losses": 7
+          },
+          {
+            "project": "org.apache:httpcore",
+            "snapshots": 43,
+            "delta": 0.0628370727589327,
+            "interval": [
+              0.04194641705211603,
+              0.08242952482813877
+            ],
+            "wins": 30,
+            "ties": 5,
+            "losses": 8
+          },
+          {
+            "project": "org.apache:zookeeper",
+            "snapshots": 9,
+            "delta": -0.12323678411695141,
+            "interval": [
+              -0.18649487645236823,
+              -0.06005340201753516
+            ],
+            "wins": 2,
+            "ties": 0,
+            "losses": 7
+          }
+        ],
+        "macroDelta": 0.0015990408617887401,
+        "macroInterval": [
+          -0.020830514251648943,
+          0.023785199341455388
+        ],
+        "leaveOneProjectOut": {
+          "org.apache:archiva": -0.016244337178631645,
+          "org.apache:codec": -0.0017568454583229375,
+          "org.apache:httpcore": -0.018813636437259248,
+          "org.apache:zookeeper": 0.04321098252136879
+        }
+      },
+      {
+        "model": "historyAge",
+        "baseline": "severity",
+        "projects": [
+          {
+            "project": "org.apache:archiva",
+            "snapshots": 25,
+            "delta": 0.06184057503171238,
+            "interval": [
+              0.02347000219770665,
+              0.09952496323081099
+            ],
+            "wins": 14,
+            "ties": 4,
+            "losses": 7
+          },
+          {
+            "project": "org.apache:codec",
+            "snapshots": 35,
+            "delta": -0.005055620231029675,
+            "interval": [
+              -0.08020387171529816,
+              0.051279095146213725
+            ],
+            "wins": 14,
+            "ties": 11,
+            "losses": 10
+          },
+          {
+            "project": "org.apache:httpcore",
+            "snapshots": 43,
+            "delta": 0.06563773760417656,
+            "interval": [
+              0.04073289140373361,
+              0.08885175601327665
+            ],
+            "wins": 32,
+            "ties": 3,
+            "losses": 8
+          },
+          {
+            "project": "org.apache:zookeeper",
+            "snapshots": 9,
+            "delta": 0.017018084689105328,
+            "interval": [
+              -0.028916649087491496,
+              0.06275917113308051
+            ],
+            "wins": 5,
+            "ties": 0,
+            "losses": 4
+          }
+        ],
+        "macroDelta": 0.034860194273491144,
+        "macroInterval": [
+          0.009956307032182738,
+          0.057302415872734436
+        ],
+        "leaveOneProjectOut": {
+          "org.apache:archiva": 0.025866734020750737,
+          "org.apache:codec": 0.048165465774998084,
+          "org.apache:httpcore": 0.024601013163262676,
+          "org.apache:zookeeper": 0.04080756413495309
+        }
+      },
+      {
+        "model": "sonarOnly",
+        "baseline": "history",
+        "projects": [
+          {
+            "project": "org.apache:archiva",
+            "snapshots": 25,
+            "delta": -0.032178272950869155,
+            "interval": [
+              -0.057470967779878826,
+              -0.00830746983672152
+            ],
+            "wins": 8,
+            "ties": 4,
+            "losses": 13
+          },
+          {
+            "project": "org.apache:codec",
+            "snapshots": 35,
+            "delta": 0.06766354523817733,
+            "interval": [
+              0.015606628349854143,
+              0.11828440361570751
+            ],
+            "wins": 18,
+            "ties": 7,
+            "losses": 10
+          },
+          {
+            "project": "org.apache:httpcore",
+            "snapshots": 43,
+            "delta": -0.06694697740486216,
+            "interval": [
+              -0.09029508443821374,
+              -0.043891949337423915
+            ],
+            "wins": 4,
+            "ties": 3,
+            "losses": 36
+          },
+          {
+            "project": "org.apache:zookeeper",
+            "snapshots": 9,
+            "delta": 0.14336701381558783,
+            "interval": [
+              0.08442254046822807,
+              0.2023114871629476
+            ],
+            "wins": 9,
+            "ties": 0,
+            "losses": 0
+          }
+        ],
+        "macroDelta": 0.027976327174508462,
+        "macroInterval": [
+          0.007401730995998425,
+          0.0481428371631182
+        ],
+        "leaveOneProjectOut": {
+          "org.apache:archiva": 0.04802786054963434,
+          "org.apache:codec": 0.014747254486618839,
+          "org.apache:httpcore": 0.059617428700965334,
+          "org.apache:zookeeper": -0.010487235039184662
+        }
+      },
+      {
+        "model": "sonarOnly",
+        "baseline": "debtCount",
+        "projects": [
+          {
+            "project": "org.apache:archiva",
+            "snapshots": 25,
+            "delta": 0.016740021083412115,
+            "interval": [
+              -0.004404621095750128,
+              0.036711757755423166
+            ],
+            "wins": 10,
+            "ties": 11,
+            "losses": 4
+          },
+          {
+            "project": "org.apache:codec",
+            "snapshots": 35,
+            "delta": 0.07006086269970564,
+            "interval": [
+              0.023777940465571225,
+              0.12199990687235167
+            ],
+            "wins": 12,
+            "ties": 19,
+            "losses": 4
+          },
+          {
+            "project": "org.apache:httpcore",
+            "snapshots": 43,
+            "delta": 0.0035049478772518215,
+            "interval": [
+              -0.015896480514852068,
+              0.024954318668859367
+            ],
+            "wins": 16,
+            "ties": 9,
+            "losses": 18
+          },
+          {
+            "project": "org.apache:zookeeper",
+            "snapshots": 9,
+            "delta": 0.02188668956679531,
+            "interval": [
+              -0.0021798903821375736,
+              0.0462065962065962
+            ],
+            "wins": 2,
+            "ties": 2,
+            "losses": 5
+          }
+        ],
+        "macroDelta": 0.028048130306791222,
+        "macroInterval": [
+          0.012971664792012314,
+          0.044570639004949605
+        ],
+        "leaveOneProjectOut": {
+          "org.apache:archiva": 0.03181750004791759,
+          "org.apache:codec": 0.014043886175819748,
+          "org.apache:httpcore": 0.036229191116637686,
+          "org.apache:zookeeper": 0.03010194388678986
+        }
+      },
+      {
+        "model": "sonarOnly",
+        "baseline": "severity",
+        "projects": [
+          {
+            "project": "org.apache:archiva",
+            "snapshots": 25,
+            "delta": 0.023451421132074594,
+            "interval": [
+              -0.011974338165566357,
+              0.07053738347270493
+            ],
+            "wins": 12,
+            "ties": 4,
+            "losses": 9
+          },
+          {
+            "project": "org.apache:codec",
+            "snapshots": 35,
+            "delta": 0.05333854264655219,
+            "interval": [
+              -0.011255363430777227,
+              0.1115883787398531
+            ],
+            "wins": 14,
+            "ties": 10,
+            "losses": 11
+          },
+          {
+            "project": "org.apache:httpcore",
+            "snapshots": 43,
+            "delta": 0.006305612722495677,
+            "interval": [
+              -0.018446683603134693,
+              0.03176607377634549
+            ],
+            "wins": 21,
+            "ties": 4,
+            "losses": 18
+          },
+          {
+            "project": "org.apache:zookeeper",
+            "snapshots": 9,
+            "delta": 0.16214155837285205,
+            "interval": [
+              0.11776022642789388,
+              0.20911094407858885
+            ],
+            "wins": 8,
+            "ties": 0,
+            "losses": 1
+          }
+        ],
+        "macroDelta": 0.061309283718493625,
+        "macroInterval": [
+          0.03930349032051788,
+          0.08454455400791583
+        ],
+        "leaveOneProjectOut": {
+          "org.apache:archiva": 0.07392857124729997,
+          "org.apache:codec": 0.06396619740914078,
+          "org.apache:httpcore": 0.0796438407171596,
+          "org.apache:zookeeper": 0.027698525500374153
+        }
+      },
+      {
+        "model": "all",
+        "baseline": "history",
+        "projects": [
+          {
+            "project": "org.apache:archiva",
+            "snapshots": 25,
+            "delta": -0.003801997911548512,
+            "interval": [
+              -0.022582994990807632,
+              0.015559417701960575
+            ],
+            "wins": 7,
+            "ties": 5,
+            "losses": 13
+          },
+          {
+            "project": "org.apache:codec",
+            "snapshots": 35,
+            "delta": 0.042502043290961106,
+            "interval": [
+              -0.0024042070103569737,
+              0.09618271720382934
+            ],
+            "wins": 16,
+            "ties": 8,
+            "losses": 11
+          },
+          {
+            "project": "org.apache:httpcore",
+            "snapshots": 43,
+            "delta": -0.036104850664668606,
+            "interval": [
+              -0.05675012539546613,
+              -0.013819377103541572
+            ],
+            "wins": 8,
+            "ties": 5,
+            "losses": 30
+          },
+          {
+            "project": "org.apache:zookeeper",
+            "snapshots": 9,
+            "delta": 0.1122075120678508,
+            "interval": [
+              0.0686326699446216,
+              0.15578235419108005
+            ],
+            "wins": 7,
+            "ties": 0,
+            "losses": 2
+          }
+        ],
+        "macroDelta": 0.028700676695648696,
+        "macroInterval": [
+          0.009896470905357932,
+          0.048248964847188644
+        ],
+        "leaveOneProjectOut": {
+          "org.apache:archiva": 0.03953490156471443,
+          "org.apache:codec": 0.024100221163877895,
+          "org.apache:httpcore": 0.0503025191490878,
+          "org.apache:zookeeper": 0.0008650649049146626
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+project,date,path,stratum,commit,rule,stored_line
+org.apache:archiva,2011-02-02,archiva-modules/archiva-web/archiva-webapp/src/test/java/org/apache/maven/archiva/web/action/admin/repositories/AddManagedRepositoryActionTest.java,without_matched_closure,86ed5afc5c2d795f0ada88bd563d13bd2dde0a92,,
+org.apache:archiva,2008-11-14,archiva-modules/archiva-web/archiva-rss/src/test/java/org/apache/archiva/rss/processor/NewVersionsOfArtifactRssFeedProcessorTest.java,matched_closure,6267a21d29f46ab7a7d17bdfcbc78aa9c87ff502,common-java:DuplicatedBlocks,
+org.apache:codec,2006-10-26,src/java/org/apache/commons/codec/net/BCodec.java,without_matched_closure,15194a9e772c4929ff008333d3537221095d6237,,
+org.apache:codec,2017-08-29,src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,matched_closure,8707fddee27d10bded0b3f814845b4a7dddf2776,squid:S2131,202.0
+org.apache:httpcore,2008-02-05,module-nio/src/test/java/org/apache/http/mockup/TestHttpClient.java,matched_closure,7d9c017e623de30cb49d6fd7bb9cd76cf6f8b892,squid:HiddenFieldCheck,124.0
+org.apache:httpcore,2009-04-30,httpcore-nio/src/test/java/org/apache/http/impl/nio/codecs/TestHttpMessageParser.java,without_matched_closure,93ec7e07996ece1bd4f3b4661f18925e4078cbe1,,
+org.apache:zookeeper,2016-07-13,src/java/main/org/apache/zookeeper/server/quorum/Leader.java,without_matched_closure,a9a0624823d0704b766e5208079c232dce8f25ea,,
+org.apache:zookeeper,2015-04-20,src/java/main/org/apache/zookeeper/server/quorum/QuorumPeer.java,matched_closure,c520e1e826d88955db7637a33cd4f20c20c0bd7a,squid:S00122,231.0
