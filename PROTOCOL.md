@@ -1,21 +1,34 @@
-﻿# Giao thức kiểm chứng trên Git và PMD
+# Git and PMD replication protocol
 
-## Câu hỏi và đầu ra chính
+## Research question
 
-Kiểm tra liệu xếp theo số cảnh báo phân tích tĩnh có thu hồi thêm tệp thực sự thay đổi so với xếp theo số commit gần đây, ở ngân sách chọn 10% số tệp. So sánh thêm baseline theo mức ưu tiên cao nhất của PMD. Giữ ngân sách 5% và 20% để kiểm tra độ nhạy. Các phát hiện PMD là thước đo quy ước của vấn đề mã nguồn và có thể bao gồm cả cảnh báo ngoài phạm vi nợ kỹ thuật.
+At an inspection budget of 10% of candidate files, does ranking files by their static analysis warning count recover more files that subsequently change than ranking them by their recent commit count? We also compare a baseline that ranks files by their highest-priority PMD warning. We repeat the comparison at 5% and 20% budgets to assess sensitivity. PMD findings serve as a proxy for source code issues and may include warnings outside the scope of technical debt.
 
-## Dự án và thời gian
+## Projects and observation windows
 
-Chọn jsoup và JFreeChart vì cả hai là kho Java công khai ngoài Technical Debt Dataset và có lịch sử mã sản xuất dưới src/main/java. Đây là mẫu thuận tiện gồm hai dự án. Manifest cố định đầu Git và tám mốc UTC, ngày 1/1 và 1/7 trong các năm 2022–2025. Chỉ dùng nhánh mặc định theo chuỗi first-parent, với thay đổi merge tính theo diff so với cha đầu. Chạy PMD 7.21.0 với Java quickstart tại commit lịch sử gần nhất thỏa cutoff. Báo cáo số tệp đã quét, tệp có cảnh báo và mọi phân tích lỗi. Tính các commit đổi đường dẫn Java trong 90 ngày trước và 90 ngày sau mốc. Đếm theo đường dẫn tại mốc, với giới hạn đã biết khi đổi tên hoặc chuyển vị trí tệp. Kết thúc nhãn phải nằm trong phạm vi lịch sử đã tải.
+We use a convenience sample of two public Java projects, jsoup and JFreeChart. Both are outside the Technical Debt Dataset and have production code under `src/main/java`. The manifest pins a Git revision for each project and specifies eight UTC cutoffs, January 1 and July 1 of each year from 2022 through 2025.
 
-## Phân tích
+Follow the default branch along its first-parent history. For a merge commit, measure changes against its first parent. At each cutoff, run PMD 7.21.0 with the Java quickstart ruleset on the latest eligible commit. Record the number of files scanned, the number with warnings, and any analysis errors.
 
-Mỗi ứng viên là tệp sản xuất có ít nhất một cảnh báo PMD. Xếp hạng theo số cảnh báo, ưu tiên PMD cao nhất hoặc số thay đổi Git trước mốc. Nhãn dương là ít nhất một thay đổi sau mốc. Ngân sách phần nguyên dưới, với kỳ vọng khi đồng điểm tại ngưỡng. Báo cáo recall trung bình theo mốc có ca dương trong từng dự án, chênh lệch trên cùng mốc và số mốc thắng/hòa/thua. Giữ cả mốc không có ca dương trong JSON chi tiết. Dùng phần dữ liệu và công cụ mới để kiểm chứng phép so sánh baseline. Các mô hình logistic và tuổi cảnh báo Sonar cần phép đo tương thích để kiểm chứng riêng. Phân tích mang tính mô tả vì có hai dự án và dữ liệu lặp theo thời gian.
+For each Java file path at the cutoff, count the commits that touch that path in the preceding 90 days and in the following 90 days. Tracking by path can miss changes when a file is renamed or moved. A cutoff is eligible only if the available Git history covers the entire follow-up window.
 
-## Truy nguyên
+## Analysis
 
-Manifest và mã chạy nằm trong workspace. Giữ SHA-256 của manifest, phiên bản PMD, mã commit từng mốc, số tệp quét và kết quả theo ngân sách. Dữ liệu thô và bản tải runtime lưu trong data. Kết quả sinh ra trong results/modern.
+A candidate is a production file with at least one PMD warning. Rank candidates by warning count, highest PMD warning priority, or the number of commits that touched the file before the cutoff. A file is positive if its path changes at least once during follow-up. Round the inspection budget down to a whole number of files and use expected recall over ties at the selection boundary.
 
-Mốc bị loại do thiếu thời gian theo dõi được ghi riêng trong coverage, kể cả khi các mốc khác của cùng dự án đủ điều kiện. Khi hai mốc dùng cùng commit lịch sử, PMD chỉ quét một lần trong mỗi lượt chạy và Git vẫn tính hai cửa sổ nhãn riêng.
+For each project, report mean recall over cutoffs with at least one positive file. Compare rankings at the same cutoffs and report paired recall differences and the number of wins, ties, and losses. Retain cutoffs with no positives in the detailed JSON output.
 
-Bản chạy Windows dùng Temurin 21.0.13.1+2. SHA-256 của PMD ZIP là 195671615a1d1b54496da14e7369a856b38dff5db8a84b7708dd19b25af455ed. SHA-256 của JRE ZIP là e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1.
+This analysis repeats the baseline comparison with a different dataset and analyzer. Replicating the logistic models and the Sonar warning-age analysis would require compatible measurements. The results are descriptive because the sample comprises two projects observed repeatedly over time.
+
+## Provenance
+
+The workspace contains the manifest and analysis code. Record the manifest's SHA-256 digest, the PMD version, the commit scanned at each cutoff, the number of files scanned, and the results at each budget. Raw data and runtime downloads are stored under `data/`. Generated results are written to `results/modern/`.
+
+Record each cutoff excluded for insufficient follow-up in the coverage output, even when other cutoffs in the same project are eligible. If two cutoffs select the same commit, scan it once per run and compute the Git outcome window separately for each cutoff.
+
+The Windows run used Temurin 21.0.13.1+2. The downloaded archives had the following SHA-256 digests.
+
+| Archive | SHA-256 |
+| --- | --- |
+| PMD ZIP | `195671615a1d1b54496da14e7369a856b38dff5db8a84b7708dd19b25af455ed` |
+| JRE ZIP | `e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1` |
