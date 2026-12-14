@@ -2,7 +2,7 @@
 
 **The Baseline-Dependent Value of Static Analysis Warnings for File Change Prioritization: A Cross-Project Empirical Study**
 
-The [replication release](https://github.com/HuyBQ2004/static-analysis-change-prioritization/releases/tag/v1.0.0) freezes the analysis code, processed data, results and Git histories. The original historical SQLite database is available from its authors. Run the commands below from the repository root in Windows PowerShell.
+The [replication release](https://github.com/HuyBQ2004/static-analysis-change-prioritization/releases/tag/untagged-22901c7eac09f000380d) freezes the analysis code, processed data, results and Git histories. The original historical SQLite database is available from its authors. Run the commands below from the repository root in Windows PowerShell.
 
 ## Verify the published results
 
