@@ -2,14 +2,14 @@
 
 **The Baseline-Dependent Value of Static Analysis Warnings for File Change Prioritization: A Cross-Project Empirical Study**
 
-The [SCICO replication release](https://github.com/HuyBQ2004/static-analysis-change-prioritization/releases/tag/scico-replication-v1) freezes the analysis code, processed data, results and Git histories. The original historical SQLite database is available from its authors. Run the commands below from the repository root in Windows PowerShell.
+The [replication release](https://github.com/HuyBQ2004/static-analysis-change-prioritization/releases/tag/v1.0.0) freezes the analysis code, processed data, results and Git histories. The original historical SQLite database is available from its authors. Run the commands below from the repository root in Windows PowerShell.
 
 ## Verify the published results
 
 Install Git and Python 3.14, then run:
 
 ```powershell
-git clone --branch scico-replication-v1 --depth 1 https://github.com/HuyBQ2004/static-analysis-change-prioritization.git
+git clone --branch v1.0.0 --depth 1 https://github.com/HuyBQ2004/static-analysis-change-prioritization.git
 cd static-analysis-change-prioritization
 python -m pip install -r submission/revision/requirements-review.txt
 python submission/revision/analysis/verify_review.py
@@ -23,7 +23,7 @@ The expected counts are 112 original and 228 additional historical snapshots, 61
 The release asset contains the bare Git repositories for the original cohorts and PMD projects, and the six Git bundles for the additional historical projects. Extract it in a fresh checkout. Download the unchanged SQLite file from [Technical Debt Dataset release 2.0.1](https://github.com/clowee/The-Technical-Debt-Dataset/releases/tag/2.0.1). Allow several GB of free space.
 
 ```powershell
-curl.exe -fL --retry 3 -o Frozen_Git_Inputs.zip https://github.com/HuyBQ2004/static-analysis-change-prioritization/releases/download/scico-replication-v1/Frozen_Git_Inputs.zip
+curl.exe -fL --retry 3 -o Frozen_Git_Inputs.zip https://github.com/HuyBQ2004/static-analysis-change-prioritization/releases/download/v1.0.0/Frozen_Git_Inputs.zip
 if ($LASTEXITCODE -ne 0 -or (Get-FileHash Frozen_Git_Inputs.zip).Hash -ne '017AB839FB8D56F8CA8A1B50DAF83091ED25707AFE48410CB908748A8DFE6815') { throw 'Git archive download or checksum failed' }
 python -m zipfile -e Frozen_Git_Inputs.zip .
 curl.exe -fL --retry 3 -o data/td_V2.db https://github.com/clowee/The-Technical-Debt-Dataset/releases/download/2.0.1/td_V2.db
