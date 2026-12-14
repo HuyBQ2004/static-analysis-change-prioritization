@@ -6,24 +6,26 @@ The [replication release](https://github.com/HuyBQ2004/static-analysis-change-pr
 
 ## Verify the published results
 
-Install Git and Python 3.14, then run:
+Install Git and Python 3.14. For a fresh checkout, run these commands from a directory where the destination folder does not yet exist. If you already have the repository, open PowerShell in the folder containing `reproduce.py` and start with the pip command.
 
 ```powershell
-git clone --branch v1.0.0 --depth 1 https://github.com/HuyBQ2004/static-analysis-change-prioritization.git
+git clone --branch untagged-22901c7eac09f000380d --depth 1 https://github.com/HuyBQ2004/static-analysis-change-prioritization.git
 cd static-analysis-change-prioritization
 python -m pip install -r submission/revision/requirements-review.txt
 python submission/revision/analysis/verify_review.py
 git diff --exit-code -- submission/revision/research_audit/review-verification.json
 ```
 
-The expected counts are 112 original and 228 additional historical snapshots, 61 quarterly PMD scans, 38 PMD model dates and 3,334 reproduced original PMD file observations. The final command checks the recorded SHA-256 hashes.
+The expected counts are 112 original and 228 additional historical snapshots, 61 quarterly PMD scans, 38 PMD model dates and 3,334 reproduced original PMD file observations. In a Git checkout, the final command prints nothing and exits with code 0 when the recorded hashes match. If you downloaded the source ZIP, skip the Git commands and compare the regenerated manifest with the original copy in the ZIP.
+
+Use [this guide on main](https://github.com/HuyBQ2004/static-analysis-change-prioritization/blob/main/README.md) throughout. The release snapshot contains an earlier guide with obsolete download links.
 
 ## Obtain the raw inputs
 
 The release asset contains the bare Git repositories for the original cohorts and PMD projects, and the six Git bundles for the additional historical projects. Extract it in a fresh checkout. Download the unchanged SQLite file from [Technical Debt Dataset release 2.0.1](https://github.com/clowee/The-Technical-Debt-Dataset/releases/tag/2.0.1). Allow several GB of free space.
 
 ```powershell
-curl.exe -fL --retry 3 -o Frozen_Git_Inputs.zip https://github.com/HuyBQ2004/static-analysis-change-prioritization/releases/download/v1.0.0/Frozen_Git_Inputs.zip
+curl.exe -fL --retry 3 -o Frozen_Git_Inputs.zip https://github.com/HuyBQ2004/static-analysis-change-prioritization/releases/download/untagged-22901c7eac09f000380d/Frozen_Git_Inputs.zip
 if ($LASTEXITCODE -ne 0 -or (Get-FileHash Frozen_Git_Inputs.zip).Hash -ne '017AB839FB8D56F8CA8A1B50DAF83091ED25707AFE48410CB908748A8DFE6815') { throw 'Git archive download or checksum failed' }
 python -m zipfile -e Frozen_Git_Inputs.zip .
 curl.exe -fL --retry 3 -o data/td_V2.db https://github.com/clowee/The-Technical-Debt-Dataset/releases/download/2.0.1/td_V2.db
