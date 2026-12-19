@@ -1,3 +1,6 @@
 *.csv -text
 *.json -text
 *.pdf binary
+
+# Preserve the release checksums on all platforms.
+study-v4/** -text

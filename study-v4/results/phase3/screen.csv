@@ -1,0 +1,30 @@
+repo,head,baseline,active,quarters,files,candidates,warnings,status,error
+google/gson,e44a74aa314719656369f5f6773fe0d358f8a8cd,1a2170b99c9d293e825bf8f511b191196326ea03,8,3 0 0 0 0 1 11 22 8 9 33 25,95,58,254,eligible,
+FasterXML/jackson-databind,a50af8a28be0bb2e425a4c859812c8bcc93a1379,3e1af8cb0e9561ad54eaddfc4d3fcc16e2001932,12,51 147 85 69 100 32 38 7 10 27 31 31,479,393,2680,eligible,
+FasterXML/jackson-core,b7929af19cd065c6b5af355926e6d0b264a6878c,1531fac16bf951e64de61ca67c3d65ce0fab21c5,12,20 24 11 10 78 16 12 2 5 29 27 45,129,97,2543,eligible,
+ben-manes/caffeine,b56fc9b48e177b94862737306105cbd6ede18cc0,837c9b3c8709e1486f13f722f34d0e1cfdfcf0ba,12,5 13 8 22 41 21 17 18 23 21 27 21,,,,error,"2 PMD errors [{'filename': '<TEMP>\\src\\6\\BoundedBuffer.java', 'message': 'ContextedRuntimeException: java.lang.IllegalStateException: Disambiguation pass should resolve everything except qualified ctor calls\nExcept"
+qos-ch/logback,cbc0a43ab2d8b51635dfd07151e928da221bd56b,bba7a908c87a4a483860f6d49695ec2348c56e49,7,0 0 0 0 1 0 62 17 19 30 38 26,,,,inactive,
+apache/commons-lang,54dd09a3ad7f601d4574ce43f8a2c6c93a531ae9,78b4f09d0b7e2b209badcc05fdeb1844a469ea68,12,34 109 28 50 66 16 48 47 36 56 93 29,239,111,528,eligible,
+apache/commons-compress,e9ad3ae33aede9b20153b0f6ecdf3f0280f05103,1761d55dde7db5c8d363834eada0d68103b076f0,6,0 1 34 26 35 57 4 0 0 0 0 0,,,,inactive,
+apache/commons-text,a346c30d8881a8cf3895c8bf77e43ac5eea8cc7c,c36b9ead3e1307d330621609e03b45f4548f01eb,12,4 79 61 10 14 8 18 1 6 22 17 9,103,23,124,small,
+mybatis/mybatis-3,f4813a516088d2ae3e6f2bd4ed9f699f1c16db51,35262b023de303a8c893d110306d7045616a87bb,12,40 6 15 8 5 6 7 3 4 14 11 5,386,101,301,eligible,
+checkstyle/checkstyle,d628b12590e8fcc7df602917e025bcae433c7399,439f84c8552f3e68bfa0b6b341562cbd8866df69,12,119 98 154 57 163 102 37 61 82 66 63 26,426,426,505,eligible,
+spotbugs/spotbugs,204fceec6c842630275953048ecf5496090fea78,a6bf248bbe510bebd5bf57bd4229f4b66a3c431d,12,2 8 36 9 6 9 17 20 5 12 12 10,1043,625,2891,eligible,
+mockito/mockito,6cdb55625f65834c8a46d32099f5555235de3277,ffb294c0a11fef0184c77a4a3d64a9d729fe3a68,12,10 11 17 5 11 16 15 12 7 15 8 10,480,122,354,eligible,
+junit-team/junit5,f94bf3e85855fba99f0651abe09d2e39285cbaac,1e819d667787a47e75620db561c89392fc82bbfc,12,31 36 51 22 45 28 59 33 9 61 42 12,675,200,451,eligible,
+brettwooldridge/HikariCP,a4d93f4f85517f90e632b795486d7102e933d7ff,504ee7d1b220b5abdeeef796a90ae3d2d817b168,8,3 3 0 0 14 1 2 0 0 3 4 3,43,23,146,small,
+jOOQ/jOOQ,f3d6fa5856a56d92ddccce20c3434750831e8478,0b720ed251abe30075900183fe75f05118664333,12,304 328 304 340 421 302 239 259 355 226 132 260,,,,error,"2 PMD errors [{'filename': '<TEMP>\\src\\1353\\SelectGroupByStep.java', 'message': 'ContextedRuntimeException: java.lang.IllegalArgumentException: Not a valid class name ""org.jetbrains.annotations.Field[]...""\nExceptio"
+javaparser/javaparser,53663eaa298afcbde90ae6a091bcd449369aa7b5,dc6418eb5d361ee8639eadf51a4c9c7d72963117,12,32 25 8 65 50 18 16 21 7 8 9 42,,,,error,"1 PMD errors [{'filename': '<TEMP>\\src\\154\\NodeWithMembers.java', 'message': ""ContextedRuntimeException: java.lang.IllegalArgumentException: Not a Java binary name 'com.github.javaparser.ast.body.String...'\nExcepti"
+classgraph/classgraph,3ab4a2c66373a93f8c52cda422dd9fe3518b4292,42753efb26cfa16be0daf761ca5a8e8c36401e40,12,64 58 17 34 30 30 25 82 25 21 2 19,140,103,547,eligible,
+assertj/assertj,55bfcdcbc3fa6ada9e4a47c15702166fb797bea7,6c85bd330a2fbf6c628207f6a0b2001bf070fd08,12,48 66 69 47 77 53 43 31 32 39 20 24,806,622,2470,eligible,
+lettuce-io/lettuce-core,b81790e1ba906c20bd89145d268edbc34fb9c322,f48c227814742109f830fe21b733221edc9244b9,12,30 34 45 48 70 12 19 10 41 1 29 13,,,,error,"1 PMD errors [{'filename': '<TEMP>\\src\\644\\RedisStateMachine.java', 'message': 'ContextedRuntimeException: java.lang.IllegalStateException: Disambiguation pass should resolve everything except qualified ctor calls\n"
+apache/pdfbox,88e192e1c4998b23a6aa123511d4534b20f586c4,d29cc82155e5dbf3d82880489f4dacbdaa9e9803,12,121 161 163 249 216 253 140 162 119 138 97 83,1154,413,2910,eligible,
+junit-pioneer/junit-pioneer,af8ebb23ee3e0b755a6eaf6959a53426012eea25,cc2e431f4c72642ee6bfcdb40ef17d005b912f5f,12,12 16 12 7 12 9 3 8 8 13 4 9,120,36,142,small,
+google/guice,b85c4e2b683ccf895dbaee02326197559330694c,294065ccc1806be8097af857bf50daf4d7750938,1,0 0 0 0 0 0 0 0 1 0 0 0,,,,inactive,
+resilience4j/resilience4j,2671d78c7b9852f9947199a932b26e050c0c6d65,bb639b7d231ea6cf7e5a7a598c5749dddb3a30fc,12,53 18 19 25 12 11 8 6 3 16 2 23,681,241,469,eligible,
+jwtk/jjwt,fb71496164c71442d08adec4571d9616ed5e1b8d,a95b699baec9780b5186539f9f2eb00e5f1a8625,6,7 5 2 0 1 0 3 0 0 6 0 0,,,,inactive,
+wiremock/wiremock,3d7047a89fd23702f7667fd5264e76c79d44da78,3b011707b50a79090bf5e462edca29baceb25ea1,10,19 42 5 0 0 41 24 40 4 8 11 10,483,169,522,eligible,
+jdbi/jdbi,c398d216d9fd1f82cc525eb26a3bd508d168a7b7,a12975189c414bd068e65596cf03070d48ea7008,12,5 21 14 14 1 18 4 19 9 9 17 51,633,138,254,eligible,
+vavr-io/vavr,96fbf7e80b59d5f95f47e2e60e342b9ed29e354c,3ee4630cb24d306c1c5cef12962659e81239c720,2,0 2 0 0 0 0 7 0 0 0 0 0,,,,inactive,
+apache/commons-configuration,db4fd4e2a0848314bb9f694f4768de8ae2cd5bdd,be1a9fc84f22cac80b6abcec583e545885991841,11,2 4 12 17 13 4 7 0 1 55 77 7,261,67,162,eligible,
+apache/commons-math,d97bb03dcf6bf8c19dd3a7023a4e5e185e69cc60,585b04c22edee12b193fc3e5099537af4127080b,12,20 29 13 6 4 77 78 20 16 2 8 27,710,156,521,eligible,

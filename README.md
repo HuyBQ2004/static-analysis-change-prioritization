@@ -1,65 +1,108 @@
-# Replication package
+# Static analysis warnings and file prioritization
 
-**The Baseline-Dependent Value of Static Analysis Warnings for File Change Prioritization: A Cross-Project Empirical Study**
+Replication materials for *When Do Static Analysis Warnings Help File Prioritization? An Outcome- and Effort-Aware Empirical Study*.
 
-The [replication release](https://github.com/HuyBQ2004/static-analysis-change-prioritization/releases/tag/untagged-22901c7eac09f000380d) freezes the analysis code, processed data, results and Git histories. The original historical SQLite database is available from its authors. Run the commands below from the repository root in Windows PowerShell.
+[Release v4.0.0](https://github.com/HuyBQ2004/static-analysis-change-prioritization/releases/tag/v4.0.0) · [Download the study archive](https://github.com/HuyBQ2004/static-analysis-change-prioritization/releases/download/v4.0.0/pmd-file-prioritization-v4.0.0.zip) · [SHA-256](https://github.com/HuyBQ2004/static-analysis-change-prioritization/releases/download/v4.0.0/SHA256SUMS.txt)
 
-## Verify the published results
+The study asks whether PMD warnings help maintainers decide which Java files to inspect under a limited budget. It covers **17 repositories, 201 project-quarters and 49,323 file snapshots** from 2023 through 2025. Each snapshot has a 90-day follow-up. Training excludes the target project and uses only outcomes whose follow-up ended before the prediction date.
 
-Install Git and Python 3.14. For a fresh checkout, run these commands from a directory where the destination folder does not yet exist. If you already have the repository, open PowerShell in the folder containing `reproduce.py` and start with the pip command.
+The complete [study-v4](study-v4/) directory is also available in this repository. From a Git checkout, run `cd study-v4` and then `python verify.py`.
 
-```powershell
-git clone --branch untagged-22901c7eac09f000380d --depth 1 https://github.com/HuyBQ2004/static-analysis-change-prioritization.git
-cd static-analysis-change-prioritization
-python -m pip install -r submission/revision/requirements-review.txt
-python submission/revision/analysis/verify_review.py
-git diff --exit-code -- submission/revision/research_audit/review-verification.json
-```
+**Contributor** [@HuyBQ2004](https://github.com/HuyBQ2004)
 
-The expected counts are 112 original and 228 additional historical snapshots, 61 quarterly PMD scans, 38 PMD model dates and 3,334 reproduced original PMD file observations. In a Git checkout, the final command prints nothing and exits with code 0 when the recorded hashes match. If you downloaded the source ZIP, skip the Git commands and compare the regenerated manifest with the original copy in the ZIP.
+## Earlier study
 
-Use [this guide on main](https://github.com/HuyBQ2004/static-analysis-change-prioritization/blob/main/README.md) throughout. The release snapshot contains an earlier guide with obsolete download links.
+The scripts on the original main branch support *The Baseline-Dependent Value of Static Analysis Warnings for File Change Prioritization*. See the [original guide](https://github.com/HuyBQ2004/static-analysis-change-prioritization/blob/cd2d99556cab4dd4fe3c41d9022925ccd5519c85/README.md) for its frozen release and instructions. For the 17-project study, use the named asset linked above.
 
-## Obtain the raw inputs
+## Main comparison
 
-The release asset contains the bare Git repositories for the original cohorts and PMD projects, and the six Git bundles for the additional historical projects. Extract it in a fresh checkout. Download the unchanged SQLite file from [Technical Debt Dataset release 2.0.1](https://github.com/clowee/The-Technical-Debt-Dataset/releases/tag/2.0.1). Allow several GB of free space.
+The table reports project-macro recall with logistic regression and a budget of 10% of source bytes. Both models rank files by predicted probability per byte. M2 uses change history and file size. M3 adds warning count, severity and density. All rows use the same 102 project-quarters from 16 projects.
 
-```powershell
-curl.exe -fL --retry 3 -o Frozen_Git_Inputs.zip https://github.com/HuyBQ2004/static-analysis-change-prioritization/releases/download/untagged-22901c7eac09f000380d/Frozen_Git_Inputs.zip
-if ($LASTEXITCODE -ne 0 -or (Get-FileHash Frozen_Git_Inputs.zip).Hash -ne '017AB839FB8D56F8CA8A1B50DAF83091ED25707AFE48410CB908748A8DFE6815') { throw 'Git archive download or checksum failed' }
-python -m zipfile -e Frozen_Git_Inputs.zip .
-curl.exe -fL --retry 3 -o data/td_V2.db https://github.com/clowee/The-Technical-Debt-Dataset/releases/download/2.0.1/td_V2.db
-if ($LASTEXITCODE -ne 0 -or (Get-FileHash data/td_V2.db).Hash -ne (Get-Content results/dataset.sha256 -First 1)) { throw 'SQLite download or checksum failed' }
-```
+| Outcome | M2 | M3 | Difference in percentage points |
+| --- | ---: | ---: | ---: |
+| A · Any file touch | 17.38% | 18.32% | +0.94 |
+| B · Token change or file disappearance | 16.08% | 16.81% | +0.73 |
+| C · Edit at or near a warning | 16.62% | 16.51% | −0.11 |
+| D · C with a lower file-level count for the corresponding rule | 18.62% | 15.30% | −3.32 |
 
-## Refit models or re-extract observations
+All four approximate bootstrap intervals include zero after a post hoc Bonferroni adjustment. Outcome D has 737 positives in this comparison. A decrease in a rule count cannot establish which warning disappeared, why it disappeared or whether a defect was fixed. The package uses automated checks only.
 
-Use Python 3.14 with the pinned NumPy version, Git and PowerShell. To refit the revised analyses from published panels and frozen Git/SQLite inputs:
+## Verify the results
+
+Download the named ZIP and SHA256SUMS.txt from **Assets**. GitHub's automatic source archives contain a snapshot of the repository and may omit the study data. Run these PowerShell commands in the download directory with Python 3.13 available as `python`.
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File submission/revision/analysis/rebuild-review.ps1 -Python (Get-Command python).Source
-git diff --exit-code -- submission/revision/research_audit/review-verification.json
+$zip = 'pmd-file-prioritization-v4.0.0.zip'
+$expected = ((Get-Content .\SHA256SUMS.txt -TotalCount 1) -split '\s+')[0]
+if ((Get-FileHash $zip -Algorithm SHA256).Hash -ne $expected) { throw 'Archive checksum mismatch' }
+Expand-Archive -LiteralPath $zip -DestinationPath .\pmd-v4
+Set-Location .\pmd-v4
+python verify.py
 ```
 
-To regenerate historical panels, original model scores, bootstrap comparisons, retained-closure sensitivity, both PMD series, revised models and result figures, install Node.js with node:sqlite (study version 26.13.0), Java 21 and [PMD 7.21.0](https://github.com/pmd/pmd/releases/tag/pmd_releases%2F7.21.0). Set JAVA_HOME to the Java installation and add its bin directory to PATH. Git 2.56 was used for the study. In a separate fresh checkout, complete the input setup above, then run:
+Already extracted the archive? Run `python verify.py` from the directory containing this script. It uses the Python standard library to check file hashes, count panel observations and recompute the four contrasts from quarter-level scores. Expect one PASS line per outcome. This check requires no network access, Java installation or model training.
+
+## Reproduce the analysis tables
+
+Use a fresh extraction. The following commands create an isolated environment on Windows.
 
 ```powershell
-python -m pip install -r submission/revision/requirements-review.txt matplotlib==3.11.2
-python reproduce.py --pmd C:/tools/pmd-bin-7.21.0/bin/pmd.bat
-git diff -- submission/revision/research_audit/review-verification.json
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe replay.py
 ```
 
-Replace the PMD path with the installed executable. The rebuild writes into the checkout. The manuscript's patch annotations are human-coded inputs in review-patch-annotations.csv. The script regenerates the sampled cases. Numerical audit checks and the file hashes provide distinct comparisons when software or output serialization differs.
+The replay runs in a temporary directory. It uses archived scores and prediction arrays, refits logistic models for the project omission and training-source analyses, and compares 13 regenerated CSVs with the archived tables. It checks numeric values with relative tolerance 1e-8 and absolute tolerance 1e-9. The remaining table, `markers.csv`, requires upstream Git objects. Small numerical differences can arise across platforms.
 
-## Locate the results
+## Where to find the evidence
 
-| Analysis | Entry point | Evidence |
-| --- | --- | --- |
-| Original historical cohorts and paired recall | panel.mjs, feature_ablation.py, paired_recall.py | results/holdout and results/external-cohort |
-| Auxiliary transfer experiments | experiment.py, stratified_transfer.py | results/python |
-| Cutoff-tree models and six additional holdouts | review.py, review_holdouts.py | review-rich-*.csv and review-extension-*.csv |
-| Historical patch examples | review_patch_sample.py | review-patch-sample.csv and review-patch-annotations.csv |
-| PMD comparisons and outcome sensitivity | modern_replication.py, review_pmd.py | results/modern, supplementary/pmd-quarterly and review-pmd-*.csv |
-| Formatted tables and figures | review_tables.py, figures.py | submission/revision/tables and submission/revision/figures |
+| Path inside the study ZIP | Contents |
+| --- | --- |
+| `phase3/heads.json`, `results/phase3/` | Pinned revisions, screening decisions and baseline PMD reports |
+| `results/quarterly/` | Quarterly scans, file panels, coverage and scan failures |
+| `results/learners/scores.csv` | Per-quarter scores for logistic regression, random forest and histogram gradient boosting |
+| `phase4/` | Budget comparisons, model fitting and aggregation scripts |
+| `revision2/` | Alternative reduction definitions and crossed training and evaluation outcomes |
+| `frozen-fits/` | Prediction arrays and row indices for 167 eligible quarters, including 65 with no D events |
+| `revision4/tables/aggregation.csv` | Six simple baselines and model rankings under three weighting schemes |
+| `revision4/tables/multiplicity.csv` | Paired project bootstrap contrasts and adjusted intervals |
+| `revision4/tables/refit.csv`, `source-folds.csv` | Project omission and training-source diagnostics |
+| `revision4/tables/calibration.csv`, `sensitivity.csv`, `rank-moves.csv` | Probability calibration, model settings and file rank changes |
 
-The review scripts live in submission/revision/analysis. The historical timestamp query is in submission/revision/research_audit/analysis-dates.sql. The six additional historical holdouts and quarterly PMD analyses are post hoc. The original database and the upstream projects retain their respective licenses.
+In `aggregation.csv`, filter on `scope=common`, `metric=EA`, `learner=LR` and methods `M2` and `M3` to obtain the table above. The macro column averages quarters within projects and then projects equally. The within column weights quarters by positive counts before averaging projects equally. Micro pools positive events. All three columns are percentages. The underlying score files use fractions. FC denotes file-count budgets and EA denotes byte budgets.
+
+## Refit models and rebuild inputs
+
+Use a separate working copy for these optional steps because scripts write results in place. Run each command from the extracted root with the environment above activated. The frozen arrays reside outside the model cache. A fresh run of `fit_d.py` trains four workers and writes new arrays to `data/v4fits/`. Repeated runs reuse that cache.
+
+```powershell
+python revision4/base.py
+python revision4/fit_d.py
+python revision4/diagnose.py
+python revision4/refit.py
+python revision4/source.py
+```
+
+To regenerate the earlier score files from the archived panels, run the following scripts in order before the commands above.
+
+```powershell
+python phase3/evaluate.py
+python phase3/contrasts.py
+python phase4/budgets.py
+python phase4/paired.py
+python phase4/learners.py
+python phase4/aggregate.py
+python phase4/sparse.py
+python revision2/checks.py
+python revision2/cross.py
+```
+
+For the suppression and deletion markers, install Git and run `python phase3/fetch.py` with network access, then `python revision4/markers.py`. The fetch step downloads bare repositories and can require substantial disk space. Upstream histories and executable dependencies are external to this archive.
+
+For a full rescan, start in a separate copy with a fresh results directory. The Windows extraction scripts expect PMD 7.21.0 under `data/modern/pmd-bin-7.21.0` and a Java 21 runtime under `data/modern/jdk-21.0.13.1+2-jre`. See `phase3/screen.py` to adjust these paths. Run fetch, screen, finalize, quarterly and panel in that order from `phase3/`, followed by `revision2/endpoints.py`. Copy the regenerated `revision2/endpoint-check.csv` to `revision4/endpoint-check.csv` before computing markers. The original screening protocol in `phase3/protocol.md` is in Vietnamese. Temporary machine paths in PMD error records were replaced with `<TEMP>`.
+
+## Interpretation and attribution
+
+The alternative D1 definition requires a single baseline occurrence of the relevant rule, an edit overlapping its location without the two-line buffer, and disappearance of that rule from the file. D1, learner settings, training-source diagnostics and multiplicity checks are exploratory. No independent human labels were collected.
+
+When referencing this artifact, include the study title, version `v4.0.0` and the [versioned release URL](https://github.com/HuyBQ2004/static-analysis-change-prioritization/releases/tag/v4.0.0). Upstream projects retain their respective licenses.

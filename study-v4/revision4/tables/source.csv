@@ -1,0 +1,9 @@
+subset,severity,n,positive
+checkstyle,2,0,0.0
+checkstyle,3,5260,0.0
+checkstyle,4,0,0.0
+checkstyle,5,29,18.0
+other,2,4559,42.0
+other,3,22553,432.0
+other,4,2641,114.0
+other,5,14281,251.0

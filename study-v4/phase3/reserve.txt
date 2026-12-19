@@ -1,0 +1,8 @@
+google/guice
+resilience4j/resilience4j
+jwtk/jjwt
+wiremock/wiremock
+jdbi/jdbi
+vavr-io/vavr
+apache/commons-configuration
+apache/commons-math
